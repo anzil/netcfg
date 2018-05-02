@@ -247,6 +247,7 @@ extern int netcfg_gateway_reachable(const struct netcfg_interface *interface);
 extern void preseed_hostname_from_fqdn(struct debconfclient *client, char *fqdn);
 
 extern int netcfg_dhcp(struct debconfclient *client, struct netcfg_interface *interface);
+extern int netcfg_configure_bonding(struct debconfclient *client, char **interface);
 
 extern void rtrim(char *);
 extern char *strtrim(char *s);
