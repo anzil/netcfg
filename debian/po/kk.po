@@ -8,7 +8,7 @@
 # This file is distributed under the same license as debian-installer.
 #
 # Talgat Daniyarov
-# Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2008-2017
+# Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2008-2022
 # Dauren Sarsenov <daur88@inbox.ru>, 2008, 2009
 #
 # Translations from iso-codes:
@@ -23,7 +23,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2018-12-02 20:16+0500\n"
+"PO-Revision-Date: 2022-12-04 17:19+0600\n"
 "Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>\n"
 "Language-Team: Kazakh\n"
 "Language: kk\n"
@@ -149,7 +149,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:7001
 msgid "Attempting to find an available wireless network failed."
-msgstr "Қол жетерлік сымсыз байланыс табылмады."
+msgstr "Қолжетімді сымсыз байланыс табылмады."
 
 #. Type: string
 #. Description
@@ -787,6 +787,7 @@ msgid ""
 "No DHCP client was found. Please make sure, that a DHCP installer component "
 "is installed."
 msgstr ""
+"DHCP клиенті табылмады. DHCP орнатқыш құрамасы орнатылғанына көз жеткізіңіз."
 
 #. Type: error
 #. Description
@@ -887,7 +888,6 @@ msgstr "Бастапқы бағдарсыз (default route) жалғастыру
 #. Description
 #. :sl2:
 #: ../netcfg-dhcp.templates:8001
-#, fuzzy
 msgid ""
 "The network autoconfiguration was successful. However, no default route was "
 "set: the system does not know how to communicate with hosts on the Internet. "
@@ -895,10 +895,10 @@ msgid ""
 "have the first image from a set of installation media, a 'Netinst' image, or "
 "packages available on the local network."
 msgstr ""
-"Желінің автобаптау сәтті аяқталды. Дегенмен, жүйе Интернеттегі серверлермен "
-"қалай байланысу керектігін әлі білмейді. Сондықтан орнатуды жалғастыру үшін "
-"орнату дискісінің біріншісі, 'Netinst' дискісі не жергілікті желідегі "
-"дестелер керек болады."
+"Желінің автобаптау сәтті аяқталды. Дегенмен, негізі бағдар орнатылмады: жүйе "
+"Интернеттегі серверлермен қалай байланысу керектігін әлі білмейді. Сондықтан "
+"орнатуды жалғастыру үшін орнату бейнелерінің біріншісі, 'Netinst' дискісі не "
+"жергілікті желідегі дестелер керек болады."
 
 #. Type: boolean
 #. Description
@@ -970,7 +970,7 @@ msgid ""
 " * four numbers separated by periods (IPv4);\n"
 " * blocks of hexadecimal characters separated by colons (IPv6)."
 msgstr ""
-" * төрт сан, нүктелермен ажыратылған (IPv4);\n"
+" * нүктелермен ажыратылған төрт сан (IPv4);\n"
 " * оналтылық таңбалар блоктары, қос нүктелермен ажыратылған (IPv6)."
 
 #. Type: string
@@ -987,8 +987,7 @@ msgstr "Қосымша түрде CIDR желілік маскасы көрсе�
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "If you don't know what to use here, consult your network administrator."
-msgstr ""
-"Осында не жазатыңызды білмесеңіз, желілік администраторыңызға хабарласыңыз."
+msgstr "Осында не жазатыңызды білмесеңіз, желілік әкімшіңізге хабарласыңыз."
 
 #. Type: error
 #. Description
@@ -1007,6 +1006,8 @@ msgid ""
 "The value you provided is not a usable IPv4 or IPv6 address. Please consult "
 "your network administrator and try again."
 msgstr ""
+"Сіз ұсынған мән пайдалануға жарамды IPv4 немесе IPv6 адресі болып "
+"табылмайды. Желі әкімшісінен кеңес алып, қайталап көріңіз."
 
 #. Type: string
 #. Description
@@ -1072,7 +1073,7 @@ msgstr ""
 "Сіздің жергілікті желіңізден тыс шығатын барлық трафик (мысалы, интернет) "
 "осы роутер арқылы өтеді. Кей жағдайда сізде мұндай роутер болмауы да мүмкін; "
 "бұл жағдайда жолды бос қалдыру керек. Не жазарын білмесеңіз, желілік "
-"администраторыңызбен ақылдасыңыз."
+"әкімшіңізбен ақылдасыңыз."
 
 #. Type: error
 #. Description
