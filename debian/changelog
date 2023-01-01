@@ -1,4 +1,6 @@
-netcfg (1.181) UNRELEASED; urgency=medium
+netcfg (1.181) unstable; urgency=medium
+
+  * Team upload
 
   [ Samuel Thibault ]
   * Make gbp tag produce the right tag format.
@@ -7,7 +9,13 @@ netcfg (1.181) UNRELEASED; urgency=medium
   * Set debhelper-compat version in Build-Depends.
   * Bump debhelper from deprecated 9 to 13.
 
- -- Holger Wansing <hwansing@mailbox.org>  Sat, 22 Oct 2022 17:09:37 +0200
+  [ Updated translations ]
+  * Amharic (am.po) by Danial Behzadi
+  * Asturian (ast.po) by Danial Behzadi
+  * Bengali (bn.po) by Danial Behzadi
+  * Kazakh (kk.po) by Baurzhan Muftakhidinov
+
+ -- Holger Wansing <hwansing@mailbox.org>  Sun, 01 Jan 2023 12:42:34 +0100
 
 netcfg (1.180) unstable; urgency=medium
 
