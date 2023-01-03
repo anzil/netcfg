@@ -1,3 +1,9 @@
+netcfg (1.182) UNRELEASED; urgency=medium
+
+  * Set Standards-Version to 3.8.4 (checked).
+
+ -- Holger Wansing <hwansing@mailbox.org>  Tue, 03 Jan 2023 22:16:40 +0100
+
 netcfg (1.181) unstable; urgency=medium
 
   * Team upload
