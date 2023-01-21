@@ -1,3 +1,17 @@
+netcfg (1.182) UNRELEASED; urgency=medium
+
+  * Fix ifupdown configuration for wireless connections (Closes: #1029352,
+    issue #1): when NetworkManager isn't used, a wireless connection would
+    result in the internal netcfg/target_network_config (if not preseeded)
+    being set to “loopback”, resulting in a /etc/network/interfaces that's
+    mostly empty in the installed system. Instead, use “ifupdown”, just
+    like in the wired connection case, and keep /e/n/i as written by
+    netcfg initially. Since secrets can be stored there (when using WPA or
+    WEP with a non-empty passphrase), change its mode to 600 for secure
+    connections.
+
+ -- Cyril Brulebois <kibi@debian.org>  Mon, 23 Jan 2023 16:59:22 +0000
+
 netcfg (1.181) unstable; urgency=medium
 
   * Team upload
