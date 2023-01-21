@@ -573,28 +573,9 @@ char *get_ifdsc(struct debconfclient *client, const char *if_name)
         return strdup("Unknown interface");
 }
 
-int iface_is_hotpluggable(const char *if_name)
+int iface_is_hotpluggable(const char *if_name __attribute__((unused)))
 {
-    FILE* f = NULL;
-    char buf[256];
-    size_t len = strlen(if_name);
-
-    if (!(f = fopen(DEVHOTPLUG, "r"))) {
-        di_info("No hotpluggable devices are present in the system.");
-        return 0;
-    }
-
-    while (fgets(buf, 256, f) != NULL) {
-        if (!strncmp(buf, if_name, len)) {
-            di_info("Detected %s as a hotpluggable device", if_name);
-            fclose(f);
-            return 1;
-        }
-    }
-
-    fclose(f);
-
-    di_info("Hotpluggable devices available, but %s is not one of them", if_name);
+    di_info("Hotplug detection is disabled!");
     return 0;
 }
 
