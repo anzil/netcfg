@@ -245,13 +245,23 @@ int netcfg_write_interface(const struct netcfg_interface *interface)
 		di_debug("Writing loopback interface");
 		rv = nc_wi_loopback(interface, fd);
 	} else if (interface->dhcp == 1 || interface->slaac == 1) {
+		/* Wireless generally means WEP or WPA options; they cannot be set in
+		 * both stanzas (at least for WPA: wpa_supplicant would associate
+		 * then leave). If both DHCP and SLAAC are enabled on a wireless
+		 * interface, only write the DHCP stanza; RA should do the rest at
+		 * runtime anyway.
+		 */
 		if (interface->dhcp == 1) {
 			di_debug("Writing DHCP stanza for %s", interface->name);
 			rv = nc_wi_dhcp(interface, fd);
 		}
 		if (interface->slaac == 1) {
-			di_debug("Writing SLAAC stanza for %s", interface->name);
-			rv = nc_wi_slaac(interface, fd);
+			if (is_wireless_iface(interface->name) && (interface->dhcp == 1)) {
+				di_debug("Skipping SLAAC stanza for %s", interface->name);
+			} else {
+				di_debug("Writing SLAAC stanza for %s", interface->name);
+				rv = nc_wi_slaac(interface, fd);
+			}
 		}
 	} else if (interface->address_family == AF_INET) {
 		di_debug("Writing static IPv4 stanza for %s", interface->name);
