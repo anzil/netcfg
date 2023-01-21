@@ -9,6 +9,14 @@ netcfg (1.182) UNRELEASED; urgency=medium
     netcfg initially. Since secrets can be stored there (when using WPA or
     WEP with a non-empty passphrase), change its mode to 600 for secure
     connections.
+  * Fix ifupdown configuration for wireless connections (Closes: #1029352,
+    issue #2): when both DHCP and SLAAC stanzas are written for a wireless
+    interface, the wireless options are only written for the second one
+    (the SLAAC stanza, inet6 auto). This means that the first one (the
+    DHCP stanza, inet dhcp) cannot establish a connection, leading to long
+    delays until dhclient times out. Since duplicating wireless options in
+    both stanzas wouldn't work, just write a DHCP stanza in that case,
+    letting router advertisements (RAs) set up IPv6 automatically.
 
  -- Cyril Brulebois <kibi@debian.org>  Mon, 23 Jan 2023 16:59:22 +0000
 
