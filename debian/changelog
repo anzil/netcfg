@@ -1,4 +1,4 @@
-netcfg (1.182) UNRELEASED; urgency=medium
+netcfg (1.182) unstable; urgency=medium
 
   * Fix ifupdown configuration for wireless connections (Closes: #1029352,
     issue #1): when NetworkManager isn't used, a wireless connection would
@@ -18,7 +18,7 @@ netcfg (1.182) UNRELEASED; urgency=medium
     both stanzas wouldn't work, just write a DHCP stanza in that case,
     letting router advertisements (RAs) set up IPv6 automatically.
 
- -- Cyril Brulebois <kibi@debian.org>  Mon, 23 Jan 2023 16:59:22 +0000
+ -- Cyril Brulebois <kibi@debian.org>  Tue, 24 Jan 2023 05:15:23 +0000
 
 netcfg (1.181) unstable; urgency=medium
 
