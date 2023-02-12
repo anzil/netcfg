@@ -60,7 +60,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2023-02-06 21:38+0000\n"
+"PO-Revision-Date: 2023-02-11 16:42+0000\n"
 "Last-Translator: gallegonovato <fran-carro@hotmail.es>\n"
 "Language-Team: Debian Spanish <debian-l10n-spanish@lists.debian.org>\n"
 "Language: es\n"
@@ -280,8 +280,8 @@ msgid ""
 "If your WEP key is in the format of a passphrase, prefix it with "
 "'s:' (without quotes)."
 msgstr ""
-"Si la clave WEP tiene el formato de una palabra de paso, introdúzcala "
-"anteponiendo «s:» como prefijo (sin las comillas dobles)"
+"Si tu clave WEP tiene el formato de una frase de contraseña, ponle como "
+"prefijo 's:' (sin comillas)."
 
 #. Type: string
 #. Description
@@ -566,7 +566,7 @@ msgstr "Red «ad-hoc» (entre iguales)"
 #. :sl2:
 #: ../netcfg-common.templates:24002
 msgid "Type of wireless network:"
-msgstr "Tipo de red inalámbrica"
+msgstr "Tipo de red inalámbrica:"
 
 #. Type: select
 #. Description
