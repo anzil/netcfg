@@ -1,3 +1,10 @@
+netcfg (1.183) UNRELEASED; urgency=medium
+
+  [ Updated translations ]
+  * Spanish (es.po) by gallegonovato
+
+ -- Cyril Brulebois <kibi@debian.org>  Wed, 15 Feb 2023 17:13:36 +0100
+
 netcfg (1.182) unstable; urgency=medium
 
   * Fix ifupdown configuration for wireless connections (Closes: #1029352,
