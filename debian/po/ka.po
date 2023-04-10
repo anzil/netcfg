@@ -25,8 +25,8 @@ msgstr ""
 "Project-Id-Version: debian-installer.2006071\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2021-05-21 05:32+0000\n"
-"Last-Translator: Jacque Fresco <aidter@use.startmail.com>\n"
+"PO-Revision-Date: 2023-04-09 20:53+0000\n"
+"Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian\n"
 "Language: ka\n"
 "MIME-Version: 1.0\n"
@@ -39,9 +39,8 @@ msgstr ""
 #. IPv6
 #. :sl1:
 #: ../netcfg-common.templates:2001
-#, fuzzy
 msgid "Auto-configure networking?"
-msgstr "ქსელის კონფიგურაცია"
+msgstr "ვცადო ქსელის ავტომატური მორგება?"
 
 #. Type: boolean
 #. Description
@@ -172,7 +171,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:8001
 msgid "WEP/Open Network"
-msgstr ""
+msgstr "WEP/ღია ქსელი"
 
 #. Type: select
 #. Choices
@@ -185,9 +184,8 @@ msgstr "WPA/WPA2 PSK"
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:8002
-#, fuzzy
 msgid "Wireless network type for ${iface}:"
-msgstr "უკაბელო ESSID: ${iface}:"
+msgstr "უსადენო ქსელის ტიპი ${iface}-სთვის:"
 
 #. Type: select
 #. Description
@@ -272,9 +270,8 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:11001
-#, fuzzy
 msgid "Invalid passphrase"
-msgstr "მომხმარებლის სახელი არასწორია"
+msgstr "არასწორი საკვანძო ფრაზა"
 
 #. Type: error
 #. Description
@@ -289,9 +286,8 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:12001
-#, fuzzy
 msgid "WPA/WPA2 passphrase for wireless device ${iface}:"
-msgstr "უკაბელო მოწყობილობა ${iface}-ის WEP-გასაღები:"
+msgstr "უსადენო მოწყობილობა ${iface}-ის WPA/WPA2 საკვანძო ფრაზა:"
 
 #. Type: string
 #. Description
@@ -306,9 +302,8 @@ msgstr ""
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:13001
-#, fuzzy
 msgid "Invalid ESSID"
-msgstr "არასწორი WEP გასაღები"
+msgstr "არასწორი ESSID"
 
 #. Type: error
 #. Description
@@ -324,7 +319,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:14001
 msgid "Attempting to exchange keys with the access point..."
-msgstr ""
+msgstr "წვდომის წერტილთან გასაღებების მიმოცვლის მცდელობა..."
 
 #. Type: text
 #. Description
@@ -341,14 +336,14 @@ msgstr "ამას შესაძლოა გარკვეული დრ
 #. :sl2:
 #: ../netcfg-common.templates:16001
 msgid "WPA/WPA2 connection succeeded"
-msgstr ""
+msgstr "WPA/WPA2 მიერთება წარმატებულია"
 
 #. Type: note
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:17001
 msgid "Failure of key exchange and association"
-msgstr ""
+msgstr "გასაღებების მიმოცვლისა და ასოცირების შეცდომა"
 
 #. Type: note
 #. Description
@@ -686,11 +681,10 @@ msgstr ""
 #. Description
 #. :sl3:
 #: ../netcfg-common.templates:50001
-#, fuzzy
 msgid ""
 "Please enter the maximum time you would like to wait for network link "
 "detection."
-msgstr "დაარქვით სახელი ახალ ლოგიკურ ტომს."
+msgstr "შეიყვანეთ დრო, რომელიც გნებავთ, ქსელურ შეერთებას დაელოდოთ."
 
 #. Type: error
 #. Description
@@ -728,9 +722,8 @@ msgstr "უსადენო ქსელის ტიპი:"
 #. Description
 #. :sl1:
 #: ../netcfg-common.templates:52002
-#, fuzzy
 msgid "Select the wireless network to use during the installation process."
-msgstr "ამოირჩიეთ ინსტალაციის პროცესის შემდეგი საფეხური:"
+msgstr "აირჩიეთ დაყენების პროცესის დროს გამოსაყენებელი უსადენო ქსელი."
 
 #. Type: string
 #. Description
@@ -763,7 +756,7 @@ msgstr "ხშირად მომხმარებელს შეუძლ�
 #. :sl1:
 #: ../netcfg-dhcp.templates:2001
 msgid "Configuring the network with DHCP"
-msgstr "ქსელის  გამართვა DHCP-ის გამოყენებით"
+msgstr "ქსელის DHCP-ის გამოყენებით გამართვა"
 
 #. Type: text
 #. Description
@@ -840,7 +833,7 @@ msgstr "ამ ეტაპზე ქსელის კონფიგურა
 #. :sl1:
 #: ../netcfg-dhcp.templates:6002
 msgid "Network configuration method:"
-msgstr "ქსელის კონფიგურაციის  მეთოდი:"
+msgstr "ქსელის მორგების მეთოდი:"
 
 #. Type: select
 #. Description
@@ -889,7 +882,6 @@ msgstr "გსურთ ნაგულისხმევი მარშრუ�
 #. Description
 #. :sl2:
 #: ../netcfg-dhcp.templates:8001
-#, fuzzy
 msgid ""
 "The network autoconfiguration was successful. However, no default route was "
 "set: the system does not know how to communicate with hosts on the Internet. "
@@ -899,8 +891,8 @@ msgid ""
 msgstr ""
 "ქსელის ავტოკონფიგურაცია წარმატებით განხორციელდა. თუმცა, ნაგულისხმევი "
 "მარშრუტი არ დაყენებულა: სისტემამ არ იცის, თუ როგორ დაუკავშირდეს კომპიუტერებს "
-"ინტერნეტში. შესაბამისად, ინსტალაცია ვერ გაგრძელდება, თუ არ გაგაჩნიათ  "
-"პირველი საინსტალაციო დისკი, 'Netinst' CD-ROM ან ლოკალურ ქსელში ხელმისაწვდომი "
+"ინტერნეტში. შესაბამისად, ინსტალაცია ვერ გაგრძელდება, თუ არ გაგაჩნიათ პირველი "
+"დასაყენებელი მედია, 'Netinst' CD-ROM ან ლოკალურ ქსელში ხელმისაწვდომი "
 "პაკეტები."
 
 #. Type: boolean
@@ -931,9 +923,8 @@ msgstr "უკაბელო ქსელის ხელახალი კო
 #. IPv6
 #. :sl2:
 #: ../netcfg-dhcp.templates:12001 ../netcfg-dhcp.templates:14001
-#, fuzzy
 msgid "Attempting IPv6 autoconfiguration..."
-msgstr "იქმნება yaboot-ის კონფიგურაცია"
+msgstr "IPv6 ავტომორგების მცდელობა..."
 
 #. Type: text
 #. Description
@@ -941,15 +932,14 @@ msgstr "იქმნება yaboot-ის კონფიგურაცია
 #. :sl2:
 #: ../netcfg-dhcp.templates:13001
 msgid "Waiting for link-local address..."
-msgstr ""
+msgstr "link-local მისამართის მოლოდინი..."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../netcfg-dhcp.templates:16001
-#, fuzzy
 msgid "Configuring the network with DHCPv6"
-msgstr "ქსელის  გამართვა DHCP-ის გამოყენებით"
+msgstr "ქსელის მორგება DHCPv6-ის გამოყენებით"
 
 #. Type: string
 #. Description
@@ -1002,7 +992,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-static.templates:2001
 msgid "Malformed IP address"
-msgstr ""
+msgstr "არასწორი IP მისამართი"
 
 #. Type: error
 #. Description
@@ -1095,7 +1085,7 @@ msgstr "კარიბჭე მიუწვდომელია"
 #. :sl2:
 #: ../netcfg-static.templates:6001
 msgid "The gateway address you entered is unreachable."
-msgstr "თქვენს მიერ შეყვანილი შლუზის მისამართი ხელმიუწვდომელია"
+msgstr "ნაგულისხმები რაუტერის შეყვანილი მისამართი მიუწვდომელია."
 
 #. Type: error
 #. Description
@@ -1136,7 +1126,7 @@ msgstr "სწორია მოცემული ინფორმაცი�
 #. :sl1:
 #: ../netcfg-static.templates:8001
 msgid "Currently configured network parameters:"
-msgstr "ქსელის  ამჟამად დაყენებული პარამეტრები:"
+msgstr "ამჟამად მორგებული ქსელის პარამეტრები:"
 
 #. Type: boolean
 #. Description
