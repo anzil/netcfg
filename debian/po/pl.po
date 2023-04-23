@@ -29,14 +29,16 @@
 # Marcin Owsiany <porridge@debian.org>, 2011.
 # Michał Kułach <michal.kulach@gmail.com>, 2012, 2013, 2014, 2015, 2016, 2017, 2018.
 # Bartosz Feński <fenio@debian.org>, 2020.
+# Matthaiks <kitynska@gmail.com>, 2021, 2022.
+# Łukasz Dulny <BartekChom@poczta.onet.pl>, 2017.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2020-09-11 20:10+0000\n"
-"Last-Translator: Bartosz Feński <fenio@debian.org>\n"
+"PO-Revision-Date: 2023-04-23 13:41+0000\n"
+"Last-Translator: Matthaiks <kitynska@gmail.com>\n"
 "Language-Team: Polish <debian-l10n-polish@lists.debian.org>\n"
 "Language: pl\n"
 "MIME-Version: 1.0\n"
@@ -877,8 +879,8 @@ msgid ""
 "autoconfiguration with a hostname that you provide."
 msgstr ""
 "W tym miejscu możesz ponowić automatyczną konfigurację sieci z użyciem DHCP "
-"(co może pomóc jeśli serwer jest wolny) lub skonfigurować sieć ręcznie. "
-"Niektóre serwery DHCP wymagają by klient przesłał nazwę komputera. Z tego "
+"(co może pomóc, jeśli serwer jest powolny) lub skonfigurować sieć ręcznie. "
+"Niektóre serwery DHCP wymagają, aby klient przesłał nazwę komputera. Z tego "
 "miejsca możesz również ponowić automatyczną konfigurację z tą nazwą."
 
 #. Type: note
