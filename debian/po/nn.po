@@ -27,8 +27,8 @@ msgstr ""
 "Project-Id-Version: nn\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2023-05-06 12:58+0000\n"
-"Last-Translator: Kjetil Sørlund <kjetil@sorlund.no>\n"
+"PO-Revision-Date: 2023-05-14 17:53+0000\n"
+"Last-Translator: Yngve Spjeld-Landro <l10n@landro.net>\n"
 "Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
 "Language: nn\n"
 "MIME-Version: 1.0\n"
@@ -1126,7 +1126,7 @@ msgstr ""
 #. :sl3:
 #: ../netcfg-static.templates:7001
 msgid "IPv6 unsupported on point-to-point links"
-msgstr "IPv6 er ikkje støtta for punkt-til-punkt tilkopling"
+msgstr "IPv6 er ikkje støtta for punkt-til-punkt-tilkoplingar"
 
 #. Type: error
 #. Description
@@ -1137,8 +1137,8 @@ msgid ""
 "IPv6 addresses cannot be configured on point-to-point links.  Please use an "
 "IPv4 address, or go back and select a different network interface."
 msgstr ""
-"IPv6-adresser kan ikkje settast opp på punkt-til-punkt tilkoplingar.  Velg "
-"ei IPv4-adresse eller gå tilbake og vel ei anna nettverkseining."
+"IPv6-adresser kan ikkje settast opp på punkt-til-punkt-tilkoplingar. Vel ei "
+"IPv4-adresse eller gå tilbake og vel ei anna nettverkseining."
 
 #. Type: boolean
 #. Description

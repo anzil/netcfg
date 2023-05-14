@@ -17,13 +17,13 @@
 # Alexander Nyakhaychyk <nyakhaychyk@gmail.com>, 2009.
 # Ihar Hrachyshka <ihar.hrachyshka@gmail.com>, 2007, 2010.
 # Viktar Siarheichyk <viсs@eq.by>, 2014.
-# Viktar Siarheichyk <vics@fsfe.org>, 2014, 2015, 2017, 2018.
+# Viktar Siarheichyk <vics@fsfe.org>, 2014, 2015, 2017, 2018, 2023.
 msgid ""
 msgstr ""
 "Project-Id-Version: be\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2018-07-10 13:44+0300\n"
+"PO-Revision-Date: 2023-04-27 15:36+0300\n"
 "Last-Translator: Viktar Siarheichyk <vics@eq.by>\n"
 "Language-Team: Belarusian <i18n@mova.org>\n"
 "Language: be\n"
@@ -628,7 +628,7 @@ msgstr "Пратакол PPP"
 #. :sl2:
 #: ../netcfg-common.templates:40001
 msgid "IPv6-in-IPv4"
-msgstr "IPv6-in-IPv4"
+msgstr "IPv6-у-IPv4"
 
 #. Type: text
 #. Description
@@ -793,7 +793,7 @@ msgstr "Не знойдзена ніводнай праграмы-кліента
 msgid ""
 "No DHCP client was found. Please make sure, that a DHCP installer component "
 "is installed."
-msgstr ""
+msgstr "Кліент DHCP не знойдзены. Упэўніцеся, што кампанент DHCP ўсталяваны."
 
 #. Type: error
 #. Description
@@ -895,7 +895,6 @@ msgstr "Працягваць без асноўнага маршруту?"
 #. Description
 #. :sl2:
 #: ../netcfg-dhcp.templates:8001
-#, fuzzy
 msgid ""
 "The network autoconfiguration was successful. However, no default route was "
 "set: the system does not know how to communicate with hosts on the Internet. "
@@ -903,11 +902,11 @@ msgid ""
 "have the first image from a set of installation media, a 'Netinst' image, or "
 "packages available on the local network."
 msgstr ""
-"Аўтаматычная наладка сеткі скончылася паспяхова. Але пры гэтым не вызначана "
-"ніводнага асноўнага маршруту: сістэма не ведае, як ёй стасоўвацца з вузламі "
-"internet. Далейшае ўсталяванне будзе магчымае толькі, калі Вы маеце першы "
-"дыск з усталёвачнага набору, або дыск 'Netinst', або пакеты, даступныя праз "
-"мясцовую сетку."
+"Аўтаканфігурацыя сеткі прайшла паспяхова. Аднак стандартны маршрут не быў "
+"усталяваны: сістэма не ведае, як звязвацца з вузламі ў Інтэрнэце. З-за "
+"гэтага будзе немагчыма працягнуць усталяванне, калі няма першага вобраза з "
+"набору ўсталявальнага носьбіту, вобразу «Netinst» або пакетаў, даступных у "
+"лакальнай сетцы."
 
 #. Type: boolean
 #. Description
@@ -1017,6 +1016,8 @@ msgid ""
 "The value you provided is not a usable IPv4 or IPv6 address. Please consult "
 "your network administrator and try again."
 msgstr ""
+"Уведзенае вамі значэнне не ёсць сапраўдным адрасам IPv4 або IPv6. Звярніцеся "
+"да адміністратара сеткі і паўтарыце спробу."
 
 #. Type: string
 #. Description
@@ -1083,7 +1084,7 @@ msgstr ""
 "Увесь трафік, што ідзе за межы Вашай мясцовай сеткі (напрыклад, у internet) "
 "дасылаецца праз гэты маршрутызатар. У пэўных рэдкіх варунках Вы можаце "
 "абыходзіцца без маршрутызытара; у гэтым выпадку можна пакінуць поле пустым. "
-"Калі Вы не ведаеце дакладнага адказу, парайцеся з адміністратарам. "
+"Калі Вы не ведаеце дакладнага адказу, парайцеся з адміністратарам."
 
 #. Type: error
 #. Description
