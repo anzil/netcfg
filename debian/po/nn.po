@@ -27,7 +27,7 @@ msgstr ""
 "Project-Id-Version: nn\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2023-05-14 17:53+0000\n"
+"PO-Revision-Date: 2023-05-16 17:21+0000\n"
 "Last-Translator: Yngve Spjeld-Landro <l10n@landro.net>\n"
 "Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
 "Language: nn\n"
@@ -175,7 +175,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:8001
 msgid "WEP/Open Network"
-msgstr "WEP/opne nettverk"
+msgstr "WEP / ope nettverk"
 
 #. Type: select
 #. Choices
@@ -200,7 +200,7 @@ msgid ""
 "if the network is protected with WPA/WPA2 PSK (Pre-Shared Key)."
 msgstr ""
 "Vel WEP/open viss nettverket er opent eller sikra med WEP. Vel WPA/WPA2 viss "
-"nettverket er verna med WPA/WPA2 PSK (førehandsdelt nøkkel)."
+"nettverket er verna med WPA / WPA2 PSK (førehandsdelt nøkkel)."
 
 #. Type: string
 #. Description
@@ -269,8 +269,8 @@ msgid ""
 "The WEP key '${wepkey}' is invalid. Please refer to the instructions on the "
 "next screen carefully on how to enter your WEP key correctly, and try again."
 msgstr ""
-"WEP-nøkkelen «${wepkey}» er ugyldig. Følgje instruksjonen på neste side om "
-"korleis du skal skrive inn WEP-nøkkelen rett nøye, og prøv igjen."
+"WEP-nøkkelen «${wepkey}» er ugyldig. Følg nøye instruksjonen på neste side "
+"om korleis du skal skrive inn WEP-nøkkelen på rett vis og prøv igjen."
 
 #. Type: error
 #. Description
@@ -287,8 +287,8 @@ msgid ""
 "The WPA/WPA2 PSK passphrase was either too long (more than 64 characters) or "
 "too short (less than 8 characters)."
 msgstr ""
-"WPA/WPA2-PSK-passfrasen var enten for lang (meir enn 64 teikn) eller for "
-"kort (mindre enn 8 teikn)."
+"WPA/WPA2-PSK-passfrasa var enten for lang (meir enn 64 teikn) eller for kort "
+"(færre enn 8 teikn)."
 
 #. Type: string
 #. Description
@@ -305,7 +305,7 @@ msgid ""
 "Enter the passphrase for WPA/WPA2 PSK authentication. This should be the "
 "passphrase defined for the wireless network you are trying to use."
 msgstr ""
-"Skriv inn passordet for WPA/WPA2 PSK- autentifisering. Dette må vera "
+"Skriv inn passordet for WPA / WPA2 PSK-autentisering. Dette må vera "
 "passordet som er sett for det trådlause nettverket du prøver å bruka."
 
 #. Type: error
@@ -331,7 +331,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:14001
 msgid "Attempting to exchange keys with the access point..."
-msgstr "Prøver å byte nøklar med tilgangspunktet…"
+msgstr "Prøver å byte nøklar med tilgangspunktet …"
 
 #. Type: text
 #. Description
@@ -365,8 +365,8 @@ msgid ""
 "The exchange of keys and association with the access point failed. Please "
 "check the WPA/WPA2 parameters you provided."
 msgstr ""
-"Utveksling av nøklar og tilknytingar med tilgangspunktet mislyktes. Sjekk "
-"WPA/WPA2-parametra du oppga."
+"Utveksling av nøklar og tilknytingar med tilgangspunktet mislykkast. Sjekk "
+"WPA/WPA2-parametrane du oppgav."
 
 #. Type: string
 #. Description
@@ -421,10 +421,9 @@ msgid ""
 "${maxhostnamelen} characters long, and may not begin or end with a minus "
 "sign."
 msgstr ""
-"Eit gyldig vertsnamn kan berre innehalda siffera 0-9, dei små og store "
-"bokstavane a-z, A-Z og minusteiknet. Det kan ikkje vera lengre enn "
-"${maxhostnamelen} teikn langt ,og kan ikkje byrja eller slutta med eit "
-"minusteikn."
+"Eit gyldig vertsnamn kan berre innehalda tala 0-9, små og store bokstavar (a-"
+"z, A-Z) og minusteiknet. Det kan ikkje vera lenger enn ${maxhostnamelen} "
+"teikn langt og kan ikkje byrja eller slutta med eit minusteikn."
 
 #. Type: error
 #. Description
@@ -459,8 +458,8 @@ msgid ""
 "No network interfaces were found. The installation system was unable to find "
 "a network device."
 msgstr ""
-"Fann ingen nettverksgrensesnitt. Installasjonsytemet klarte ikkje finne noko "
-"nettverkseining."
+"Fann ingen nettverksgrensesnitt. Installasjonsystemet klarte ikkje å finne "
+"noka nettverkseining."
 
 #. Type: error
 #. Description
@@ -481,7 +480,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:23001
 msgid "Kill switch enabled on ${iface}"
-msgstr "Drep switch på ${iface}"
+msgstr "Av-brytaren på ${iface} er tilgjengeleg"
 
 #. Type: note
 #. Description
@@ -494,8 +493,8 @@ msgid ""
 "\". If you intend to use this interface, please switch it on before "
 "continuing."
 msgstr ""
-"${iface} synes å vere fysisk slått av. Viss du vil bruke denne "
-"nettverkstilkoplinga må du slå han på."
+"${iface} verkar å vera fysisk slått av. Viss du vil bruke denne "
+"nettverkstilkoplinga, må du slå han på."
 
 #. Type: select
 #. Choices
@@ -507,7 +506,7 @@ msgstr ""
 #. You MUST NOT use commas inside choices
 #: ../netcfg-common.templates:24001
 msgid "Infrastructure (Managed) network"
-msgstr "Infrastruktur (Handtert) nettverk"
+msgstr "Infrastrukturnettverk (styrt)"
 
 #. Type: select
 #. Choices
@@ -537,9 +536,9 @@ msgid ""
 "point of some sort, your network is Managed. If another computer is your "
 "'access point', then your network may be Ad-hoc."
 msgstr ""
-"Trådlause nettverk er anten handterte eller ad-hoc. Viss du brukar eit "
-"verkeleg tilgangspunkt, er nettverket ditt handtert. Viss ei anna datamaskin "
-"er «tilgangspunktet» ditt, er nettverket ad-hoc."
+"Trådlause nettverk er anten styrte eller ad-hoc. Viss du brukar eit verkeleg "
+"tilgangspunkt, er nettverket ditt styrt. Viss ei anna datamaskin er "
+"«tilgangspunktet» ditt, er nettverket ad-hoc."
 
 #. Type: text
 #. Description
@@ -553,14 +552,14 @@ msgstr "Oppsett av trådlaust nettverk"
 #. :sl2:
 #: ../netcfg-common.templates:26001
 msgid "Searching for wireless access points..."
-msgstr "Søkjer etter trådlause tilgangspunkt …"
+msgstr "Søkjer etter trådlause tilgangspunkt …"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:29001
 msgid "Detecting link on ${interface}; please wait..."
-msgstr "Finn link på ${interface}; vent litt …"
+msgstr "Finn link på ${interface}; vent litt …"
 
 #. Type: text
 #. Description
@@ -895,7 +894,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-dhcp.templates:8001
 msgid "Continue without a default route?"
-msgstr "Gå vidare utan standard rute ut?"
+msgstr "Gå vidare utan standardrute ut?"
 
 #. Type: boolean
 #. Description
@@ -908,8 +907,8 @@ msgid ""
 "have the first image from a set of installation media, a 'Netinst' image, or "
 "packages available on the local network."
 msgstr ""
-"Nettverket blei sett opp automatisk. Men det er ikkje sett nokon standard "
-"rute ut, så systemet ditt veit ikkje korleis det skal kommunisere med andre "
+"Nettverket blei sett opp automatisk. Men det er ikkje sett noka standardrute "
+"ut, så systemet ditt veit ikkje korleis det skal kommunisere med andre "
 "maskiner på internett. Dette vil gjere det umogeleg å halde fram med "
 "installasjonen dersom du ikkje har det fyrste filavtrykket frå "
 "installasjonsmediet, eit 'Netinst'-avtrykk eller pakkar tilgjengeleg på det "
@@ -923,8 +922,8 @@ msgid ""
 "If you are unsure, you should not continue without a default route: contact "
 "your local network administrator about this problem."
 msgstr ""
-"Viss du ikkje er sikker, bør du ikkje halde fram utan ei standard rute ut. "
-"Ta kontakt med din lokale nettverksadministrator om dette problemet."
+"Viss du ikkje er sikker, bør du ikkje halde fram utan ei standardrute ut. Ta "
+"kontakt med din lokale nettverksadministrator om dette problemet."
 
 #. Type: text
 #. Description
