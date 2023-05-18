@@ -27,7 +27,7 @@ msgstr ""
 "Project-Id-Version: nn\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2023-05-16 17:21+0000\n"
+"PO-Revision-Date: 2023-05-17 23:53+0000\n"
 "Last-Translator: Yngve Spjeld-Landro <l10n@landro.net>\n"
 "Language-Team: Norwegian Nynorsk <i18n-nn@lister.ping.uio.no>\n"
 "Language: nn\n"
@@ -79,7 +79,7 @@ msgid ""
 "If you are setting up a home network, you can make something up, but make "
 "sure you use the same domain name on all your computers."
 msgstr ""
-"Domenenamnet er den delen av Internett-adressa som ligg til høgre for "
+"Domenenamnet er den delen av internettadressa som ligg til høgre for "
 "vertsnamnet. Domenenamnet sluttar ofte på «.no», «.com», «.net» eller «."
 "org». Dersom du set opp eit heimenettverk, kan du finna på eit domenenamn "
 "sjølv, men pass på at du brukar det same på alle datamaskinene."
@@ -155,7 +155,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:7001
 msgid "Attempting to find an available wireless network failed."
-msgstr "Forsøket på å finna eit tilgjengeleg trådlaust nettverk var mislukka."
+msgstr "Klarte ikkje å finna eit tilgjengeleg trådlaust nettverk."
 
 #. Type: string
 #. Description
@@ -672,7 +672,7 @@ msgstr "Ukjent grensesnitt"
 #. :sl1:
 #: ../netcfg-common.templates:47001
 msgid "Storing network settings..."
-msgstr "Lagrar nettverksinnstillingar …"
+msgstr "Lagrar nettverksinnstillingar …"
 
 #. Type: text
 #. Description
@@ -739,7 +739,7 @@ msgstr "Trådlaust nettverk:"
 #. :sl1:
 #: ../netcfg-common.templates:52002
 msgid "Select the wireless network to use during the installation process."
-msgstr "Vel det trådlause nettverket du vil bruka seinare i installasjonen."
+msgstr "Vel det trådlause nettverket du vil bruka under installasjonen."
 
 #. Type: string
 #. Description
@@ -764,7 +764,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-dhcp.templates:1001
 msgid "Most other users can just leave this blank."
-msgstr "Dei fleste andre brukarar kan la dette feltet stå tomt."
+msgstr "Dei fleste andre brukarane kan la dette feltet stå tomt."
 
 #. Type: text
 #. Description
@@ -973,7 +973,7 @@ msgstr "IP-adresse:"
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "The IP address is unique to your computer and may be:"
-msgstr "IP-adressen er unik for datamaskinen din og kan vera:"
+msgstr "IP-adressa er unik for datamaskina di og kan vera:"
 
 #. Type: string
 #. Description
@@ -1117,7 +1117,7 @@ msgid ""
 "You may have made an error entering your IP address, netmask and/or gateway."
 msgstr ""
 "Du kan ha oppgjeve feil IP-adresse, nettmaske og/eller adresse til "
-"standardrutar."
+"standardrutaren."
 
 #. Type: error
 #. Description
