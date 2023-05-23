@@ -1,0 +1,2 @@
+netcfg source: untranslatable-debconf-templates *debian/netcfg-common.templates:277*
+netcfg source: untranslatable-debconf-templates *debian/netcfg-common.templates:317*
