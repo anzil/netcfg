@@ -1,3 +1,14 @@
+netcfg (1.187) unstable; urgency=medium
+
+  * Team upload
+
+  [ Updated translations ]
+  * Belarusian (be.po) by Viktar Siarheichyk
+  * Bengali (bn.po) by Indrani Roy
+  * Norwegian Nynorsk (nn.po) by Yngve Spjeld-Landro
+
+ -- Holger Wansing <hwansing@mailbox.org>  Tue, 23 May 2023 20:24:01 +0200
+
 netcfg (1.186) unstable; urgency=medium
 
   * Team upload
