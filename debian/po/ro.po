@@ -39,8 +39,8 @@ msgstr ""
 "Project-Id-Version: ro\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2021-06-17 12:33+0000\n"
-"Last-Translator: Christian Eichert <c@zp1.net>\n"
+"PO-Revision-Date: 2023-06-19 12:51+0000\n"
+"Last-Translator: NicolaeFericitu <cni@disroot.org>\n"
 "Language-Team: Romanian <debian-l10n-romanian@lists.debian.org>\n"
 "Language: ro\n"
 "MIME-Version: 1.0\n"
@@ -55,7 +55,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:2001
 msgid "Auto-configure networking?"
-msgstr "Se auto-configurează rețeaua?"
+msgstr "Se autoconfigurează rețeaua?"
 
 #. Type: boolean
 #. Description
@@ -150,7 +150,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:6001 ../netcfg-common.templates:7001
 msgid "Wireless ESSID for ${iface}:"
-msgstr "ESSID radio pentru ${iface}:"
+msgstr "ESSID fără fir pentru ${iface}:"
 
 #. Type: string
 #. Description
@@ -757,7 +757,7 @@ msgstr "Rețeaua fără fir:"
 #. :sl1:
 #: ../netcfg-common.templates:52002
 msgid "Select the wireless network to use during the installation process."
-msgstr "Alegeți rețeaua fără fir de folosit în timpul procesul de instalare."
+msgstr "Alegeți rețeaua fără fir de folosit în timpul procesului de instalare."
 
 #. Type: string
 #. Description
@@ -797,7 +797,7 @@ msgstr "Se configurează rețeaua cu DHCP"
 #. :sl1:
 #: ../netcfg-dhcp.templates:4001
 msgid "Network autoconfiguration has succeeded"
-msgstr "Auto-configurarea rețelei a reușit"
+msgstr "Autoconfigurarea rețelei a reușit"
 
 #. Type: error
 #. Description
@@ -832,7 +832,7 @@ msgstr "Procesul de configurare DHCP a fost abandonat."
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Retry network autoconfiguration"
-msgstr "Reîncearcă auto-configurarea rețelei"
+msgstr "Reîncearcă autoconfigurarea rețelei"
 
 #. Type: select
 #. Choices
@@ -842,7 +842,7 @@ msgstr "Reîncearcă auto-configurarea rețelei"
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Retry network autoconfiguration with a DHCP hostname"
-msgstr "Reîncearcă auto-configurarea rețelei cu un nume DHCP"
+msgstr "Reîncearcă autoconfigurarea rețelei cu un nume DHCP"
 
 #. Type: select
 #. Choices
@@ -882,18 +882,18 @@ msgid ""
 "by the client, so you can also choose to retry DHCP network "
 "autoconfiguration with a hostname that you provide."
 msgstr ""
-"Aici puteți să alegeți să reîncercați auto-configurarea rețelei prin "
-"DHCP(care s-ar putea să reușească dacă serverul DHCP are nevoie de mult timp "
+"Aici puteți să alegeți să reîncercați autoconfigurarea rețelei prin DHCP "
+"(care s-ar putea să reușească dacă serverul DHCP are nevoie de mult timp "
 "pentru a răspunde) sau să configurați rețeaua manual. Unele servere DHCP "
-"necesită precizarea unui nume DHCP de către client, deci puteți reîncerca "
-"auto-configurarea prin DHCP cu un nume de sistem."
+"necesită precizarea unui nume DHCP de către client, puteți reîncerca "
+"autoconfigurarea prin DHCP cu un nume de sistem."
 
 #. Type: note
 #. Description
 #. :sl1:
 #: ../netcfg-dhcp.templates:7001
 msgid "Network autoconfiguration failed"
-msgstr "Auto-configurarea rețelei a eșuat"
+msgstr "Autoconfigurarea rețelei a eșuat"
 
 #. Type: note
 #. Description
@@ -1010,7 +1010,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "You can also optionally append a CIDR netmask (such as \"/24\")."
-msgstr "Puteți menționa și o mască de rețea CIDR (cum ar fi „/24”)."
+msgstr "Puteți menționa și o mască de rețea CIDR (cum ar fi \"/24\")."
 
 #. Type: string
 #. Description
