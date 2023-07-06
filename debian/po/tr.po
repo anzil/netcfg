@@ -24,21 +24,21 @@
 # Tobias Quathamer <toddy@debian.org>, 2007.
 # Translations taken from ICU SVN on 2007-09-09
 # Ömer Fadıl USTA <omer_fad@hotmail.com>, 1999.
-# Fatih Altun <fatih.altun@pardus.org.tr>, 2021.
+# Fatih Altun <fatih.altun@pardus.org.tr>, 2021-2023.
 #
 msgid ""
 msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2021-07-08 13:18+0300\n"
+"PO-Revision-Date: 2023-07-05 19:50+0000\n"
 "Last-Translator: Fatih Altun <fatih.altun@pardus.org.tr>\n"
 "Language-Team: Debian L10N Turkish\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #. Type: boolean
 #. Description
@@ -429,7 +429,7 @@ msgid ""
 "${maxhostnamelen} characters long, and may not begin or end with a minus "
 "sign."
 msgstr ""
-"Geçerli bir makine adı; sadece 0-9 arasında rakamlar,  a-z veya A-Z arasında "
+"Geçerli bir makine adı; sadece 0-9 arasında rakamlar, a-z veya A-Z arasında "
 "Türkçeye özel olmayan küçük ve büyük harfler ve eksi ('-') işareti içermeli; "
 "en fazla ${maxhostnamelen} uzunluğunda olmalıdır ve bu adın başında ve "
 "sonunda eksi işareti bulunmamalıdır."
@@ -1132,7 +1132,7 @@ msgstr ""
 #. :sl3:
 #: ../netcfg-static.templates:7001
 msgid "IPv6 unsupported on point-to-point links"
-msgstr "IPv6, noktadan noktaya bağlantılarda desteklenmez."
+msgstr "IPv6, noktadan noktaya bağlantılarda desteklenmez"
 
 #. Type: error
 #. Description
