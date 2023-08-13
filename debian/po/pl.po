@@ -37,7 +37,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2023-04-28 19:28+0000\n"
+"PO-Revision-Date: 2023-08-03 08:07+0000\n"
 "Last-Translator: Matthaiks <kitynska@gmail.com>\n"
 "Language-Team: Polish <debian-l10n-polish@lists.debian.org>\n"
 "Language: pl\n"
@@ -187,7 +187,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:8001
 msgid "WEP/Open Network"
-msgstr "WEP/Sieć Otwarta"
+msgstr "WEP/Sieć otwarta"
 
 #. Type: select
 #. Choices
@@ -454,8 +454,8 @@ msgid ""
 "An error occurred and the network configuration process has been aborted. "
 "You may retry it from the installation main menu."
 msgstr ""
-"Wystąpił błąd i proces konfiguracji sieci został przerwany. Można go ponowić "
-"korzystając z menu głównego instalatora."
+"Wystąpił błąd i proces konfiguracji sieci został przerwany. Można go "
+"ponowić, korzystając z menu głównego instalatora."
 
 #. Type: error
 #. Description
