@@ -1,3 +1,16 @@
+netcfg (1.188) unstable; urgency=medium
+
+  * Team upload
+
+  [ Updated translations ]
+  * Malayalam (ml.po) by Anish Sheela
+  * Polish (pl.po) by Matthaiks
+  * Romanian (ro.po) by NicolaeFericitu
+  * Turkish (tr.po) by Fatih Altun
+  * Traditional Chinese (zh_TW) by Chang-Chia Tseng
+
+ -- Holger Wansing <hwansing@mailbox.org>  Sun, 24 Sep 2023 11:17:42 +0200
+
 netcfg (1.187) unstable; urgency=medium
 
   * Team upload
