@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2023-11-22 04:07+0000\n"
+"PO-Revision-Date: 2023-12-10 18:08+0000\n"
 "Last-Translator: omwani <omwani03+gitlab@gmail.com>\n"
 "Language-Team: CDAC_DI\n"
 "Language: mr\n"
@@ -779,6 +779,8 @@ msgid ""
 "No DHCP client was found. Please make sure, that a DHCP installer component "
 "is installed."
 msgstr ""
+"कोणताही DHCP क्लायंट आढळला नाही. कृपया खात्री करा, की DHCP इंस्टॉलर घटक स्थापित केला "
+"आहे."
 
 #. Type: error
 #. Description
@@ -880,7 +882,6 @@ msgstr "मूलनिर्धारित मार्गाशिवाय �
 #. Description
 #. :sl2:
 #: ../netcfg-dhcp.templates:8001
-#, fuzzy
 msgid ""
 "The network autoconfiguration was successful. However, no default route was "
 "set: the system does not know how to communicate with hosts on the Internet. "
@@ -888,10 +889,10 @@ msgid ""
 "have the first image from a set of installation media, a 'Netinst' image, or "
 "packages available on the local network."
 msgstr ""
-"नेटवर्क स्वयंचलित संरचना यशस्वी झाली. परंतु कोणताही मूलनिर्धारित मार्ग निर्धारित केलेला "
-"नाही, महाजालावरील इतर यजमानांशी दळणवळण कसे करायचे याचे ज्ञान या प्रणालीला प्राप्त "
-"झालेले नाही. यामुळे आपल्याकडे अधिष्ठापनेची प्रथम सीडी-रॉम, 'नेटइन्स्ट'सीडी-रॉम अथवा "
-"स्थानिक नेटवर्कवर पॅकेजेस उपलब्ध नसतील तर अधिष्ठापना पुढे चालू ठेवणे अशक्य होईल."
+"नेटवर्क ऑटोकॉन्फिगरेशन यशस्वी झाले. तथापि, कोणताही डीफॉल्ट मार्ग सेट केलेला नाही: "
+"इंटरनेटवर होस्टशी संवाद कसा साधायचा हे सिस्टमला माहित नाही. तुमच्याकडे इंस्टॉलेशन "
+"मीडियाच्या संचाची पहिली इमेज, 'Netinst' इमेज किंवा स्थानिक नेटवर्कवर उपलब्ध पॅकेजेस "
+"नसल्यास इंस्टॉलेशन सुरू ठेवणे अशक्य होईल."
 
 #. Type: boolean
 #. Description
@@ -1000,6 +1001,8 @@ msgid ""
 "The value you provided is not a usable IPv4 or IPv6 address. Please consult "
 "your network administrator and try again."
 msgstr ""
+"तुम्ही दिलेले मूल्य वापरण्यायोग्य IPv4 किंवा IPv6 पत्ता नाही. कृपया तुमच्या नेटवर्क "
+"प्रशासकाचा सल्ला घ्या आणि पुन्हा प्रयत्न करा."
 
 #. Type: string
 #. Description
