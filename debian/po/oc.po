@@ -8,7 +8,7 @@
 # This file is distributed under the same license as the debian-installer package.
 # Yannig MARCHEGAY <yannick.marchegay@lokanova.com>, 2006.
 # Cédric VALMARY <cvalmary@yahoo.fr>, 2016.
-# Quentin PAGÈS <quentinantonin@free.fr>, 2020.
+# Quentin PAGÈS <quentinantonin@free.fr>, 2020, 2022.
 #
 #
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Project-Id-Version: debian-installer sublevel1\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2020-11-15 18:28+0000\n"
+"PO-Revision-Date: 2023-05-20 08:52+0000\n"
 "Last-Translator: Quentin PAGÈS <quentinantonin@free.fr>\n"
 "Language-Team: Occitan (post 1500) <ubuntu-l10n-oci@lists.ubuntu.com>\n"
 "Language: oc\n"
@@ -1148,10 +1148,10 @@ msgid ""
 " nameservers   = ${nameservers}"
 msgstr ""
 " interfàcia = ${interface}\n"
-" adreçaip = ${ipaddress}↵\n"
-" masquetaret = ${netmask}↵\n"
-" palanca = ${gateway}↵\n"
-" puntapunt = ${pointopoint}↵\n"
+" adreçaip = ${ipaddress}\n"
+" masquetaret = ${netmask}\n"
+" palanca = ${gateway}\n"
+" puntapunt = ${pointopoint}\n"
 " servidordenoms = ${nameservers}"
 
 #. Type: text
