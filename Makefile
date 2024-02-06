@@ -13,9 +13,11 @@ NETCFG_STATIC_O	= netcfg-static.o static.o ethtool-lite.o
 
 WIRELESS	= 1
 NM		= 1
+NETPLAN		= 1
 ifneq ($(DEB_HOST_ARCH_OS),linux)
 WIRELESS	= 0
 NM		= 0
+NETPLAN		= 0
 endif
 ifeq ($(DEB_HOST_ARCH),s390)
 WIRELESS	= 0
@@ -34,6 +36,10 @@ endif
 ifneq ($(NM),0)
 CFLAGS		+= -DNM
 NETCFG_O	+= nm-conf.o
+endif
+ifneq ($(NETPLAN),0)
+CFLAGS		+= -DNETPLAN
+NETCFG_O	+= netplan-conf.o
 endif
 
 ifneq (,$(findstring noopt,$(DEB_BUILD_OPTIONS)))

@@ -341,15 +341,15 @@ _Description: Configure the network
 
 Template: netcfg/target_network_config
 Type: select
-Choices-C: nm_config, ifupdown, loopback
-Choices: Network Manager, ifupdown (/etc/network/interfaces), No network configuration
+Choices-C: netplan, nm_config, ifupdown, loopback
+Choices: Netplan, Network Manager, ifupdown (/etc/network/interfaces), No network configuration
 Description: for internal use; can be preseeded
  Specifies what kind of network connection management tool should be
  configured post-installation if multiple are available. Automatic
- selection is used in this order when not specified: network-manager if
- available (on Linux only), ethernet configuration through ifupdown on wired
- installation and loopback configuration through ifupdown on wireless
- installations.
+ selection is used in this order when not specified: Netplan if
+ available (on Linux only), network-manager if available (on Linux only),
+ ethernet configuration through ifupdown on wired installation and loopback
+ configuration through ifupdown on wireless installations.
 
 Template: netcfg/link_wait_timeout
 Type: string
