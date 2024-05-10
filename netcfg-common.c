@@ -125,11 +125,20 @@ int inet_ptom (int af, const char *src, unsigned int *dst)
  */
 const char *inet_mtop (int af, unsigned int src, char *dst, socklen_t len)
 {
-    struct in_addr addr;
-    
-    inet_mton(AF_INET, src, &addr);
-    
-    return inet_ntop (af, &addr, dst, len);
+    if (af == AF_INET) {
+        struct in_addr addr;
+
+        inet_mton(af, src, &addr);
+        return inet_ntop(af, &addr, dst, len);
+    } else if (af == AF_INET6) {
+        struct in6_addr *addr6;
+
+        inet_mton(af, src, &addr6);
+        return inet_ntop(af, &addr6, dst, len);
+    } else {
+        di_warning("Unknown address family passed to inet_mtop: %i", af);
+        return NULL;
+    }
 }
 
 /* convert a mask length (eg 24) in +src+ into the struct in_addr it corresponds

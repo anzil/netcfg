@@ -554,7 +554,7 @@ int netcfg_get_static(struct debconfclient *client, struct netcfg_interface *ifa
 {
     char *nameservers = NULL;
     char *none;
-    char netmask[INET_ADDRSTRLEN];
+    char netmask[NETCFG_ADDRSTRLEN];
 
     enum { BACKUP, GET_HOSTNAME, GET_IPADDRESS, GET_POINTOPOINT, GET_NETMASK,
            GET_GATEWAY, GATEWAY_UNREACHABLE, GET_NAMESERVERS, CONFIRM,
@@ -657,7 +657,7 @@ int netcfg_get_static(struct debconfclient *client, struct netcfg_interface *ifa
             break;
 
         case CONFIRM:
-            inet_mtop(AF_INET, iface->masklen, netmask, INET_ADDRSTRLEN);
+            inet_mtop(iface->address_family, iface->masklen, netmask, NETCFG_ADDRSTRLEN);
             debconf_subst(client, "netcfg/confirm_static", "interface", iface->name);
             debconf_subst(client, "netcfg/confirm_static", "ipaddress", empty_str(iface->ipaddress) ? none : iface->ipaddress);
             debconf_subst(client, "netcfg/confirm_static", "pointopoint", empty_str(iface->pointopoint) ? none : iface->pointopoint);
