@@ -338,7 +338,7 @@ static int netcfg_activate_static_ipv4(struct debconfclient *client,
     if (!empty_str(interface->pointopoint)) {
         snprintf(buf, sizeof(buf), "route add %s", interface->pointopoint);
         /* avoid using a second buffer */
-        di_snprintfcat(buf, sizeof(buf), "%s", interface->ipaddress);
+        di_snprintfcat(buf, sizeof(buf), " %s", interface->ipaddress);
         di_info("executing: %s", buf);
         rv |= di_exec_shell_log(buf);
     } else if (!empty_str(interface->gateway)) {
