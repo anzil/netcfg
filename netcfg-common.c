@@ -1680,8 +1680,22 @@ int netcfg_gateway_reachable(const struct netcfg_interface *interface)
     inet_pton(interface->address_family, interface->gateway, &gw_addr);
 
     if (interface->address_family == AF_INET) {
+        if (interface->masklen == 32) {
+            /* Special case for single-address networks.  We'll handle
+             * routing manually in this case.
+             */
+            return 1;
+        }
+
         return (gw_addr.in4.s_addr && ((gw_addr.in4.s_addr & mask.in4.s_addr) == net.in4.s_addr));
     } else if (interface->address_family == AF_INET6) {
+        if (interface->masklen == 128) {
+            /* Special case for single-address networks.  We'll handle
+             * routing manually in this case.
+             */
+            return 1;
+        }
+
         if ((ntohs(gw_addr.in6.s6_addr16[0]) & 0xffc0) == (0xfe80 & 0xffc0)) {
             return 1;
         }
