@@ -2,6 +2,7 @@ netcfg (1.189) UNRELEASED; urgency=medium
 
   * netcfg_activate_static_*: Add more logging.
   * Fix display of IPv6 netmasks in netcfg/confirm_static (closes: #701139).
+  * Handle routing for single-address netmasks (closes: #1064005).
 
  -- Colin Watson <cjwatson@debian.org>  Fri, 10 May 2024 10:55:17 +0100
 

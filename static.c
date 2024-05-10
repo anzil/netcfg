@@ -342,6 +342,12 @@ static int netcfg_activate_static_ipv4(struct debconfclient *client,
         di_info("executing: %s", buf);
         rv |= di_exec_shell_log(buf);
     } else if (!empty_str(interface->gateway)) {
+        if (interface->masklen == 32) {
+            snprintf(buf, sizeof(buf), "route add -interface %s %s", interface->gateway, interface->ipaddress);
+            di_info("executing: %s", buf);
+            rv |= di_exec_shell_log(buf);
+        }
+
         snprintf(buf, sizeof(buf), "route add default %s", interface->gateway);
         di_info("executing: %s", buf);
         rv |= di_exec_shell_log(buf);
@@ -381,6 +387,8 @@ static int netcfg_activate_static_ipv4(struct debconfclient *client,
     }
     else if (!empty_str(interface->gateway)) {
         snprintf(buf, sizeof(buf), "ip route add default via %s", interface->gateway);
+        if (interface->masklen == 32)
+            di_snprintfcat(buf, sizeof(buf), " dev %s onlink", interface->name);
         di_info("executing: %s", buf);
         rv |= di_exec_shell_log(buf);
     }
@@ -455,6 +463,12 @@ static int netcfg_activate_static_ipv6(struct debconfclient *client,
     rv |= di_exec_shell_log(buf);
     
     if (!empty_str(interface->gateway)) {
+        if (interface->masklen == 128) {
+            snprintf(buf, sizeof(buf), "/lib/freebsd/route add -inet6 -interface %s %s", interface->gateway, interface->ipaddress);
+            di_info("executing: %s", buf);
+            rv |= di_exec_shell_log(buf);
+        }
+
         snprintf(buf, sizeof(buf), "/lib/freebsd/route add -inet6 default %s", interface->gateway);
         di_info("executing: %s", buf);
         rv |= di_exec_shell_log(buf);
@@ -491,6 +505,8 @@ static int netcfg_activate_static_ipv6(struct debconfclient *client,
 
     if (!empty_str(interface->gateway)) {
         snprintf(buf, sizeof(buf), "ip route add default via %s dev %s", interface->gateway, interface->name);
+        if (interface->masklen == 128)
+            di_snprintfcat(buf, sizeof(buf), " onlink");
         di_info("executing: %s", buf);
         rv |= di_exec_shell_log(buf);
     }

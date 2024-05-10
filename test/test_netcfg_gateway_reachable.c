@@ -41,6 +41,21 @@ START_TEST(test_netcfg_gateway_reachable_v4_22)
 }
 END_TEST
 
+START_TEST(test_netcfg_gateway_reachable_v4_32)
+{
+	struct netcfg_interface iface;
+	netcfg_interface_init(&iface);
+
+	strcpy(iface.ipaddress, "192.168.1.2");
+	strcpy(iface.gateway, "192.168.1.1");
+	iface.masklen = 32;
+	iface.address_family = AF_INET;
+
+	ck_assert_msg (netcfg_gateway_reachable(&iface),
+	             "Gateway erroneously unreachable");
+}
+END_TEST
+
 START_TEST(test_netcfg_gateway_reachable_v6_64)
 {
 	struct netcfg_interface iface;
@@ -81,6 +96,21 @@ START_TEST(test_netcfg_gateway_reachable_v6_48)
 }
 END_TEST
 
+START_TEST(test_netcfg_gateway_reachable_v6_128)
+{
+	struct netcfg_interface iface;
+	netcfg_interface_init(&iface);
+	
+	strcpy(iface.ipaddress, "2001:3:5:7::71");
+	strcpy(iface.gateway, "2001:3:5::1");
+	iface.masklen = 128;
+	iface.address_family = AF_INET6;
+	
+	ck_assert_msg (netcfg_gateway_reachable(&iface),
+	             "Gateway erroneously unreachable");
+}
+END_TEST
+
 START_TEST(test_netcfg_gateway_reachable_v6_fe80)
 {
 	struct netcfg_interface iface;
@@ -111,8 +141,10 @@ Suite *test_netcfg_gateway_reachable_suite (void)
 	TCase *tc = tcase_create ("netcfg_gateway_reachable");
 	tcase_add_test (tc, test_netcfg_gateway_reachable_v4_24);
 	tcase_add_test (tc, test_netcfg_gateway_reachable_v4_22);
+	tcase_add_test (tc, test_netcfg_gateway_reachable_v4_32);
 	tcase_add_test (tc, test_netcfg_gateway_reachable_v6_64);
 	tcase_add_test (tc, test_netcfg_gateway_reachable_v6_48);
+	tcase_add_test (tc, test_netcfg_gateway_reachable_v6_128);
 	tcase_add_test (tc, test_netcfg_gateway_reachable_v6_fe80);
 	
 	suite_add_tcase (s, tc);
