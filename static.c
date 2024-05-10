@@ -302,6 +302,7 @@ static int netcfg_activate_static_ipv4(struct debconfclient *client,
 
     buf[sizeof(buf) - 1] = '\0';
 
+    di_info("executing: %s", buf);
     /* NB: unfortunately we cannot use di_exec_shell_log() here, as the active
      * translator would capture its pipe and make it hang forever. */
     rv |= di_exec_shell(buf);
@@ -314,9 +315,11 @@ static int netcfg_activate_static_ipv4(struct debconfclient *client,
 
     /* Flush all previous addresses, routes */
     snprintf(buf, sizeof(buf), "ifconfig %s inet 0 down", interface->name);
+    di_info("executing: %s", buf);
     rv |= di_exec_shell_log(buf);
 
     snprintf(buf, sizeof(buf), "ifconfig %s up", interface->name);
+    di_info("executing: %s", buf);
     rv |= di_exec_shell_log(buf);
 
     snprintf(buf, sizeof(buf), "ifconfig %s %s",
@@ -336,9 +339,11 @@ static int netcfg_activate_static_ipv4(struct debconfclient *client,
         snprintf(buf, sizeof(buf), "route add %s", interface->pointopoint);
         /* avoid using a second buffer */
         di_snprintfcat(buf, sizeof(buf), "%s", interface->ipaddress);
+        di_info("executing: %s", buf);
         rv |= di_exec_shell_log(buf);
     } else if (!empty_str(interface->gateway)) {
         snprintf(buf, sizeof(buf), "route add default %s", interface->gateway);
+        di_info("executing: %s", buf);
         rv |= di_exec_shell_log(buf);
     }
 #else
@@ -349,9 +354,11 @@ static int netcfg_activate_static_ipv4(struct debconfclient *client,
 
     /* Flush all previous addresses, routes */
     snprintf(buf, sizeof(buf), "ip -f inet addr flush dev %s", interface->name);
+    di_info("executing: %s", buf);
     rv |= di_exec_shell_log(buf);
 
     snprintf(buf, sizeof(buf), "ip -f inet route flush dev %s", interface->name);
+    di_info("executing: %s", buf);
     rv |= di_exec_shell_log(buf);
 
     /* Add the new IP address, P-t-P peer (if necessary) and netmask */
@@ -369,10 +376,12 @@ static int netcfg_activate_static_ipv4(struct debconfclient *client,
     if (!empty_str(interface->pointopoint))
     {
         snprintf(buf, sizeof(buf), "ip route add default via %s dev %s", interface->pointopoint, interface->name);
+        di_info("executing: %s", buf);
         rv |= di_exec_shell_log(buf);
     }
     else if (!empty_str(interface->gateway)) {
         snprintf(buf, sizeof(buf), "ip route add default via %s", interface->gateway);
+        di_info("executing: %s", buf);
         rv |= di_exec_shell_log(buf);
     }
 #endif
@@ -404,6 +413,7 @@ static int netcfg_activate_static_ipv6(struct debconfclient *client,
 
     buf[sizeof(buf) - 1] = '\0';
 
+    di_info("executing: %s", buf);
     /* NB: unfortunately we cannot use di_exec_shell_log() here, as the active
      * translator would capture its pipe and make it hang forever. */
     rv |= di_exec_shell(buf);
@@ -420,6 +430,7 @@ static int netcfg_activate_static_ipv6(struct debconfclient *client,
 
     buf[sizeof(buf) - 1] = '\0';
 
+    di_info("executing: %s", buf);
     rv |= di_exec_shell(buf);
 
 #elif defined(__FreeBSD_kernel__)
@@ -430,9 +441,11 @@ static int netcfg_activate_static_ipv6(struct debconfclient *client,
     
     /* Flush all previous addresses, routes */
     snprintf(buf, sizeof(buf), "ifconfig %s inet 0 down", interface->name);
+    di_info("executing: %s", buf);
     rv |= di_exec_shell_log(buf);
     
     snprintf(buf, sizeof(buf), "ifconfig %s up", interface->name);
+    di_info("executing: %s", buf);
     rv |= di_exec_shell_log(buf);
     
     snprintf(buf, sizeof(buf), "ifconfig %s inet6 %s prefixlen %i",
@@ -443,6 +456,7 @@ static int netcfg_activate_static_ipv6(struct debconfclient *client,
     
     if (!empty_str(interface->gateway)) {
         snprintf(buf, sizeof(buf), "/lib/freebsd/route add -inet6 default %s", interface->gateway);
+        di_info("executing: %s", buf);
         rv |= di_exec_shell_log(buf);
     }
 #else
@@ -453,9 +467,11 @@ static int netcfg_activate_static_ipv6(struct debconfclient *client,
 
     /* Flush all previous addresses, routes */
     snprintf(buf, sizeof(buf), "ip -f inet6 addr flush dev %s", interface->name);
+    di_info("executing: %s", buf);
     rv |= di_exec_shell_log(buf);
 
     snprintf(buf, sizeof(buf), "ip -f inet6 route flush dev %s", interface->name);
+    di_info("executing: %s", buf);
     rv |= di_exec_shell_log(buf);
 
     /* Now down and up the interface, to get LL and SLAAC addresses back,

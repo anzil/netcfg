@@ -1,3 +1,9 @@
+netcfg (1.189) UNRELEASED; urgency=medium
+
+  * netcfg_activate_static_*: Add more logging.
+
+ -- Colin Watson <cjwatson@debian.org>  Fri, 10 May 2024 10:55:17 +0100
+
 netcfg (1.188) unstable; urgency=medium
 
   * Team upload
