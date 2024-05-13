@@ -1,3 +1,16 @@
+netcfg (1.190) UNRELEASED; urgency=medium
+
+  * Initial Netplan enablement:
+    D-I will now detect if 'netplan-generator' is installed in the target
+    system and write corresponding configuration to /etc/netplan/ in that case.
+    If 'network-manager' is installed as well, it will set Netplan's default
+    renderer to be NetworkManager (it defaults to systemd-networkd otherwise).
+    In case Netplan is not installed D-I will continue to write NetworkManager
+    configuration to /etc/NetworkManager/system-connections and fallback to
+    ifupdown (/etc/network/interfaces) if none of the above is installed.
+
+ -- Lukas Märdian <slyon@ubuntu.com>  Wed, 22 May 2024 16:15:54 +0200
+
 netcfg (1.189) unstable; urgency=medium
 
   [ Colin Watson ]
