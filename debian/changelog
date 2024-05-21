@@ -1,8 +1,8 @@
-netcfg (1.187+deb12u1) UNRELEASED; urgency=medium
+netcfg (1.187+deb12u1) bookworm; urgency=medium
 
   * Handle routing for single-address netmasks (closes: #1064005).
 
- -- Colin Watson <cjwatson@debian.org>  Tue, 14 May 2024 11:27:14 +0100
+ -- Colin Watson <cjwatson@debian.org>  Tue, 21 May 2024 17:32:45 +0100
 
 netcfg (1.187) unstable; urgency=medium
 
