@@ -99,6 +99,8 @@ static void netplan_write_common(FILE *fd, const struct netcfg_interface *interf
     }
 
     // Static IP
+    // IPv6 is unsupported on point-to-point links, according to
+    // "netcfg-static.templates", so we can hardcode a /32 netmask in that case.
     if (interface->address_family == AF_INET || interface->address_family == AF_INET6) {
         di_debug("Writing static IP stanza for %s", interface->name);
         fprintf(fd, "      addresses:\n");
@@ -107,12 +109,16 @@ static void netplan_write_common(FILE *fd, const struct netcfg_interface *interf
     }
 
     // Default gateway
+    // Installing an "on-link" route for point-to-point or manual IPv4 /32 or
+    // IPv6 /128 netmasks. See: https://salsa.debian.org/installer-team/netcfg/-/merge_requests/10
     if (!empty_str(interface->gateway) || !empty_str(interface->pointopoint)) {
         fprintf(fd, "      routes:\n");
         fprintf(fd, "        - to: default\n");
         fprintf(fd, "          via: %s\n",
             empty_str(interface->pointopoint) ? interface->gateway : interface->pointopoint);
-        if (!empty_str(interface->pointopoint))
+        if (!empty_str(interface->pointopoint) ||
+            (interface->address_family == AF_INET && interface->masklen == 32) ||
+            (interface->address_family == AF_INET6 && interface->masklen == 128))
             fprintf(fd, "          on-link: true\n");
     }
 }
