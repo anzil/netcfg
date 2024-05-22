@@ -4,6 +4,7 @@ set -e
 . /usr/share/debconf/confmodule
 
 # File paths for various configuration files
+NETPLAN_INSTALLER_FILE=00-installer-config.yaml
 FILE_PATH_NETPLAN_CONFIG=etc/netplan
 FILE_PATH_NM_CONFIG=etc/NetworkManager/system-connections
 FILE_INTERFACES=/etc/network/interfaces
@@ -49,7 +50,9 @@ db_get netcfg/target_network_config
 # Check for preseeding. If the value of the question is empty then set
 # default options. Document automatic selection changes in the template.
 if [ -z "$RET" ]; then
-	if $NETPLAN_IS_INSTALLED; then
+	# Fall through to classic NM/ifupdown config if no Netplan config was
+	# written (e.g. for WEP "secured" WiFi)
+	if $NETPLAN_IS_INSTALLED && [ -f "/$FILE_PATH_NETPLAN_CONFIG/$NETPLAN_INSTALLER_FILE" ]; then
 		db_set netcfg/target_network_config $CONFIG_NETPLAN
 	elif $NM_IS_INSTALLED; then
 		db_set netcfg/target_network_config $CONFIG_NM

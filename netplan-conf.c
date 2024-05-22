@@ -33,11 +33,6 @@ static void netplan_write_wireless(FILE *fd, const struct netcfg_interface *inte
         exit(1);
     }
 
-    if (interface->wepkey != NULL) {
-        di_error("Deprecated WEP authentication"); // WEP not supported by Netplan
-        exit(1);
-    }
-
     fprintf(fd, "  wifis:\n");
     fprintf(fd, "    %s:\n", interface->name); // consider matching on mac address
     fprintf(fd, "      access-points:\n");
@@ -127,8 +122,15 @@ void netplan_write_configuration(const struct netcfg_interface *interface)
 {
     FILE    *config_file = NULL;
     char    buffer[NETPLAN_MAX_LEN_BUF] = {0};
-    int     is_loopback = 0;
-    int     is_wireless = 0;
+    int     is_loopback = (interface->loopback == 1);
+    int     is_wireless = is_wireless_iface(interface->name);
+
+    // WEP is deprecated and not supported by Netplan. Do not write any configuration.
+    if (is_wireless && interface->wepkey != NULL) {
+        di_warning("Netplan does not support insecure WEP wireless networks.");
+        di_debug("Not writing any Netplan configuration.");
+        return;
+    }
 
     /* Create the directory for the config file and clear any possible
      * previous files found there. */
@@ -157,8 +159,6 @@ void netplan_write_configuration(const struct netcfg_interface *interface)
         exit(1);
     }
 
-    is_loopback = interface->loopback == 1;
-    is_wireless = is_wireless_iface(interface->name);
     netplan_write_header(config_file);
     // Do not write anything, as loopback is set up by systemd implicitly.
     // Being a dependency, systemd is always available when Netplan is in use.
