@@ -25,7 +25,7 @@ msgstr ""
 "Project-Id-Version: debian-installer.2006071\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2023-04-09 20:53+0000\n"
+"PO-Revision-Date: 2024-06-08 15:09+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian\n"
 "Language: ka\n"
@@ -40,7 +40,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:2001
 msgid "Auto-configure networking?"
-msgstr "ვცადო ქსელის ავტომატური მორგება?"
+msgstr "გნებავთ ქსელის ავტომატური მორგება?"
 
 #. Type: boolean
 #. Description
@@ -83,7 +83,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:4001
 msgid "Name server addresses:"
-msgstr "სახელების სერვერის მისამართები:"
+msgstr "DNS სერვერის მისამართები:"
 
 #. Type: string
 #. Description
@@ -107,7 +107,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:5001
 msgid "Primary network interface:"
-msgstr "ძირითადი ქსელური ინტერფეისი:"
+msgstr "ძირითადი ქსელის ინტერფეისი:"
 
 #. Type: select
 #. Description
@@ -130,7 +130,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:6001 ../netcfg-common.templates:7001
 msgid "Wireless ESSID for ${iface}:"
-msgstr "უკაბელო ESSID: ${iface}:"
+msgstr "უსადდენო ESSID ინტერფეისისთვის ${iface}:"
 
 #. Type: string
 #. Description
@@ -329,7 +329,7 @@ msgstr "წვდომის წერტილთან გასაღებ�
 #. :sl1:
 #: ../netcfg-common.templates:15001 ../netcfg-dhcp.templates:3001
 msgid "This may take some time."
-msgstr "ამას შესაძლოა გარკვეული დრო დაჭირდეს."
+msgstr "ამას რაღაც დრო დასჭირდება."
 
 #. Type: text
 #. Description
@@ -366,7 +366,7 @@ msgstr "ჰოსტის სახელი:"
 #. :sl1:
 #: ../netcfg-common.templates:18001
 msgid "Please enter the hostname for this system."
-msgstr "გთხოვთ შეიყვანოთ კომპიუტერის სახელი."
+msgstr "შეიყვანეთ ჰოსტის სახელი ამ სისტემისთვის."
 
 #. Type: string
 #. Description
@@ -659,7 +659,7 @@ msgstr "უცნობი ინტერფეისი"
 #. :sl1:
 #: ../netcfg-common.templates:47001
 msgid "Storing network settings..."
-msgstr "ქსელის პარამეტრების შენახვა ..."
+msgstr "ქსელური პარამეტრების შენახვა..."
 
 #. Type: text
 #. Description
@@ -668,7 +668,7 @@ msgstr "ქსელის პარამეტრების შენახ�
 #. :sl1:
 #: ../netcfg-common.templates:48001
 msgid "Configure the network"
-msgstr "ქსელის კონფიგურაცია"
+msgstr "ქსელის მორგება"
 
 #. Type: string
 #. Description
@@ -708,15 +708,14 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:52001
 msgid "${essid_list} Enter ESSID manually"
-msgstr ""
+msgstr "${essid_list} შეიყვანეთ ESSID ხელით"
 
 #. Type: select
 #. Description
 #. :sl1:
 #: ../netcfg-common.templates:52002
-#, fuzzy
 msgid "Wireless network:"
-msgstr "უსადენო ქსელის ტიპი:"
+msgstr "უსადენო ქსელი:"
 
 #. Type: select
 #. Description
@@ -730,7 +729,7 @@ msgstr "აირჩიეთ დაყენების პროცესი�
 #. :sl1:
 #: ../netcfg-dhcp.templates:1001
 msgid "DHCP hostname:"
-msgstr "DHCP-ს ჰოსტის სახელი:"
+msgstr "DHCP-ის ჰოსტის სახელი:"
 
 #. Type: string
 #. Description
@@ -816,7 +815,7 @@ msgstr "ქსელის ავტოკონფიგურაციის �
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Configure network manually"
-msgstr "ქსელის მანუალური კონფიგურაცია"
+msgstr "ქსელის ხელით მორგება"
 
 #. Type: select
 #. Choices
@@ -947,7 +946,7 @@ msgstr "ქსელის მორგება DHCPv6-ის გამოყ�
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "IP address:"
-msgstr ""
+msgstr "IP მისამართი:"
 
 #. Type: string
 #. Description
@@ -1031,7 +1030,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-static.templates:4001
 msgid "Netmask:"
-msgstr "ქსელის შაბლონი:"
+msgstr "ქსელური ნიღაბი:"
 
 #. Type: string
 #. Description
@@ -1051,7 +1050,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-static.templates:5001
 msgid "Gateway:"
-msgstr "კარიბჭე:"
+msgstr "ნაგულისხმები რაუტერი:"
 
 #. Type: string
 #. Description
