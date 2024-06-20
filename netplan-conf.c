@@ -95,6 +95,12 @@ static void netplan_write_common(FILE *fd, const struct netcfg_interface *interf
     // SLAAC
     if (interface->slaac == 1) {
         di_debug("Writing SLAAC stanza for %s", interface->name);
+        // Implicitly enable Netplan's dhcp6 & ipv6-privacy, see:
+        // https://netplan.rtfd.io/en/stable/netplan-yaml/#properties-for-all-device-types
+        if (interface->dhcp == 0) {
+            fprintf(fd, "      ipv6-privacy: true\n");
+            fprintf(fd, "      dhcp6: true\n");
+        }
         fprintf(fd, "      accept-ra: true\n");
     }
 
