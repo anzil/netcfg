@@ -22,7 +22,7 @@ Type: string
 # :sl1:
 _Description: Domain name:
  The domain name is the part of your Internet address to the right of your
- host name.  It is often something that ends in .com, .net, .edu, or .org. 
+ host name.  It is often something that ends in .com, .net, .edu, or .org.
  If you are setting up a home network, you can make something up, but make
  sure you use the same domain name on all your computers.
 
@@ -341,15 +341,15 @@ _Description: Configure the network
 
 Template: netcfg/target_network_config
 Type: select
-Choices-C: netplan, nm_config, ifupdown, loopback
-Choices: Netplan, NetworkManager, ifupdown (/etc/network/interfaces), No network configuration
+Choices-C: netplan, nm_config, ifupdown, networkd, loopback
+Choices: Netplan, NetworkManager, ifupdown (/etc/network/interfaces), systemd-networkd, No network configuration
 Description: for internal use; can be preseeded
  Specifies what kind of network connection management tool should be
  configured post-installation if multiple are available. Automatic
- selection is used in this order when not specified: Netplan if
- available (on Linux only), NetworkManager if available (on Linux only),
- Ethernet or wireless configuration through ifupdown and loopback
- configuration through ifupdown as a fallback.
+ selection is used in this order when not specified: Netplan
+ if available (on Linux only), NetworkManager if available (on Linux only),
+ Ethernet or wireless configuration through ifupdown and loopback configuration through
+ ifupdown if available, systemd-networkd if available (on Linux only).
 
 Template: netcfg/link_wait_timeout
 Type: string

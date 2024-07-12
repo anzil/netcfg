@@ -23,6 +23,7 @@
 
 #include "netcfg.h"
 #include "netplan-conf.h"
+#include "networkd-conf.h"
 #include "nm-conf.h"
 #include <string.h>
 #include <stdlib.h>
@@ -344,6 +345,10 @@ int main(int argc, char *argv[])
             break;
 
         case QUIT:
+#ifdef NETWORKD
+            if (num_interfaces > 0)
+                networkd_write_configuration(&interface);
+#endif
 #ifdef NETPLAN
             if (num_interfaces > 0)
                 netplan_write_configuration(&interface);
