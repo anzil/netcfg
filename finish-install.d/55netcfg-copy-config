@@ -41,6 +41,7 @@ NETCFG_CONNECTION_SECURITY=$(cat $FILE_NETCFG_CONNECTION_TYPE | \
 
 # netcfg/target_network_config question values
 CONFIG_NETPLAN="netplan"
+CONFIG_NETWORKD="networkd"
 CONFIG_NM="nm_config"
 CONFIG_INTERFACES="ifupdown"
 CONFIG_LOOPBACK="loopback"
@@ -50,12 +51,14 @@ db_get netcfg/target_network_config
 # Check for preseeding. If the value of the question is empty then set
 # default options. Document automatic selection changes in the template.
 if [ -z "$RET" ]; then
-	# Fall through to classic NM/ifupdown config if no Netplan config was
+	# Fall through to classic NM/ifupdown config if no Netplan/networkd config was
 	# written (e.g. for WEP "secured" WiFi)
 	if $NETPLAN_IS_INSTALLED && [ -f "/$FILE_PATH_NETPLAN_CONFIG/$NETPLAN_INSTALLER_FILE" ]; then
 		db_set netcfg/target_network_config $CONFIG_NETPLAN
 	elif $NM_IS_INSTALLED; then
 		db_set netcfg/target_network_config $CONFIG_NM
+	elif $NETWORKD_IS_INSTALLED && [ -f "/$FILE_PATH_NETWORKD_CONFIG/$NETWORKD_INSTALLER_FILE" ]; then
+		db_set netcfg/target_network_config $CONFIG_NETWORKD
 	else
 		db_set netcfg/target_network_config $CONFIG_INTERFACES
 	fi
@@ -119,7 +122,7 @@ case $RET in
     $CONFIG_NM|$CONFIG_LOOPBACK)
 	# Copy /etc/network/interfaces to target.
 	# Netplan does not need /e/n/i for loopback as it depends on systemd,
-	# which configures 'lo' implicitly
+	# which configures 'lo' implicitly. Same for networkd.
 	mkdir -p /target$(dirname $FILE_INTERFACES)
 	cp $FILE_INTERFACES /target$FILE_INTERFACES
 	;;
