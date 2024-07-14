@@ -22,6 +22,7 @@
 */
 
 #include "netcfg.h"
+#include "netplan-conf.h"
 #include "nm-conf.h"
 #include <string.h>
 #include <stdlib.h>
@@ -343,6 +344,10 @@ int main(int argc, char *argv[])
             break;
 
         case QUIT:
+#ifdef NETPLAN
+            if (num_interfaces > 0)
+                netplan_write_configuration(&interface);
+#endif
 #ifdef NM
             if (num_interfaces > 0) {
                 nm_get_configuration(&interface, &nmconf);
