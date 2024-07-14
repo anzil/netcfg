@@ -10,6 +10,13 @@ netcfg (1.190) UNRELEASED; urgency=medium
     configuration to /etc/NetworkManager/system-connections and fall back to
     ifupdown (/etc/network/interfaces) if none of the above is installed.
 
+  [ Cyril Brulebois ]
+  * The same NetworkManager or ifupdown fallback happens if Netplan is
+    installed but the configuration isn't supported: that's the case for
+    WEP connections, which are deliberately not supported by Netplan.
+    Whether to keep WEP support (which despite its name brings little to
+    no security) in the installer at all remains a discussion to be had.
+
   [ Updated translations ]
   * Georgian (ka.po) by Temuri Doghonadze
 
