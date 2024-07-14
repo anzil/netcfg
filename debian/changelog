@@ -1,4 +1,4 @@
-netcfg (1.190) UNRELEASED; urgency=medium
+netcfg (1.190) unstable; urgency=medium
 
   [ Lukas Märdian ]
   * Initial Netplan enablement:
@@ -20,7 +20,7 @@ netcfg (1.190) UNRELEASED; urgency=medium
   [ Updated translations ]
   * Georgian (ka.po) by Temuri Doghonadze
 
- -- Cyril Brulebois <kibi@debian.org>  Mon, 15 Jul 2024 00:19:37 +0200
+ -- Cyril Brulebois <kibi@debian.org>  Mon, 15 Jul 2024 00:39:41 +0200
 
 netcfg (1.189) unstable; urgency=medium
 
