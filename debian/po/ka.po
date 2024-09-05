@@ -25,7 +25,7 @@ msgstr ""
 "Project-Id-Version: debian-installer.2006071\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2024-06-08 15:09+0000\n"
+"PO-Revision-Date: 2024-09-02 04:09+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian\n"
 "Language: ka\n"
@@ -54,13 +54,17 @@ msgid ""
 "the installer is unable to get a working configuration from the network, you "
 "will be given the opportunity to configure the network manually."
 msgstr ""
+"ქსელის მორგება ან ინფორმაციის ხელით შეყვანით, ან DHCP-ის (ან სხვადასხვა IPv6-"
+"ის მეთოდებით) გამოყენებით შეგიძლიათ, ავტომატურად. თუ აირჩევთ ავტომორგებას და "
+"დაყენების პროგრამა ქსელის მუშა კონფიგურაციას ვერ მიიღებს, მოგეცემათ "
+"საშუალება, ქსელის ინფორმაცია ხელით შეიყვანოთ."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../netcfg-common.templates:3001
 msgid "Domain name:"
-msgstr "დომეინის სახელი:"
+msgstr "დომენის სახელი:"
 
 #. Type: string
 #. Description
@@ -98,7 +102,7 @@ msgid ""
 msgstr ""
 "name server-ები ქსელში სერვერის სახელების მოსაძიებლად გამოიყენება. გთხოვთ "
 "შეიყვანოთ name server-ეს IP-მისამართები (და არა სერვერის სახელები), მაქს. "
-"სამი name server-ის. შენატანი შორისებით გამოყავით. არ გამოიყენოთ მძიმეები. "
+"სამი name server-ის. შენატანი ჰარეებით გამოყავით. არ გამოიყენოთ მძიმეები. "
 "მოთხოვნა პირველად სიაში მყოფი პირველი name server-ს გაეგზავნება. თუ არ გსურთ "
 "name server-ის გამოყენება, ეს ველი ცარიელი დატოვეთ."
 
@@ -118,9 +122,9 @@ msgid ""
 "primary network interface during the installation. If possible, the first "
 "connected network interface found has been selected."
 msgstr ""
-"თქვენ სისტემას ქსელის რამდენიმე ინტერფეისი გააჩნია. ამოირჩიეთ ინსტააციის "
-"დროს გამოსაყენებელი მთავარი ქსელის ინტერფეისი. შესაძლებლობის შემთხვევაში, "
-"ნაპოვნი ქსელის ინტერფეისებიდან პირველი შეერთებული ინტერფეისი იქნა ამორჩეული."
+"თქვენ სისტემას ქსელის რამდენიმე ინტერფეისი გააჩნია. აირჩიეთ დაყენების დროს "
+"გამოსაყენებელი მთავარი ქსელის ინტერფეისი. შესაძლებლობის შემთხვევაში, ნაპოვნი "
+"ქსელის ინტერფეისებიდან პირველი შეერთებული ინტერფეისი იქნა არჩეული."
 
 #. Type: string
 #. Description
@@ -130,7 +134,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:6001 ../netcfg-common.templates:7001
 msgid "Wireless ESSID for ${iface}:"
-msgstr "უსადდენო ESSID ინტერფეისისთვის ${iface}:"
+msgstr "უსადენო ESSID ინტერფეისისთვის ${iface}:"
 
 #. Type: string
 #. Description
@@ -150,19 +154,18 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:7001
 msgid "Attempting to find an available wireless network failed."
-msgstr ""
+msgstr "ხელმისაწვდომი უსადენო ქსელის პოვნა ჩავარდა."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../netcfg-common.templates:7001
-#, fuzzy
 msgid ""
 "${iface} is a wireless network interface. Please enter the name (the ESSID) "
 "of the wireless network you would like ${iface} to use. To connect to any "
 "available network, leave this field blank."
 msgstr ""
-"${iface} უკაბელო ქსელის ინტერფეისია. გთხოვთ შეიყვანოთ უკაბელო ქსელის სახელი "
+"${iface} უსადენო ქსელის ინტერფეისია. გთხოვთ შეიყვანოთ უსადენო ქსელის სახელი "
 "(ESSID), რომელიც გსურთ ${iface}-მა გამოიყენოს. თუ რომელიმე არსებული ქსელის "
 "გამოყენება გსურთ, დატოვეთ ეს ველი ცარიელი."
 
@@ -201,7 +204,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:9001
 msgid "WEP key for wireless device ${iface}:"
-msgstr "უკაბელო მოწყობილობა ${iface}-ის WEP-გასაღები:"
+msgstr "უსადენო მოწყობილობა ${iface}-ის WEP-გასაღები:"
 
 #. Type: string
 #. Description
@@ -378,24 +381,23 @@ msgid ""
 "administrator. If you are setting up your own home network, you can make "
 "something up here."
 msgstr ""
-"სერვერის სახელი, იგივე „hostname” ერთი სიტყვა გახლავთ, რომელიც თქვენი "
-"სისტემის სახელია ქსელში. თუ არ იცით რა უნდა იყოს თქვენი „hostname”, "
-"შეეკითხეთ ქსელის ადმინისტრატორს. თუ საშინაო ქსელს ქმნით, შეგიძლიათ სახელი "
-"თავად მოიგონოთ."
+"ჰოსტის სახელი, იგივე „hostname” ერთი სიტყვაა, რომელიც თქვენი სისტემის "
+"სახელია ქსელში. თუ არ იცით რა უნდა იყოს თქვენი „hostname”, შეეკითხეთ ქსელის "
+"ადმინისტრატორს. თუ საშინაო ქსელს ქმნით, შეგიძლიათ სახელი თავად მოფიქროთ."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:20001
 msgid "Invalid hostname"
-msgstr "მცდარი ჰოსტის სახელი"
+msgstr "არასწორი ჰოსტის სახელი"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:20001
 msgid "The name \"${hostname}\" is invalid."
-msgstr "სახელი \"${hostname}\" მიუღებელია."
+msgstr "სახელი \"${hostname}\" არასწორია."
 
 #. Type: error
 #. Description
@@ -435,7 +437,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:22001
 msgid "No network interfaces detected"
-msgstr "ქსელური ინტერფეისი ვერ მოიძებნა"
+msgstr "ქსელის ინტერფეისები აღმოჩენილი არაა"
 
 #. Type: error
 #. Description
@@ -466,7 +468,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:23001
 msgid "Kill switch enabled on ${iface}"
-msgstr "${iface} ბარათზე აქტივირებულია „Kill switch” (გამომრთველი)"
+msgstr "${iface} ბარათზე ჩართულია „Kill switch” (გამომრთველი)"
 
 #. Type: note
 #. Description
@@ -492,7 +494,7 @@ msgstr ""
 #. You MUST NOT use commas inside choices
 #: ../netcfg-common.templates:24001
 msgid "Infrastructure (Managed) network"
-msgstr "ინფრასტრუქტურული ქსელი"
+msgstr "ინფრასტრუქტურული [მართული] ქსელი"
 
 #. Type: select
 #. Choices
@@ -504,7 +506,7 @@ msgstr "ინფრასტრუქტურული ქსელი"
 #. You MUST NOT use commas inside choices
 #: ../netcfg-common.templates:24001
 msgid "Ad-hoc network (Peer to peer)"
-msgstr "Ad-hoc ქსელი (Peer to peer)"
+msgstr "Ad-hoc ქსელი (გამჭოლი)"
 
 #. Type: select
 #. Description
@@ -532,42 +534,42 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:25001
 msgid "Wireless network configuration"
-msgstr "უკაბელო ქსელის კონფიგურაცია"
+msgstr "უსადენო ქსელის მორგება"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:26001
 msgid "Searching for wireless access points..."
-msgstr "მიმდინარეობს უკაბელო ქსელის წვდომის წერტილების ძიება..."
+msgstr "მიმდინარეობს უსადენო ქსელის წვდომის წერტილების ძებნა..."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:29001
 msgid "Detecting link on ${interface}; please wait..."
-msgstr "მიმდინარეობს ${interface}-ზე ბმულის ამოცნობა; გთხოვთ, დაელოდოთ..."
+msgstr "მიმდინარეობს ${interface}-ზე კავშირის დადგენა; მოითმინეთ..."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:30001
 msgid "<none>"
-msgstr "<არაა>"
+msgstr "<არაფერი>"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:31001
 msgid "Wireless ethernet (802.11x)"
-msgstr "უკაბელო ethernet-ქსელი (802.11x)"
+msgstr "უსადენო ethernet-ქსელი (802.11x)"
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:32001
 msgid "wireless"
-msgstr "უკაბელო"
+msgstr "უსადენო"
 
 #. Type: text
 #. Description
@@ -602,7 +604,7 @@ msgstr "Serial-line IP"
 #. :sl2:
 #: ../netcfg-common.templates:38001
 msgid "Parallel-port IP"
-msgstr "პარალელური პორტ IP"
+msgstr "პარალელური პორტი IP"
 
 #. Type: text
 #. Description
@@ -729,7 +731,7 @@ msgstr "აირჩიეთ დაყენების პროცესი�
 #. :sl1:
 #: ../netcfg-dhcp.templates:1001
 msgid "DHCP hostname:"
-msgstr "DHCP-ის ჰოსტის სახელი:"
+msgstr "DHCP ჰოსტის სახელი:"
 
 #. Type: string
 #. Description
@@ -739,16 +741,16 @@ msgid ""
 "You may need to supply a DHCP host name. If you are using a cable modem, you "
 "might need to specify an account number here."
 msgstr ""
-"თქვენ შესაძლოა მოგიწიოთ კომპიუტერის სახელის მითითება ქსელის პარამეტრების "
-"DHCP-თი მისაღებად. თუ თქვენ საკაბელო მოდემს იყენებთ, შესაძლოა აქ ანგარიშის "
-"მითითება მოგიწიოთ."
+"შესაძლოა, მოგიწიოთ კომპიუტერის სახელის მითითება ქსელის პარამეტრების DHCP-ით "
+"მისაღებად. თუ თქვენ საკაბელო მოდემს იყენებთ, შესაძლოა აქ ანგარიშის მითითება "
+"მოგიწიოთ."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../netcfg-dhcp.templates:1001
 msgid "Most other users can just leave this blank."
-msgstr "ხშირად მომხმარებელს შეუძლია ეს ველი ცარიელი დატოვოს."
+msgstr "ხშირად, მომხმარებელს, შეუძლია ეს ველი ცარიელი დატოვოს."
 
 #. Type: text
 #. Description
@@ -762,7 +764,7 @@ msgstr "ქსელის DHCP-ის გამოყენებით გა�
 #. :sl1:
 #: ../netcfg-dhcp.templates:4001
 msgid "Network autoconfiguration has succeeded"
-msgstr "ქსელის ავტოკონფიგურაცია წარმატებით დასრულდა"
+msgstr "ქსელის ავტომორგება წარმატებით დასრულდა"
 
 #. Type: error
 #. Description
@@ -795,7 +797,7 @@ msgstr "DHCP კონფიგურაციის პროცესი შ�
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Retry network autoconfiguration"
-msgstr "ქსელის ავტოკონფიგურაციის ხელახლა გამეორება"
+msgstr "ქსელის ავტომორგების ხელახლა ცდა"
 
 #. Type: select
 #. Choices
@@ -805,7 +807,7 @@ msgstr "ქსელის ავტოკონფიგურაციის �
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Retry network autoconfiguration with a DHCP hostname"
-msgstr "ქსელის ავტოკონფიგურაციის გამეორება DHCP სერვერის სახელით"
+msgstr "ქსელის ავტომორგების გამეორება DHCP სერვერის სახელით"
 
 #. Type: select
 #. Choices
@@ -825,7 +827,7 @@ msgstr "ქსელის ხელით მორგება"
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Do not configure the network at this time"
-msgstr "ამ ეტაპზე ქსელის კონფიგურაცია არ მოვახდინოთ"
+msgstr "ახლა ქსელის მორგება არ მინდა"
 
 #. Type: select
 #. Description
@@ -845,19 +847,18 @@ msgid ""
 "by the client, so you can also choose to retry DHCP network "
 "autoconfiguration with a hostname that you provide."
 msgstr ""
-"აქ შეგიძლიათ კვალვ შეეცადოთ ქსელის DHCP ავტოკონფიგურაცია (რაც შესაძლოა "
+"აქ შეგიძლიათ, კვლავ შეეცადოთ, ქსელის DHCP ავტომორგება (რაც შესაძლოა, "
 "გამოვიდეს, თუ თქვენი DHCP სერვერი საპასუხოდ დიდ დროს საჭიროებს), ან ხელით "
-"მოახდინოთ ქსელის კონფიგურაცია. ზოგიერთი DHCP სერვერი კლიენტის მხრიდან DHCP "
+"მოახდინოთ ქსელის მორგება. ზოგიერთი DHCP სერვერი კლიენტის მხრიდან DHCP "
 "სერვერის სახელის („hostname”) მითითებას მოითხოვს. შესაბამისად, შეგიძლიათ "
-"DHCP ქსელის ავტოკონფიგურაცია თქვენს მიერ მითითებული სერვერის სახელით "
-"შეეცადოთ."
+"DHCP ქსელის ავტომორგება თქვენს მიერ მითითებული სერვერის სახელით სცადოთ."
 
 #. Type: note
 #. Description
 #. :sl1:
 #: ../netcfg-dhcp.templates:7001
 msgid "Network autoconfiguration failed"
-msgstr "ქსელის ავტოკონფიგურაცია ვერ შესრულდა"
+msgstr "ქსელის ავტომორგება ჩავარდა"
 
 #. Type: note
 #. Description
@@ -867,7 +868,7 @@ msgid ""
 "Your network is probably not using the DHCP protocol. Alternatively, the "
 "DHCP server may be slow or some network hardware is not working properly."
 msgstr ""
-"სავარაუდოდ თქვენი ქსელი DHCP პროტოკოლს არ იყენებს. ასეე შესაძლებელია, რომ "
+"სავარაუდოდ, თქვენი ქსელი DHCP პროტოკოლს არ იყენებს. ასევე შესაძლებელია, რომ "
 "DHCP ძალიან ნელია, ან ქსელის სხვა აპარატურა არ მუშაობს გამართულად."
 
 #. Type: boolean
@@ -911,7 +912,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-dhcp.templates:9001
 msgid "Reconfigure the wireless network"
-msgstr "უკაბელო ქსელის ხელახალი კონფიგურაცია"
+msgstr "უსადენო ქსელის ხელახალი კონფიგურაცია"
 
 #. Type: text
 #. Description
@@ -954,7 +955,7 @@ msgstr "IP მისამართი:"
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "The IP address is unique to your computer and may be:"
-msgstr ""
+msgstr "IP მისამართი უნიკალურია თქვენი კომპიუტერისთვის და შეიძლება, იყოს:"
 
 #. Type: string
 #. Description
@@ -965,6 +966,8 @@ msgid ""
 " * four numbers separated by periods (IPv4);\n"
 " * blocks of hexadecimal characters separated by colons (IPv6)."
 msgstr ""
+" * წერტილებით გამოყოფილი ოთხი რიცხვი (IPv4);\n"
+" * თექვსმეტობითი სიმბოლოების ორიწერტილით გამოყოფილი ბლოკები (IPv6)."
 
 #. Type: string
 #. Description
@@ -972,18 +975,16 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "You can also optionally append a CIDR netmask (such as \"/24\")."
-msgstr ""
+msgstr "ასევე შეგიძლიათ, ბოლოში CIDR ქსელური ნიღაბი (მაგ: \"/24\") მიაწეროთ."
 
 #. Type: string
 #. Description
 #. IPv6
 #. :sl1:
 #: ../netcfg-static.templates:1001
-#, fuzzy
 msgid "If you don't know what to use here, consult your network administrator."
 msgstr ""
-"თუ არ იცით რა უნდა მიუთითოთ, გადახედეთ დოკუმენტაციასმ ან დატოვეთ ცარიელი და "
-"მოდული აღარ ჩაიტვირთება."
+"თუ არ იცით რა უნდა მიუთითოთ, დაუკავშირდით თქვენს ქსელის ადმინისტრატორს."
 
 #. Type: error
 #. Description
@@ -1008,7 +1009,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-static.templates:3001
 msgid "Point-to-point address:"
-msgstr "PPP (Point-to-point) მისამართი:"
+msgstr "PPP მისამართი:"
 
 #. Type: string
 #. Description
@@ -1041,16 +1042,16 @@ msgid ""
 "Consult your network administrator if you do not know the value.  The "
 "netmask should be entered as four numbers separated by periods."
 msgstr ""
-"ქსელის შაბლონი განსაზღვრავს, თუ რომელი კომპიუტერები ჩაითვალოს ლოკალურად "
+"ქსელის ნიღაბი განსაზღვრავს, თუ რომელი კომპიუტერები ჩაითვალოს ლოკალურად "
 "თქვენს ქსელში.  თუ არ იცით იგი, დაუკავშირდით ქსელის ადმინისტრატორს.  ქსელის "
-"შაბლონი შედგება ოთხი რიცხვისაგან, რომლებიც წერტილებით არის გამოყოფილი."
+"ნიღაბი შედგება ოთხი რიცხვისაგან, რომლებიც წერტილებით არის გამოყოფილი."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../netcfg-static.templates:5001
 msgid "Gateway:"
-msgstr "ნაგულისხმები რაუტერი:"
+msgstr "ნაგულისხმევი რაუტერი:"
 
 #. Type: string
 #. Description
@@ -1064,27 +1065,26 @@ msgid ""
 "you can leave this blank.  If you don't know the proper answer to this "
 "question, consult your network administrator."
 msgstr ""
-"კარიბჭის მისამართი (gateway) არის IP-მისამართი (წერტილებით გამოყოფილი ოთხი "
-"რიცხვი), რომელიც კარიბჭე-როუტერს (იგივე „ნაგულისხმევი როუტერი - default "
-"router”) განსაზღვრავს. ყველა ის კავშირი, რომელიც თქვენი ლოკალური ქსელის "
-"ფარგლებს გარეთ ხორციელდება (მაგ. ინტერნეტში), ამ როუტერის საშუალებით "
-"იგზავნება. იშვიათ შემთხვევაში, შესაძლოა როუტერი არ გქონდეთ - მაშინ ნურაფერს "
-"შეიყვანთ. თუ ამ შეკითხვაზე სწორი პასუხი არ იცით, დაუკავშირდით ქსელის "
-"ადმინისტრატორს."
+"ნაგულისხმევი რაუტერი არის IP-მისამართი (წერტილებით გამოყოფილი ოთხი რიცხვი), "
+"რომელიც კარიბჭე-რაუტერს (იგივე „ნაგულისხმევი რაუტერი - default router”) "
+"განსაზღვრავს. ყველა ის კავშირი, რომელიც თქვენი ლოკალური ქსელის ფარგლებს "
+"გარეთ ხორციელდება (მაგ. ინტერნეტში), ამ რაუტერის საშუალებით იგზავნება. "
+"იშვიათ შემთხვევაში, შესაძლოა რაუტერი არ გქონდეთ - მაშინ ნურაფერს შეიყვანთ. "
+"თუ ამ შეკითხვაზე სწორი პასუხი არ იცით, დაუკავშირდით ქსელის ადმინისტრატორს."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../netcfg-static.templates:6001
 msgid "Unreachable gateway"
-msgstr "კარიბჭე მიუწვდომელია"
+msgstr "მიუწვდომელი ნაგულიხმევი რაუტერი"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../netcfg-static.templates:6001
 msgid "The gateway address you entered is unreachable."
-msgstr "ნაგულისხმები რაუტერის შეყვანილი მისამართი მიუწვდომელია."
+msgstr "ნაგულისხმევი რაუტერის შეყვანილი მისამართი მიუწვდომელია."
 
 #. Type: error
 #. Description
@@ -1118,7 +1118,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-static.templates:8001
 msgid "Is this information correct?"
-msgstr "სწორია მოცემული ინფორმაცია?"
+msgstr "ეს ინფორმაცია სწორია?"
 
 #. Type: boolean
 #. Description
@@ -1141,10 +1141,10 @@ msgid ""
 msgstr ""
 " ინტერფეისი    = ${interface}\n"
 " IP-მისამართი  = ${ipaddress}\n"
-" ქსელის შაბლონი = ${netmask}\n"
-" კარიბჭე    = ${gateway}\n"
+" ქსელური ნიღაბი = ${netmask}\n"
+" ნაგულისხმევი რაუტერი    = ${gateway}\n"
 " PPP   = ${pointopoint}\n"
-" სახელთა სერვერი  = ${nameservers}"
+" DNS სერვერი  = ${nameservers}"
 
 #. Type: text
 #. Description
@@ -1153,4 +1153,4 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-static.templates:9001
 msgid "Configure a network using static addressing"
-msgstr "ქსელის სტატიკური ადრესაციით კონფიგურირება"
+msgstr "ქსელის მორგება სტატიკური მისამართებით"
