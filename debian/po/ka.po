@@ -25,7 +25,7 @@ msgstr ""
 "Project-Id-Version: debian-installer.2006071\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2024-09-02 04:09+0000\n"
+"PO-Revision-Date: 2024-09-21 07:40+0000\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian\n"
 "Language: ka\n"
@@ -145,9 +145,9 @@ msgid ""
 "of the wireless network you would like ${iface} to use. If you would like to "
 "use any available network, leave this field blank."
 msgstr ""
-"${iface} უკაბელო ქსელის ინტერფეისია. გთხოვთ შეიყვანოთ უკაბელო ქსელის სახელი "
-"(ESSID), რომელიც გსურთ ${iface}-მა გამოიყენოს. თუ რომელიმე არსებული ქსელის "
-"გამოყენება გსურთ, დატოვეთ ეს ველი ცარიელი."
+"${iface} უსადენო ქსელის ინტერფეისია. გთხოვთ შეიყვანოთ უსადენო ქსელის სახელი "
+"(ESSID), რომელიც გსურთ ${iface}-მა გამოიყენოს. თუ ნებისმიერი ხელმისაწვდომი "
+"ქსელის გამოყენება გსურთ, დატოვეთ ეს ველი ცარიელი."
 
 #. Type: string
 #. Description
@@ -198,6 +198,8 @@ msgid ""
 "Choose WEP/Open if the network is open or secured with WEP. Choose WPA/WPA2 "
 "if the network is protected with WPA/WPA2 PSK (Pre-Shared Key)."
 msgstr ""
+"აირჩიეთ WEP/Open, თუ ქსელის ტიპი ღიაა, ან WEP-ითაა დაშიფრული. აირჩიეთ WPA/"
+"WPA2, თუ ქსელი დაცულია WPA/WPA2 PSK-ით (წინასწარ-გაზიარებული გასაღებით)."
 
 #. Type: string
 #. Description
@@ -214,8 +216,8 @@ msgid ""
 "If applicable, please enter the WEP security key for the wireless device "
 "${iface}. There are two ways to do this:"
 msgstr ""
-"შესაძლებლობის შემთხვევაში, გთხოვთ შეიყვანოთ WEP უსაფრთხოების გასაღები "
-"უკაბელო მოწყობილობა ${iface}-ისთვის. ამისათვის ორი გზა არსებობს:"
+"თუ საჭიროა, შეიყვანეთ WEP უსაფრთხოების გასაღები უსადენო მოწყობილობა ${iface}-"
+"ისთვის. ამისათვის ორი გზა არსებობს:"
 
 #. Type: string
 #. Description
@@ -225,7 +227,7 @@ msgid ""
 "If your WEP key is in the format 'nnnn-nnnn-nn', 'nn:nn:nn:nn:nn:nn:nn:nn', "
 "or 'nnnnnnnn', where n is a number, just enter it as it is into this field."
 msgstr ""
-"თუ ტქვენ WEP-გასაღები „nnnn-nnnn-nn”, „nn:nn:nn:nn:nn:nn:nn:nn”, ან "
+"თუ თქვენი WEP-გასაღები „nnnn-nnnn-nn”, „nn:nn:nn:nn:nn:nn:nn:nn”, ან "
 "„nnnnnnnn” ფორმატშია, სადაც n ნომერს აღნიშნავს, უბრალოდ შეიყვანეთ იგი ამ "
 "ველში."
 
@@ -237,7 +239,7 @@ msgid ""
 "If your WEP key is in the format of a passphrase, prefix it with "
 "'s:' (without quotes)."
 msgstr ""
-"თუ თქვენი WEP-გასაღები პაროლის ფორმატშია, წაუმძღვარეთ მას „s” (ბრჭყალების "
+"თუ თქვენი WEP-გასაღები პაროლის ფორმატშია, წაუმძღვარეთ მას „s:” (ბრჭყალების "
 "გარეშე)."
 
 #. Type: string
@@ -248,7 +250,7 @@ msgid ""
 "Of course, if there is no WEP key for your wireless network, leave this "
 "field blank."
 msgstr ""
-"რა თქმა უნდა, თუ თქვენი უკაელო ქსელი WEP-გასაღებს არ საჭიროებს, ეს ველი "
+"რა თქმა უნდა, თუ თქვენი უსადენო ქსელი WEP-გასაღებს არ საჭიროებს, ეს ველი "
 "ცარიელი უნდა დატოვოთ."
 
 #. Type: error
@@ -267,7 +269,7 @@ msgid ""
 "next screen carefully on how to enter your WEP key correctly, and try again."
 msgstr ""
 "WEP-გასაღები „${wepkey}” არასწორია. გულდასმით გადახედეთ WEP-გასაღების "
-"შეყვანის მითითებებს შემდეგ ერკანზე და შეეცადეთ ისევ."
+"შეყვანის მითითებებს შემდეგ ეკრანზე და კიდევ სცადეთ."
 
 #. Type: error
 #. Description
@@ -284,6 +286,8 @@ msgid ""
 "The WPA/WPA2 PSK passphrase was either too long (more than 64 characters) or "
 "too short (less than 8 characters)."
 msgstr ""
+"WPA/WPA2 PSK საკვანძო ფრაზა, ან ძალიან გრძელია (64 სიმბოლოზე მეტი), ან "
+"ძალიან მოკლე (8 სიმბოლოზე ნაკლები)."
 
 #. Type: string
 #. Description
@@ -300,6 +304,9 @@ msgid ""
 "Enter the passphrase for WPA/WPA2 PSK authentication. This should be the "
 "passphrase defined for the wireless network you are trying to use."
 msgstr ""
+"შეიყვანეთ საკვანძო ფრაზა WPA/WPA2 PSK-ით ავთენტიკაციისთვის. ეს უნდა იყოს "
+"საკვანძო ფრაზა, რომელიც მიეკუთვნება უსადენო ქსელს, რომლის გამოყენებასაც "
+"ცდილობთ."
 
 #. Type: error
 #. Description
@@ -316,6 +323,8 @@ msgid ""
 "The ESSID \"${essid}\" is invalid. ESSIDs may only be up to ${max_essid_len} "
 "characters, but may contain all kinds of characters."
 msgstr ""
+"ESSID \"${essid}\" არასწორია ESSID-ები, მხოლოდ, ${max_essid_len} სიმბოლოს "
+"შეიძლება, შეიცავდეს, მაგრამ ეს სიმბოლოები ნებისმერი რამ შეიძლება, იყოს."
 
 #. Type: text
 #. Description
@@ -356,6 +365,8 @@ msgid ""
 "The exchange of keys and association with the access point failed. Please "
 "check the WPA/WPA2 parameters you provided."
 msgstr ""
+"წვდომის წერტილთან გასაღებების მიმოცვლა და ასოცირება ჩავარდა. შეამოწმეთ WPA/"
+"WPA2-ის პარამეტრები."
 
 #. Type: string
 #. Description
@@ -409,7 +420,7 @@ msgid ""
 "${maxhostnamelen} characters long, and may not begin or end with a minus "
 "sign."
 msgstr ""
-"მართებული „hostname” შეიძლება მხოლოდ შედგებოდეს ციფრებისაგან (0-9), ზედა და "
+"სწორი „hostname” შეიძლება, მხოლოდ, შედგებოდეს ციფრებისაგან (0-9), ზედა და "
 "ქვედა რეესტრის ლათინური ასოებისაგან (a-z და A-Z) და მინუსის სიმბოლოსაგან. "
 "მისი დაშვებული სიგრძეა ${maxhostnamelen} სიმბოლო და არ შეიძლება დაიწყოს ან "
 "დასრულდეს მინუსის სიმბოლოთი."
@@ -429,8 +440,8 @@ msgid ""
 "An error occurred and the network configuration process has been aborted. "
 "You may retry it from the installation main menu."
 msgstr ""
-"შეცდომის გამო ქსელის კონფიგურაციის პროცესი შეწყდა. თქვენ შეგიძლიათ კვლავ "
-"შეეცადოთ ინსტალაციის მთავარი მენიუდან."
+"შეცდომის გამო ქსელის კონფიგურაციის პროცესი შეწყდა. მისი თავიდან ცდა "
+"დაყენების პროგრამის მთავარი მენიუდან შეგიძლიათ."
 
 #. Type: error
 #. Description
@@ -447,7 +458,7 @@ msgid ""
 "No network interfaces were found. The installation system was unable to find "
 "a network device."
 msgstr ""
-"ქსელის ინტერფეისი ვერ მოიძებნა. ინსტალაციის სისტემამ ქსელის მოწყობილობა ვერ "
+"ქსელის ინტერფეისი ვერ მოიძებნა. დაყენების პროგრამამ ქსელის მოწყობილობა ვერ "
 "იპოვა."
 
 #. Type: error
@@ -458,8 +469,8 @@ msgid ""
 "You may need to load a specific module for your network card, if you have "
 "one. For this, go back to the network hardware detection step."
 msgstr ""
-"თუ გაგაჩნიათ, შეგიძლიათ თქვენი ქსელის ინტერფეისისათვის გარკვეული მოდული "
-"ჩატვირთოთ. ამისათვის დაუბრუნდით აპარატურის ამოცნობის საფეხურს."
+"თუ გაქვთ, შეგიძლიათ, თქვენი ქსელის ინტერფეისისათვის გარკვეული მოდული "
+"ჩატვირთოთ. ამისთვის დაბრუნდით აპარატურის ამოცნობის საფეხურზე."
 
 #. Type: note
 #. Description
@@ -524,7 +535,7 @@ msgid ""
 "point of some sort, your network is Managed. If another computer is your "
 "'access point', then your network may be Ad-hoc."
 msgstr ""
-"უსადენო ქსელები ან იმართება, ან „ad-hoc” მდგომარეობაშია. თუ თქვენ რაიმე "
+"უსადენო ქსელები, ან მართულია, ან „ad-hoc” მდგომარეობაშია. თუ თქვენ რაიმე "
 "სახის რეალურ წვდომის წერტილს (Access Point) იყენებთ, თქვენი ქსელი იმართება. "
 "თუ თქვენი „წვდომის წერტილი” უბრალოდ სხვა კომპიუტერია, მაშინ შესაძლოა თქვენი "
 "ქსელი „Ad-hoc” იყოს."
@@ -562,7 +573,7 @@ msgstr "<არაფერი>"
 #. :sl2:
 #: ../netcfg-common.templates:31001
 msgid "Wireless ethernet (802.11x)"
-msgstr "უსადენო ethernet-ქსელი (802.11x)"
+msgstr "უსადენო ethernet (802.11x)"
 
 #. Type: text
 #. Description
@@ -677,7 +688,7 @@ msgstr "ქსელის მორგება"
 #. :sl3:
 #: ../netcfg-common.templates:50001
 msgid "Waiting time (in seconds) for link detection:"
-msgstr ""
+msgstr "მოლოდინის დრო (წამებში) კავშირის დასადგენად:"
 
 #. Type: string
 #. Description
@@ -686,14 +697,14 @@ msgstr ""
 msgid ""
 "Please enter the maximum time you would like to wait for network link "
 "detection."
-msgstr "შეიყვანეთ დრო, რომელიც გნებავთ, ქსელურ შეერთებას დაელოდოთ."
+msgstr "შეიყვანეთ მაქსიმალური დრო, რომელიც გნებავთ, ქსელურ შეერთებას დაელოდოთ."
 
 #. Type: error
 #. Description
 #. :sl3:
 #: ../netcfg-common.templates:51001
 msgid "Invalid network link detection waiting time"
-msgstr ""
+msgstr "არასწორი ქსელის კავშირის დადგენის მოლოდინის დრო"
 
 #. Type: error
 #. Description
@@ -703,6 +714,8 @@ msgid ""
 "The value you have provided is not valid. The maximum waiting time (in "
 "seconds) for network link detection must be a positive integer."
 msgstr ""
+"შეყვანილი მნიშვნელობა არასწორია. მაქსიმალური მოლოდინის დრო (წამებში) ქსელური "
+"კავშირის დასადგენად დადებითი მთელი რიცხვი უნდა იყოს."
 
 #. Type: select
 #. Choices
@@ -781,6 +794,8 @@ msgid ""
 "No DHCP client was found. Please make sure, that a DHCP installer component "
 "is installed."
 msgstr ""
+"DHCP კლიენტი ვერ ვიპოვე. დარწმუნდით, რომ დაყენების პროგრამის DHCP კომპონენტი "
+"დაყენებულია."
 
 #. Type: error
 #. Description
@@ -891,7 +906,7 @@ msgid ""
 msgstr ""
 "ქსელის ავტოკონფიგურაცია წარმატებით განხორციელდა. თუმცა, ნაგულისხმევი "
 "მარშრუტი არ დაყენებულა: სისტემამ არ იცის, თუ როგორ დაუკავშირდეს კომპიუტერებს "
-"ინტერნეტში. შესაბამისად, ინსტალაცია ვერ გაგრძელდება, თუ არ გაგაჩნიათ პირველი "
+"ინტერნეტში. შესაბამისად, დაყენება ვერ გაგრძელდება, თუ არ გაგაჩნიათ პირველი "
 "დასაყენებელი მედია, 'Netinst' CD-ROM ან ლოკალურ ქსელში ხელმისაწვდომი "
 "პაკეტები."
 
@@ -903,8 +918,8 @@ msgid ""
 "If you are unsure, you should not continue without a default route: contact "
 "your local network administrator about this problem."
 msgstr ""
-"თუ დარწმუნებული არ ხართ, ნაგულისხმევი მარშრუტის (Default Route) გარეშე არ "
-"გააგრძელოთ: პრობლემის გადასაჭრელად დაუკავშირდით თქვენი ლოკალური ქსელის "
+"თუ დარწმუნებული არ ბრძანდებით, ნაგულისხმევი მარშრუტის (Default Route) გარეშე "
+"არ გააგრძელოთ: პრობლემის გადასაჭრელად დაუკავშირდით თქვენი ლოკალური ქსელის "
 "ადმინისტრატორს."
 
 #. Type: text
@@ -1003,6 +1018,8 @@ msgid ""
 "The value you provided is not a usable IPv4 or IPv6 address. Please consult "
 "your network administrator and try again."
 msgstr ""
+"მნიშვნელობა, რომელიც შეიყვანეთ, გამოყენებადი IPv4 ან IPv6 მისამართი არაა. "
+"გაესაუბრეთ თქვენს ქსელის ადმინისტრატორს და თავიდან სცადეთ."
 
 #. Type: string
 #. Description
@@ -1093,7 +1110,8 @@ msgstr "ნაგულისხმევი რაუტერის შეყ�
 msgid ""
 "You may have made an error entering your IP address, netmask and/or gateway."
 msgstr ""
-"შესაძლოა IP-მისამართი, ქსელის შაბლონი და/ან კარიბჭე შეცდომით შეიყვანეთ."
+"შეიძლება, IP-მისამართი, ქსელის შაბლონი და/ან ნაგულისხმევი რაუტერი შეცდომით "
+"შეიყვანეთ."
 
 #. Type: error
 #. Description
@@ -1101,7 +1119,7 @@ msgstr ""
 #. :sl3:
 #: ../netcfg-static.templates:7001
 msgid "IPv6 unsupported on point-to-point links"
-msgstr ""
+msgstr "IPv6 მხარდაუჭერელი PtP კავშირებზე"
 
 #. Type: error
 #. Description
@@ -1112,6 +1130,8 @@ msgid ""
 "IPv6 addresses cannot be configured on point-to-point links.  Please use an "
 "IPv4 address, or go back and select a different network interface."
 msgstr ""
+"IPv6 მისამართს PtP კავშირებზე ვერ დააყენებთ.    გამოიყენეთ IPv4 მისამართი, "
+"ან დაბრუნდით უკან და აირჩიეთ სხვა ქსელის ინტერფეისი."
 
 #. Type: boolean
 #. Description
