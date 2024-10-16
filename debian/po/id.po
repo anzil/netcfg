@@ -35,7 +35,7 @@ msgstr ""
 "Project-Id-Version: debian-installer (level1)\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2024-10-13 13:16+0000\n"
+"PO-Revision-Date: 2024-10-16 15:16+0000\n"
 "Last-Translator: Andika Triwidada <andika@gmail.com>\n"
 "Language-Team: Debian Indonesia Translators <debian-l10n-indonesian@lists."
 "debian.org>\n"
@@ -51,7 +51,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:2001
 msgid "Auto-configure networking?"
-msgstr "Atur jaringan secara otomatis?"
+msgstr "Konfigurasikan jaringan secara otomatis?"
 
 #. Type: boolean
 #. Description
@@ -65,11 +65,12 @@ msgid ""
 "the installer is unable to get a working configuration from the network, you "
 "will be given the opportunity to configure the network manually."
 msgstr ""
-"Jaringan dapat diatur dengan memasukkan informasi secara manual atau dengan "
-"DHCP (atau beragam metode IPv6) untuk mendeteksi setelan jaringan secara "
-"otomatis. Bila Anda memilih konfigurasi otomatis dan program instalasi tidak "
-"mendapatkan konfigurasi dari jaringan, Anda akan diberi kesempatan untuk "
-"konfigurasi manual."
+"Jaringan dapat dikonfigurasi baik dengan memasukkan semua informasi secara "
+"manual, atau dengan menggunakan DHCP (atau berbagai metode khusus IPv6) "
+"untuk mendeteksi pengaturan jaringan secara otomatis. Jika Anda memilih "
+"untuk menggunakan konfigurasi otomatis dan pemasang tidak dapat mendapatkan "
+"konfigurasi yang berfungsi dari jaringan, Anda akan diberi kesempatan untuk "
+"mengonfigurasi jaringan secara manual."
 
 #. Type: string
 #. Description
@@ -88,10 +89,11 @@ msgid ""
 "If you are setting up a home network, you can make something up, but make "
 "sure you use the same domain name on all your computers."
 msgstr ""
-"Nama domain adalah bagian dari alamat Internet yang berada di sebelah kanan "
-"nama host. Biasanya berakhiran .com, .net, .edu, atau .org. Bila ini untuk "
-"jaringan di rumah, Anda bisa mereka-reka, tapi pastikan domain tersebut sama "
-"pada semua komputer Anda."
+"Nama domain adalah bagian dari alamat Internet Anda di sebelah kanan nama "
+"host Anda.  Ini sering kali merupakan sesuatu yang diakhiri dengan .com, ."
+"net, .edu, atau .org.  Jika Anda menyiapkan jaringan rumah, Anda dapat "
+"membuat sesuatu sendiri, tetapi pastikan Anda menggunakan nama domain yang "
+"sama di semua komputer Anda."
 
 #. Type: string
 #. Description
@@ -111,11 +113,11 @@ msgid ""
 "first to be queried. If you don't want to use any name server, just leave "
 "this field blank."
 msgstr ""
-"Server DNS digunakan untuk mencari nama host Internet. Silakan masukkan "
-"alamat IP (bukan nama host) dari server DNS (maksimum 3 server, dipisahkan "
-"dengan spasi, bukan koma). Server pertama merupakan server yang akan "
-"digunakan pertama kali. Bila Anda tidak menggunakan server DNS, biarkan ruas "
-"ini kosong."
+"Server DNS digunakan untuk mencari nama host di jaringan. Silakan masukkan "
+"alamat IP (bukan nama host) dari hingga 3 server DNS, dipisahkan dengan "
+"spasi. Jangan gunakan koma. Server DNS pertama dalam daftar akan menjadi "
+"yang pertama ditanyakan. Jika Anda tidak ingin menggunakan server DNS apa "
+"pun, biarkan kolom ini kosong."
 
 #. Type: select
 #. Description
@@ -165,7 +167,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:7001
 msgid "Attempting to find an available wireless network failed."
-msgstr "Usaha untuk menemukan jaringan nirkabel telah gagal."
+msgstr "Upaya untuk menemukan jaringan nirkabel yang tersedia gagal."
 
 #. Type: string
 #. Description
@@ -401,9 +403,9 @@ msgid ""
 "something up here."
 msgstr ""
 "Nama host adalah kata tunggal yang mengidentifikasi sistem Anda pada "
-"jaringan. Bila Anda tidak tahu apa nama host Anda, tanyakan pada "
-"administrator jaringan. Bila Anda memasang untuk jaringan di rumah, Anda "
-"dapat memberi nama sendiri."
+"jaringan. Bila Anda tidak tahu apa nama host Anda mestinya apa, tanyakan "
+"pada administrator jaringan. Bila Anda memasang untuk jaringan di rumah, "
+"Anda dapat memberi nama sendiri."
 
 #. Type: error
 #. Description
@@ -691,7 +693,7 @@ msgstr "Menyimpan pengaturan jaringan ..."
 #. :sl1:
 #: ../netcfg-common.templates:48001
 msgid "Configure the network"
-msgstr "Mengatur jaringan"
+msgstr "Konfigurasikan jaringan"
 
 #. Type: string
 #. Description
@@ -765,29 +767,29 @@ msgid ""
 "You may need to supply a DHCP host name. If you are using a cable modem, you "
 "might need to specify an account number here."
 msgstr ""
-"Anda perlu menyediakan nama host DHCP. Bila Anda menggunakan modem kabel, "
-"Anda perlu memberikan nomor akun Anda di sini."
+"Anda mungkin perlu menyediakan nama host DHCP. Bila Anda menggunakan modem "
+"kabel, Anda mungkin perlu memberikan nomor akun Anda di sini."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../netcfg-dhcp.templates:1001
 msgid "Most other users can just leave this blank."
-msgstr "Kebanyakan pengguna dapat membiarkan ruas ini kosong."
+msgstr "Kebanyakan pengguna lain dapat membiarkan ini kosong."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../netcfg-dhcp.templates:2001
 msgid "Configuring the network with DHCP"
-msgstr "Mengatur jaringan dengan DHCP"
+msgstr "Mengonfigurasi jaringan dengan DHCP"
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../netcfg-dhcp.templates:4001
 msgid "Network autoconfiguration has succeeded"
-msgstr "Pengaturan otomatis jaringan telah berhasil"
+msgstr "Konfigurasi otomatis jaringan berhasil"
 
 #. Type: error
 #. Description
@@ -822,7 +824,7 @@ msgstr "Proses konfigurasi DHCP telah dibatalkan."
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Retry network autoconfiguration"
-msgstr "Ulangi pengaturan otomatis jaringan"
+msgstr "Coba lagi konfigurasi otomatis jaringan"
 
 #. Type: select
 #. Choices
@@ -832,7 +834,7 @@ msgstr "Ulangi pengaturan otomatis jaringan"
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Retry network autoconfiguration with a DHCP hostname"
-msgstr "Ulangi pengaturan otomatis jaringan dengan nama host DHCP"
+msgstr "Coba lagi konfigurasi otomatis jaringan dengan suatu nama host DHCP"
 
 #. Type: select
 #. Choices
@@ -842,7 +844,7 @@ msgstr "Ulangi pengaturan otomatis jaringan dengan nama host DHCP"
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Configure network manually"
-msgstr "Atur jaringan secara manual"
+msgstr "Konfigurasikan jaringan secara manual"
 
 #. Type: select
 #. Choices
@@ -852,14 +854,14 @@ msgstr "Atur jaringan secara manual"
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Do not configure the network at this time"
-msgstr "Jangan mengatur jaringan saat ini"
+msgstr "Jangan konfigurasikan jaringan saat ini"
 
 #. Type: select
 #. Description
 #. :sl1:
 #: ../netcfg-dhcp.templates:6002
 msgid "Network configuration method:"
-msgstr "Metoda pengaturan jaringan:"
+msgstr "Metoda konfigurasi jaringan:"
 
 #. Type: select
 #. Description
@@ -872,11 +874,11 @@ msgid ""
 "by the client, so you can also choose to retry DHCP network "
 "autoconfiguration with a hostname that you provide."
 msgstr ""
-"Dari sini Anda dapat memilih mengulangi pengaturan otomatis jaringan dengan "
-"DHCP (yang mungkin akan berhasil bila DHCP server lambat merespon "
-"permintaan) atau mengatur jaringan secara manual. Beberapa server DHCP "
+"Dari sini Anda dapat memilih mencoba lagi konfigurasi otomatis jaringan "
+"dengan DHCP (yang mungkin akan berhasil bila DHCP server lambat merespon "
+"permintaan) atau mengonfigurasi jaringan secara manual. Beberapa server DHCP "
 "mewajibkan nama host DHCP dikirimkan oleh klien, jadi Anda dapat juga "
-"mengulangi pengaturan otomatis jaringan dengan DHCP menggunakan nama host "
+"mencoba lagi konfigurasi otomatis jaringan dengan DHCP menggunakan nama host "
 "yang Anda berikan."
 
 #. Type: note
@@ -884,7 +886,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-dhcp.templates:7001
 msgid "Network autoconfiguration failed"
-msgstr "Pengaturan otomatis jaringan telah gagal"
+msgstr "Konfigurasi otomatis jaringan gagal"
 
 #. Type: note
 #. Description
@@ -937,7 +939,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-dhcp.templates:9001
 msgid "Reconfigure the wireless network"
-msgstr "Mengulangi pengaturan jaringan nirkabel"
+msgstr "Mengonfigurasi ulang jaringan nirkabel"
 
 #. Type: text
 #. Description
@@ -980,7 +982,7 @@ msgstr "Alamat IP:"
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "The IP address is unique to your computer and may be:"
-msgstr "Alamat IP adalah unik untuk komputer Anda, yaitu:"
+msgstr "Alamat IP adalah unik untuk komputer Anda bisa berupa:"
 
 #. Type: string
 #. Description
@@ -991,7 +993,7 @@ msgid ""
 " * four numbers separated by periods (IPv4);\n"
 " * blocks of hexadecimal characters separated by colons (IPv6)."
 msgstr ""
-" * empat kolom angka dipisahkan dengan titik (IPv4);\n"
+" * empat angka dipisahkan dengan titik (IPv4);\n"
 " * sekelompok aksara heksadesimal dipisahkan dengan titik-dua (IPv6)."
 
 #. Type: string
@@ -1000,7 +1002,8 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "You can also optionally append a CIDR netmask (such as \"/24\")."
-msgstr "Anda juga dapat menggunakan notasi netmask CIDR (seperti \"/24\")."
+msgstr ""
+"Anda juga dapat menggunakan mengimbuhkan netmask CIDR (seperti \"/24\")."
 
 #. Type: string
 #. Description
@@ -1008,7 +1011,9 @@ msgstr "Anda juga dapat menggunakan notasi netmask CIDR (seperti \"/24\")."
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "If you don't know what to use here, consult your network administrator."
-msgstr "Jika Anda tidak tahu apa-apa, tanyakan pengelola jaringan Anda."
+msgstr ""
+"Jika Anda tidak tahu apa yang dipakai di sini, tanyakan pengelola jaringan "
+"Anda."
 
 #. Type: error
 #. Description
@@ -1068,9 +1073,9 @@ msgid ""
 "Consult your network administrator if you do not know the value.  The "
 "netmask should be entered as four numbers separated by periods."
 msgstr ""
-"Netmask digunakan untuk menentukan mesin-mesin lokal pada jaringan. Tanyakan "
-"pada administrator jaringan bila Anda tidak mengetahui nilainya. Netmask "
-"harus dimasukkan dalam bentuk 4 angka yang dipisah dengan titik."
+"Netmask digunakan untuk menentukan mesin mana yang lokal pada jaringan.  "
+"Tanyakan pada administrator jaringan bila Anda tidak mengetahui nilainya.  "
+"Netmask harus dimasukkan dalam bentuk 4 angka yang dipisah dengan titik."
 
 #. Type: string
 #. Description
@@ -1091,10 +1096,10 @@ msgid ""
 "you can leave this blank.  If you don't know the proper answer to this "
 "question, consult your network administrator."
 msgstr ""
-"Gerbang merupakan alamat IP (4 angka yang dipisah dengan titik) yang "
-"menunjukan router gerbang, juga disebut sebagai router utama. Semua lalu "
+"Gateway merupakan alamat IP (empat angka yang dipisah dengan titik) yang "
+"menunjukan router gateway, juga disebut sebagai router baku.  Semua lalu "
 "lintas yang keluar dari LAN (misalnya ke Internet) akan dikirim melalui "
-"router ini. Sangat jarang suatu jaringan tidak memiliki router; dalam kasus "
+"router ini.  Sangat jarang suatu jaringan tidak memiliki router; dalam kasus "
 "ini, biarkan ruas ini kosong. Bila Anda tidak tahu jawaban yang benar, "
 "tanyakan pada administrator jaringan."
 
@@ -1147,14 +1152,14 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-static.templates:8001
 msgid "Is this information correct?"
-msgstr "Apakah keterangan ini benar?"
+msgstr "Apakah informasi ini benar?"
 
 #. Type: boolean
 #. Description
 #. :sl1:
 #: ../netcfg-static.templates:8001
 msgid "Currently configured network parameters:"
-msgstr "Parameter pengaturan jaringan saat ini:"
+msgstr "Parameter jaringan terkonfigurasi saat ini:"
 
 #. Type: boolean
 #. Description
@@ -1171,7 +1176,7 @@ msgstr ""
 " antarmuka     = ${interface}\n"
 " alamat ip     = ${ipaddress}\n"
 " netmask       = ${netmask}\n"
-" gerbang       = ${gateway}\n"
+" gateway       = ${gateway}\n"
 " pointopoint   = ${pointopoint}\n"
 " server DNS    = ${nameservers}"
 
@@ -1182,4 +1187,4 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-static.templates:9001
 msgid "Configure a network using static addressing"
-msgstr "Mengatur jaringan dengan alamat statis"
+msgstr "Mengonfigurasi jaringan memakai alamat statis"
