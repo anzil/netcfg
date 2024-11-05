@@ -26,8 +26,8 @@ msgstr ""
 "Project-Id-Version: fa sublevel1\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2021-08-03 11:33+0000\n"
-"Last-Translator: Sina Aghighi <sinaaghighi@protonmail.com>\n"
+"PO-Revision-Date: 2024-11-04 17:34+0000\n"
+"Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Debian-l10n-persian <debian-l10n-persian@lists.debian.org>\n"
 "Language: fa\n"
 "MIME-Version: 1.0\n"
@@ -657,7 +657,7 @@ msgstr "Inter-user وسیلهٔ ارتباطی"
 #. :sl2:
 #: ../netcfg-common.templates:46001
 msgid "Unknown interface"
-msgstr "واسط نامعلوم"
+msgstr "میانای ناشناخته"
 
 #. Type: text
 #. Description
@@ -777,7 +777,7 @@ msgstr "تنظیم خودکار شبکه موفق بود"
 #. :sl2:
 #: ../netcfg-dhcp.templates:5001
 msgid "No DHCP client found"
-msgstr "هیچ ... DHCP پیدا نشد"
+msgstr "هیچ ..کارخواه DHCPای پیدا نشد"
 
 #. Type: error
 #. Description
@@ -787,15 +787,15 @@ msgid ""
 "No DHCP client was found. Please make sure, that a DHCP installer component "
 "is installed."
 msgstr ""
-"هیچ مشتری DHCP پیدا نشد. لطفاً مطمئن شوید که یک قطعه نصب کننده DHCP نصب شده "
-"است."
+"هیچ کارخواه DHCPای پیدا نشد. لطفاً مطمئن شوید که یک مولفهٔ نصب کنندهٔ DHCP نصب "
+"شده است."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../netcfg-dhcp.templates:5001
 msgid "The DHCP configuration process has been aborted."
-msgstr "پروسه‌ٔ پیکربندی DHCP خارج شده است."
+msgstr "فراند پیکربندی DHCP خارج شده است."
 
 #. Type: select
 #. Choices
@@ -884,13 +884,12 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-dhcp.templates:8001
 msgid "Continue without a default route?"
-msgstr "بدون یک route پیش‌فرض ادامه می‌دهید؟"
+msgstr "ادامه بدون مسیر پیش‌گزیده؟"
 
 #. Type: boolean
 #. Description
 #. :sl2:
 #: ../netcfg-dhcp.templates:8001
-#, fuzzy
 msgid ""
 "The network autoconfiguration was successful. However, no default route was "
 "set: the system does not know how to communicate with hosts on the Internet. "
@@ -898,10 +897,10 @@ msgid ""
 "have the first image from a set of installation media, a 'Netinst' image, or "
 "packages available on the local network."
 msgstr ""
-"تنظیم خودکار شبکه موفقیت‌آمیز بود. اگرچه، هیچ مسیر پیش‌فرضی تنظیم نشد: سیستم "
-"نمی‌داند چگونه با میزبان‌های روی اینترنت ارتباط برقرار کند. این ادامهٔ نصب را "
-"غیرممکن خواهد کرد مگر اینکه شما CD-ROM اول نصب را داشته باشید، یک CD-ROM "
-"'Netinst'، یا بسته‌های موجود روی شبکه محلی."
+"پیکربندی خودکار شبکه موفّق بود. هرچند هیچ مسیر پیش‌گزیده‌ای تنظیم نشد: سامانه "
+"نمی‌داند چگونه با میزبان‌های روی اینترنت ارتباط برقرار کند. این امر ادامهٔ نصب "
+"را بدون داشتن نخستین تصویر از مجموعه‌ای از رسانه‌های نصب، تصویر Netinst یا "
+"بسته‌های موجود روی شبکهٔ محلی غیرممکن خواهد کرد."
 
 #. Type: boolean
 #. Description
