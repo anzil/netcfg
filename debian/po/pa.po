@@ -27,7 +27,7 @@ msgstr ""
 "Project-Id-Version: pa\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2023-12-31 05:07+0000\n"
+"PO-Revision-Date: 2024-11-19 09:29+0000\n"
 "Last-Translator: Aman Alam <aalam@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Punjabi <punjabi-users@lists.sf.net>\n"
 "Language: pa\n"
@@ -267,7 +267,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:11001
 msgid "Invalid passphrase"
-msgstr "ਗਲਤ ਸ਼ਬਦ"
+msgstr "ਗਲਤ ਵਾਕ"
 
 #. Type: error
 #. Description
@@ -277,14 +277,14 @@ msgid ""
 "The WPA/WPA2 PSK passphrase was either too long (more than 64 characters) or "
 "too short (less than 8 characters)."
 msgstr ""
-"WPA/WPA2 PSK ਸ਼ਬਦ ਬਹੁਤ ਲੰਮਾ ਹੈ (64 ਅੱਖਰਾਂ ਤੋਂ ਵੱਧ) ਜਾਂ ਬਹੁਤ ਛੋਟਾ ਹੈ (8 ਅੱਖਰਾਂ ਤੋਂ ਘੱਟ ਹੈ)।"
+"WPA/WPA2 PSK ਵਾਕ ਬਹੁਤ ਲੰਮਾ ਹੈ (64 ਅੱਖਰਾਂ ਤੋਂ ਵੱਧ) ਜਾਂ ਬਹੁਤ ਛੋਟਾ ਹੈ (8 ਅੱਖਰਾਂ ਤੋਂ ਘੱਟ ਹੈ)।"
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:12001
 msgid "WPA/WPA2 passphrase for wireless device ${iface}:"
-msgstr "ਬੇਤਾਰ ਡਿਵਾਈਸ ${iface} ਲਈ WPA/WPA2 ਸ਼ਬਦ:"
+msgstr "ਬੇਤਾਰ ਡਿਵਾਈਸ ${iface} ਲਈ WPA/WPA2 ਵਾਕ:"
 
 #. Type: string
 #. Description
@@ -294,8 +294,8 @@ msgid ""
 "Enter the passphrase for WPA/WPA2 PSK authentication. This should be the "
 "passphrase defined for the wireless network you are trying to use."
 msgstr ""
-"WPA/WPA2 PSK ਪਰਮਾਣਕਿਤਾ ਲਈ ਸ਼ਬਦ ਦਿਉ। ਇਹ ਬੇਤਾਰ ਨੈੱਟਵਰਕ ਲਈ ਦਿੱਤਾ ਗਿਆ ਸ਼ਬਦ ਹੋਣਾ ਚਾਹੀਦਾ "
-"ਹੈ, ਜਿਸ ਨਾਲ ਤੁਸੀਂਸ ਕੁਨੈਕਟ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ ਰਹੇ ਹੋ।"
+"WPA/WPA2 PSK ਪਰਮਾਣਕਿਤਾ ਲਈ ਵਾਕ ਦਿਉ। ਇਹ ਬੇਤਾਰ ਨੈੱਟਵਰਕ ਲਈ ਦਿੱਤਾ ਗਿਆ ਵਾਕ ਹੋਣਾ ਚਾਹੀਦਾ "
+"ਹੈ, ਜਿਸ ਨਾਲ ਤੁਸੀਂ ਕਨੈਕਟ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਕਰ ਰਹੇ ਹੋ।"
 
 #. Type: error
 #. Description
@@ -784,7 +784,7 @@ msgstr "ਕੋਈ DHCP ਕਲਾਈਂਟ ਨਹੀਂ ਲੱਭਿਆ। ਪੱ
 #. :sl2:
 #: ../netcfg-dhcp.templates:5001
 msgid "The DHCP configuration process has been aborted."
-msgstr "DHCP ਸੰਰਚਨਾ ਕਾਰਜ ਅਧੂਰਾ ਖਤਮ ਕੀਤਾ ਗਿਆ।"
+msgstr "DHCP ਸੰਰਚਨਾ ਕਾਰਜ ਅਧੂਰਾ ਖਤਮ ਹੋਇਆ।"
 
 #. Type: select
 #. Choices
