@@ -1,3 +1,13 @@
+netcfg (1.192) unstable; urgency=medium
+
+  * Team upload
+
+  [ Updated translations ]
+  * Persian (fa.po) by Danial Behzadi
+  * Punjabi (Gurmukhi) (pa.po) by Aman Alam
+
+ -- Holger Wansing <hwansing@mailbox.org>  Fri, 29 Nov 2024 23:48:26 +0100
+
 netcfg (1.191) unstable; urgency=medium
 
   [ Updated translations ]
