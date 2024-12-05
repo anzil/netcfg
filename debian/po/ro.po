@@ -39,8 +39,8 @@ msgstr ""
 "Project-Id-Version: ro\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2023-07-08 14:50+0000\n"
-"Last-Translator: NicolaeFericitu <cni@disroot.org>\n"
+"PO-Revision-Date: 2024-12-04 12:00+0000\n"
+"Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <debian-l10n-romanian@lists.debian.org>\n"
 "Language: ro\n"
 "MIME-Version: 1.0\n"
@@ -94,9 +94,9 @@ msgid ""
 "sure you use the same domain name on all your computers."
 msgstr ""
 "Numele de domeniu este partea din adresa dvs. de internet din dreapta "
-"numelui de gazdă.  Adesea, acesta se termină în .com, .net, .edu sau .org.  "
+"numelui de gazdă. Adesea, acesta se termină în .com, .net, .edu sau .org. "
 "Dacă configurați o rețea locală, puteți inventa ceva, dar asigurați-vă că "
-"folosiți același nume de domeniu pe toate computerele dvs."
+"folosiți același nume de domeniu pe toate calculatoarele dvs."
 
 #. Type: string
 #. Description
@@ -120,7 +120,7 @@ msgstr ""
 "Vă rugăm să introduceți adresele IP (nu numele de gazdă) a până la 3 servere "
 "de nume, separate prin spații. Nu folosiți virgule. Primul server de nume "
 "din listă va fi primul care va fi interogat. Dacă nu doriți să utilizați "
-"niciun server de nume, lăsați acest câmp gol."
+"vreun server de nume, lăsați acest câmp gol."
 
 #. Type: select
 #. Description
@@ -215,14 +215,15 @@ msgid ""
 "if the network is protected with WPA/WPA2 PSK (Pre-Shared Key)."
 msgstr ""
 "Alegeți WEP/Open dacă rețeaua este deschisă sau securizată cu WEP. Alegeți "
-"WPA/WPA2 dacă rețeaua este protejată cu WPA/WPA2 PSK (Pre-Shared Key)."
+"WPA/WPA2 dacă rețeaua este protejată cu WPA/WPA2 PSK („Pre-Shared Key” o "
+"cheie pre-partajată)."
 
 #. Type: string
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:9001
 msgid "WEP key for wireless device ${iface}:"
-msgstr "Cheia WEP pentru dispozitivul radio ${iface}:"
+msgstr "Cheia WEP pentru dispozitivul fără fir ${iface}:"
 
 #. Type: string
 #. Description
@@ -233,7 +234,7 @@ msgid ""
 "${iface}. There are two ways to do this:"
 msgstr ""
 "Dacă e cazul, vă rugăm să introduceți cheia de securitate WEP pentru "
-"dispozitivul ${iface}. Sunt două moduri de a face acest lucru:"
+"dispozitivul fără fir ${iface}. Sunt două moduri de a face acest lucru:"
 
 #. Type: string
 #. Description
@@ -243,8 +244,8 @@ msgid ""
 "If your WEP key is in the format 'nnnn-nnnn-nn', 'nn:nn:nn:nn:nn:nn:nn:nn', "
 "or 'nnnnnnnn', where n is a number, just enter it as it is into this field."
 msgstr ""
-"Dacă cheia dumneavoastră WEP este de forma 'nnnn-nnnn-nn', 'nn:nn:nn:nn:nn:"
-"nn:nn:nn' sau 'nnnnnnnn', unde n este un număr, introduceți-o așa cum este "
+"Dacă cheia dumneavoastră WEP este de forma „nnnn-nnnn-nn”, „nn:nn:nn:nn:nn:"
+"nn:nn:nn” sau „nnnnnnnn”, unde n este un număr, introduceți-o așa cum este "
 "în acest câmp."
 
 #. Type: string
@@ -267,14 +268,14 @@ msgid ""
 "field blank."
 msgstr ""
 "Desigur, dacă nu există cheie WEP pentru rețeaua dumneavoastră fără fir, "
-"lăsați acest câmp liber."
+"lăsați acest câmp gol."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:10001
 msgid "Invalid WEP key"
-msgstr "Cheie WEP invalidă"
+msgstr "Cheie WEP nevalidă"
 
 #. Type: error
 #. Description
@@ -284,7 +285,7 @@ msgid ""
 "The WEP key '${wepkey}' is invalid. Please refer to the instructions on the "
 "next screen carefully on how to enter your WEP key correctly, and try again."
 msgstr ""
-"Cheia WEP '${wepkey}' este invalidă. Vă rugăm citiți cu atenție "
+"Cheia WEP „${wepkey}” nu este validă. Vă rugăm citiți cu atenție "
 "instrucțiunile din următoarea pagină, referitoare la modul de introducere "
 "corect al cheii WEP, și încercați din nou."
 
@@ -330,7 +331,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:13001
 msgid "Invalid ESSID"
-msgstr "ESSID invalid"
+msgstr "ESSID nevalid"
 
 #. Type: error
 #. Description
@@ -340,7 +341,7 @@ msgid ""
 "The ESSID \"${essid}\" is invalid. ESSIDs may only be up to ${max_essid_len} "
 "characters, but may contain all kinds of characters."
 msgstr ""
-"ESSID-ul „${essid}” este invalid. ESSID-urile pot avea până la "
+"ESSID-ul „${essid}” nu este valid. ESSID-urile pot avea până la "
 "${max_essid_len} caractere, dar pot conține toate tipurile de caractere."
 
 #. Type: text
@@ -383,7 +384,7 @@ msgid ""
 "check the WPA/WPA2 parameters you provided."
 msgstr ""
 "Schimbul de chei și asocierea cu punctul de acces a eșuat. Verificați "
-"parametrii WPA/WPA2 pe care i-ați indicat."
+"parametrii WPA/WPA2 pe care i-ați specificat."
 
 #. Type: string
 #. Description
@@ -419,14 +420,14 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:20001
 msgid "Invalid hostname"
-msgstr "Nume de calculator invalid"
+msgstr "Nume de gazdă nevalid"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:20001
 msgid "The name \"${hostname}\" is invalid."
-msgstr "Numele „${hostname}” este invalid."
+msgstr "Numele „${hostname}” nu este valid."
 
 #. Type: error
 #. Description
@@ -438,9 +439,10 @@ msgid ""
 "${maxhostnamelen} characters long, and may not begin or end with a minus "
 "sign."
 msgstr ""
-"Un nume de calculator valid poate conține doar cifrele 0-9, literele mici de "
-"la „a” la „z” și caracterul minus. Trebuie să aibă maxim ${maxhostnamelen} "
-"de caractere, și nu poate să înceapă sau să se termine cu un semn minus."
+"Un nume de gazdă valid poate conține numai numerele 0-9, litere majuscule și "
+"minuscule (A-Z și a-z) și semnul minus. Acesta trebuie să aibă cel mult "
+"${maxhostnamelen} caractere și nu poate începe sau se poate termina cu "
+"semnul minus."
 
 #. Type: error
 #. Description
@@ -465,7 +467,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:22001
 msgid "No network interfaces detected"
-msgstr "Nu s-a detectat nici o interfață de rețea"
+msgstr "Nu s-a detectat nicio interfață de rețea"
 
 #. Type: error
 #. Description
@@ -475,8 +477,8 @@ msgid ""
 "No network interfaces were found. The installation system was unable to find "
 "a network device."
 msgstr ""
-"Nu s-a găsit nici o interfață de rețea. Sistemul de instalare nu a putut "
-"găsi nici dispozitiv de rețea."
+"Nu s-a găsit nicio interfață de rețea. Sistemul de instalare nu a putut găsi "
+"niciun dispozitiv de rețea."
 
 #. Type: error
 #. Description
@@ -524,7 +526,7 @@ msgstr ""
 #. You MUST NOT use commas inside choices
 #: ../netcfg-common.templates:24001
 msgid "Infrastructure (Managed) network"
-msgstr "Rețea cu infrastructură (cu management)"
+msgstr "Rețea de infrastructură (gestionată)"
 
 #. Type: select
 #. Choices
@@ -536,7 +538,7 @@ msgstr "Rețea cu infrastructură (cu management)"
 #. You MUST NOT use commas inside choices
 #: ../netcfg-common.templates:24001
 msgid "Ad-hoc network (Peer to peer)"
-msgstr "Rețea ad-hoc (Peer to peer)"
+msgstr "Rețea ad-hoc (de la egal la egal, „peer to peer”)"
 
 #. Type: select
 #. Description
@@ -554,16 +556,16 @@ msgid ""
 "point of some sort, your network is Managed. If another computer is your "
 "'access point', then your network may be Ad-hoc."
 msgstr ""
-"Rețelele fără fir sunt fie cu management, fie ad-hoc. Dacă folosiți un punct "
-"de acces real, rețeaua este cu management. Dacă un alt calculator este "
-"punctul de acces, atunci rețeaua ar putea fi de tip ad-hoc."
+"Rețelele fără fir sunt fie gestionate, fie ad-hoc. Dacă folosiți un punct de "
+"acces real, rețeaua este gestionată. Dacă un alt calculator este punctul de "
+"acces, atunci rețeaua ar putea fi de tip ad-hoc."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:25001
 msgid "Wireless network configuration"
-msgstr "Configurație de rețea fără fir"
+msgstr "Configurarea rețelei fără fir"
 
 #. Type: text
 #. Description
@@ -584,7 +586,7 @@ msgstr "Se detectează conexiunea pe ${interface}, vă rugăm să așteptați...
 #. :sl2:
 #: ../netcfg-common.templates:30001
 msgid "<none>"
-msgstr "<nici una>"
+msgstr "<niciuna>"
 
 #. Type: text
 #. Description
@@ -598,7 +600,7 @@ msgstr "Ethernet fără fir (802.11x)"
 #. :sl2:
 #: ../netcfg-common.templates:32001
 msgid "wireless"
-msgstr "fără fir (radio)"
+msgstr "fără fir"
 
 #. Type: text
 #. Description
@@ -675,7 +677,7 @@ msgstr "Canal-la-canal real"
 #. :sl2:
 #: ../netcfg-common.templates:45001
 msgid "Inter-user communication vehicle"
-msgstr "Vehicul de comunicare inter-utilizator"
+msgstr "Vehicul de comunicare între utilizatori"
 
 #. Type: text
 #. Description
@@ -690,7 +692,7 @@ msgstr "Interfață necunoscută"
 #. :sl1:
 #: ../netcfg-common.templates:47001
 msgid "Storing network settings..."
-msgstr "Se stochează setările de rețea..."
+msgstr "Se stochează parametrii de rețea..."
 
 #. Type: text
 #. Description
@@ -724,7 +726,7 @@ msgstr ""
 #. :sl3:
 #: ../netcfg-common.templates:51001
 msgid "Invalid network link detection waiting time"
-msgstr "Timp de detectare a conexiunii la rețea nevalid"
+msgstr "Timp de așteptare pentru detectarea conexiunii de rețea nevalid"
 
 #. Type: error
 #. Description
@@ -735,7 +737,7 @@ msgid ""
 "seconds) for network link detection must be a positive integer."
 msgstr ""
 "Valoarea furnizată nu este validă. Timpul maxim de așteptare (în secunde) "
-"pentru detectare conexiunii la rețea trebui să fie un număr întreg pozitiv."
+"pentru detectarea conexiunii la rețea trebuie să fie un număr întreg pozitiv."
 
 #. Type: select
 #. Choices
@@ -834,7 +836,7 @@ msgstr "Procesul de configurare DHCP a fost abandonat."
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Retry network autoconfiguration"
-msgstr "Reîncercarea autoconfigurării rețelei"
+msgstr "Reîncearcă autoconfigurarea rețelei"
 
 #. Type: select
 #. Choices
@@ -844,7 +846,7 @@ msgstr "Reîncercarea autoconfigurării rețelei"
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Retry network autoconfiguration with a DHCP hostname"
-msgstr "Reîncercarea autoconfigurării rețelei cu un nume de gazdă DHCP"
+msgstr "Reîncearcă autoconfigurarea rețelei cu un nume de gazdă DHCP"
 
 #. Type: select
 #. Choices
@@ -854,7 +856,7 @@ msgstr "Reîncercarea autoconfigurării rețelei cu un nume de gazdă DHCP"
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Configure network manually"
-msgstr "Configurarea manuală a rețelei"
+msgstr "Configurează manual rețeaua"
 
 #. Type: select
 #. Choices
@@ -864,7 +866,7 @@ msgstr "Configurarea manuală a rețelei"
 #. in single-byte languages)
 #: ../netcfg-dhcp.templates:6001
 msgid "Do not configure the network at this time"
-msgstr "Nu configurați rețeaua în acest moment"
+msgstr "Nu configura rețeaua în acest moment"
 
 #. Type: select
 #. Description
@@ -907,7 +909,7 @@ msgid ""
 "DHCP server may be slow or some network hardware is not working properly."
 msgstr ""
 "Rețeaua dvs. nu utilizează probabil protocolul DHCP. Alternativ, este "
-"posibil ca serverul DHCP să fie lent sau ca unele echipamente de rețea să nu "
+"posibil ca serverul DHCP să fie lent sau ca unele dispozitive de rețea să nu "
 "funcționeze corect."
 
 #. Type: boolean
@@ -928,11 +930,11 @@ msgid ""
 "have the first image from a set of installation media, a 'Netinst' image, or "
 "packages available on the local network."
 msgstr ""
-"Autoconfigurarea rețelei a avut succes. Cu toate acestea, nu a fost setată "
-"nicio rută implicită: sistemul nu știe cum să comunice cu host-urile de pe "
-"Internet. Acest lucru va face imposibilă continuarea instalării, cu excepția "
-"cazului în care aveți prima imagine dintr-un set de medii de instalare, o "
-"imagine \"Netinst\" sau pachete disponibile în rețeaua locală."
+"Autoconfigurarea rețelei a avut succes. Cu toate acestea, nu a fost "
+"configurată nicio rută implicită: sistemul nu știe cum să comunice cu "
+"gazdele din Internet. Acest lucru va face imposibilă continuarea instalării, "
+"cu excepția cazului în care aveți prima imagine dintr-un set de medii de "
+"instalare, o imagine „netinst” sau pachete disponibile în rețeaua locală."
 
 #. Type: boolean
 #. Description
@@ -970,7 +972,7 @@ msgstr "Se încearcă autoconfigurarea IPv6..."
 #. :sl2:
 #: ../netcfg-dhcp.templates:13001
 msgid "Waiting for link-local address..."
-msgstr "Se așteaptă după o adresă link-local..."
+msgstr "Se așteaptă adresa locală de legătură.(„link-local”)..."
 
 #. Type: text
 #. Description
@@ -985,7 +987,7 @@ msgstr "Se configurează rețeaua cu DHCPv6"
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "IP address:"
-msgstr "Adresă IP:"
+msgstr "Adresa IP:"
 
 #. Type: string
 #. Description
@@ -993,7 +995,7 @@ msgstr "Adresă IP:"
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "The IP address is unique to your computer and may be:"
-msgstr "Adresa IP este unică pentru computerul dvs. și poate fi:"
+msgstr "Adresa IP este unică pentru calculatorul dvs. și poate fi:"
 
 #. Type: string
 #. Description
@@ -1014,8 +1016,7 @@ msgstr ""
 #: ../netcfg-static.templates:1001
 msgid "You can also optionally append a CIDR netmask (such as \"/24\")."
 msgstr ""
-"De asemenea, puteți adăuga opțional o mască de rețea CIDR (cum ar fi "
-"\"/24\")."
+"De asemenea, puteți adăuga opțional o mască de rețea CIDR (cum ar fi „/24”)."
 
 #. Type: string
 #. Description
@@ -1063,8 +1064,8 @@ msgid ""
 "know the value.  The point-to-point address should be entered as four "
 "numbers separated by periods."
 msgstr ""
-"Adresa IP este unică pentru calculatorul dumneavoastră și constă din patru "
-"numere separate prin puncte. Consultați administratorul de rețea dacă nu "
+"Adresa punct-la-punct este utilizată pentru a determina celălalt capăt al "
+"rețelei punct-la-punct. Consultați administratorul de rețea dacă nu "
 "cunoașteți valoarea acesteia. Adresa punct-la-punct ar trebui să fie "
 "introdusă ca patru numere separate prin puncte."
 
@@ -1085,8 +1086,8 @@ msgid ""
 "netmask should be entered as four numbers separated by periods."
 msgstr ""
 "Masca de rețea este utilizată pentru a determina care sunt mașinile locale "
-"din rețeaua dvs.  Consultați administratorul de rețea dacă nu cunoașteți "
-"această valoare.  Masca de rețea trebuie introdusă sub forma a patru numere "
+"din rețeaua dvs. Consultați administratorul de rețea dacă nu cunoașteți "
+"această valoare. Masca de rețea trebuie introdusă sub forma a patru numere "
 "separate prin puncte."
 
 #. Type: string
@@ -1094,7 +1095,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-static.templates:5001
 msgid "Gateway:"
-msgstr "Gateway:"
+msgstr "Poarta de acces (pasarela):"
 
 #. Type: string
 #. Description
@@ -1108,26 +1109,27 @@ msgid ""
 "you can leave this blank.  If you don't know the proper answer to this "
 "question, consult your network administrator."
 msgstr ""
-"Gateway-ul este o adresă IP (patru numere separate prin puncte) care indică "
-"routerul gateway, cunoscut și ca router implicit. Tot traficul care iese în "
-"afara rețelei LAN (de exemplu, către internet) este trimis prin acest "
-"router. În circumstanțe rare, este posibil să nu aveți niciun router; în "
-"acest caz, puteți lăsa acest câmp gol. Dacă nu cunoașteți răspunsul corect "
-"la această întrebare, consultați administratorul de rețea."
+"Poarta de acces (pasarela) este o adresă IP (patru numere separate prin "
+"puncte) care indică routerul-poartă de acces, cunoscut și ca routerul "
+"implicit. Tot traficul care iese în afara rețelei LAN (de exemplu, către "
+"internet) este trimis prin acest router. În circumstanțe rare, este posibil "
+"să nu aveți niciun router; în acest caz, puteți lăsa acest câmp gol. Dacă nu "
+"cunoașteți răspunsul corect la această întrebare, consultați administratorul "
+"de rețea."
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../netcfg-static.templates:6001
 msgid "Unreachable gateway"
-msgstr "Gateway inaccesibil"
+msgstr "Poartă de acces (pasarelă) inaccesibilă"
 
 #. Type: error
 #. Description
 #. :sl2:
 #: ../netcfg-static.templates:6001
 msgid "The gateway address you entered is unreachable."
-msgstr "Adresa de gateway introdusă este inaccesibilă."
+msgstr "Adresa de poartă de acces introdusă este inaccesibilă."
 
 #. Type: error
 #. Description
@@ -1137,7 +1139,7 @@ msgid ""
 "You may have made an error entering your IP address, netmask and/or gateway."
 msgstr ""
 "Este posibil să fi comis o eroare când ați introdus adresa dumneavoastră de "
-"IP, masca de rețea și/sau gateway-ul."
+"IP, masca de rețea și/sau poarta de acces."
 
 #. Type: error
 #. Description
@@ -1145,7 +1147,7 @@ msgstr ""
 #. :sl3:
 #: ../netcfg-static.templates:7001
 msgid "IPv6 unsupported on point-to-point links"
-msgstr "IPv6 nu este suportat pe conexiuni punct-la-punct"
+msgstr "IPv6 nu este admis pe conexiuni punct-la-punct"
 
 #. Type: error
 #. Description
