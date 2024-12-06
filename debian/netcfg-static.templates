@@ -20,6 +20,22 @@ _Description: Malformed IP address
  The value you provided is not a usable IPv4 or IPv6 address.
  Please consult your network administrator and try again.
 
+Template: netcfg/bad_ipv4_address
+Type: error
+# IPv6
+# :sl2:
+_Description: Malformed IPv4 address
+ The value you provided is not a usable IPv4 address.
+ Please consult your network administrator and try again.
+
+Template: netcfg/bad_ipv6_address
+Type: error
+# IPv6
+# :sl2:
+_Description: Malformed IPv6 address
+ The value you provided is not a usable IPv6 address.
+ Please consult your network administrator and try again.
+
 Template: netcfg/get_pointopoint
 Type: string
 # :sl2:
@@ -38,11 +54,33 @@ _Description: Netmask:
  value.  The netmask should be entered as four numbers separated by
  periods.
 
+Template: netcfg/get_ipv6_netmask
+Type: string
+# :sl1:
+_Description: IPv6 Netmask:
+ The netmask is used to determine which machines are local to your
+ network.  Consult your network administrator if you do not know the
+ value.  The netmask should be entered as blocks of hexadecimal
+ characters separated by colons.
+
 Template: netcfg/get_gateway
 Type: string
 # :sl1:
 _Description: Gateway:
  The gateway is an IP address (four numbers separated by periods) that
+ indicates the gateway router, also known as the default router.  All
+ traffic that goes outside your LAN (for instance, to the Internet) is
+ sent through this router.  In rare circumstances, you may have no
+ router; in that case, you can leave this blank.  If you don't know
+ the proper answer to this question, consult your network
+ administrator.
+
+Template: netcfg/get_ipv6_gateway
+Type: string
+# :sl1:
+_Description: IPv6 Gateway:
+ The gateway is an IPv6 address (blocks of hexadecimal characters
+ separated by colons) that
  indicates the gateway router, also known as the default router.  All
  traffic that goes outside your LAN (for instance, to the Internet) is
  sent through this router.  In rare circumstances, you may have no
