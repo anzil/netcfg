@@ -601,6 +601,8 @@ int netcfg_get_static(struct debconfclient *client, struct netcfg_interface *ifa
                 else if (iface->masklen == 0) {
                     state = GET_NETMASK;
                 } else {
+                    inet_mtop(iface->address_family, iface->masklen, netmask, NETCFG_ADDRSTRLEN);
+                    debconf_set(client, "netcfg/get_netmask", netmask);
                     state = GET_GATEWAY;
                 }
             }
