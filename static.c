@@ -643,7 +643,7 @@ int netcfg_get_static(struct debconfclient *client, struct netcfg_interface *ifa
             break;
         case GET_NAMESERVERS:
             if (nameservers) free(nameservers);
-            state = (netcfg_get_nameservers (client, &nameservers, iface->gateway)) ?
+            state = netcfg_get_nameservers (client, &nameservers, iface->gateway, iface) ?
                 GET_GATEWAY : CONFIRM;
             break;
         case GET_HOSTNAME:

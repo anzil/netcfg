@@ -184,7 +184,8 @@ extern short valid_domain (const char *dname);
 
 extern int netcfg_get_hostname(struct debconfclient *client, char *template, char *hostname, short hdset);
 
-extern int netcfg_get_nameservers (struct debconfclient *client, char **nameservers, char *default_nameservers);
+extern int netcfg_get_nameservers (struct debconfclient *client, char **nameservers, char *default_nameservers,
+                                   struct netcfg_interface *interface);
 
 extern int netcfg_get_domain(struct debconfclient *client,  char domain[]);
 
@@ -203,7 +204,7 @@ extern int ask_dhcp_options (struct debconfclient *client, const char *if_name);
 extern void netcfg_write_loopback (void);
 extern void netcfg_write_common (const char *ipaddress, const char *hostname, const char *domain);
 
-void netcfg_nameservers_to_array(const char *nameservers, struct netcfg_interface *interface);
+int netcfg_nameservers_to_array(const char *nameservers, struct netcfg_interface *interface);
 
 extern int is_wireless_iface (const char *if_name);
 extern int netcfg_wireless_set_essid (struct debconfclient *client, struct netcfg_interface *interface);
