@@ -77,11 +77,11 @@ static int netcfg_get_netmask(struct debconfclient *client, struct netcfg_interf
     char *ptr;
 
     /* Preseed a vaguely sensible looking default netmask if one wasn't
-     * provided.
+     * provided or does not match the address family.
      */
     debconf_get (client, "netcfg/get_netmask");
     ptr = strtrim(client->value);
-    if (empty_str(ptr)) {
+    if (empty_str(ptr) || !inet_pton (interface->address_family, ptr, &addr)) {
         if (interface->address_family == AF_INET) {
             debconf_set(client, "netcfg/get_netmask", "255.255.255.0");
         } else if (interface->address_family == AF_INET6) {
