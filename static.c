@@ -117,6 +117,7 @@ static void netcfg_preseed_gateway(struct debconfclient *client,
                                    struct netcfg_interface *iface)
 {
     char ptr1[NETCFG_ADDRSTRLEN];
+    char *ptr;
     union inX_addr gw_addr, ipaddr, mask;
     
     inet_pton(iface->address_family, iface->ipaddress, &ipaddr);
@@ -144,13 +145,15 @@ static void netcfg_preseed_gateway(struct debconfclient *client,
      * This won't *quite* work with anything shorter than a /24; such is life.
      */
     if (!strcmp(iface->ipaddress, ptr1)) {
-        char *ptr = strrchr(ptr1, iface->address_family == AF_INET6 ? ':' : '.');
+        ptr = strrchr(ptr1, iface->address_family == AF_INET6 ? ':' : '.');
         assert (ptr); /* if there's no separator in ptr1 we're in deep shit */
         ptr[1] = '\0';
     }
 
     debconf_get(client, "netcfg/get_gateway");
-    if (empty_str(client->value))
+    ptr = strtrim(client->value);
+    if (empty_str(ptr) ||
+        (strcmp(ptr, "none") && !inet_pton (iface->address_family, ptr, &gw_addr)))
         debconf_set(client, "netcfg/get_gateway", ptr1);
 }
 
