@@ -1384,11 +1384,12 @@ void reap_old_files (void)
 /* Convert a space-separated list of nameservers in a single string (as might
  * be entered into, say, debconf), and store them in the interface.
  */
-void netcfg_nameservers_to_array(const char *nameservers, struct netcfg_interface *interface)
+int netcfg_nameservers_to_array(const char *nameservers, struct netcfg_interface *interface)
 {
     char *save, *ptr, *ns;
     unsigned int i;
     union inX_addr addr;
+    int ok = 1;
 
     if (nameservers) {
         save = ptr = strdup(nameservers);
@@ -1411,7 +1412,8 @@ void netcfg_nameservers_to_array(const char *nameservers, struct netcfg_interfac
                         af = AF_INET6;
                     } else {
                         af = -1;
-                        fprintf(stderr, "Failed to parse %s as an IP address", ns);
+                        fprintf(stderr, "Failed to parse %s as an IP address\n", ns);
+                        ok = 0;
                     }
                 }
 
@@ -1430,12 +1432,14 @@ void netcfg_nameservers_to_array(const char *nameservers, struct netcfg_interfac
         /* Empty out all the nameserver strings */
         for (i = 0; i < NETCFG_NAMESERVERS_MAX; i++) *(interface->nameservers[i]) = '\0';
     }
+    return ok;
 }
 
-int netcfg_get_nameservers (struct debconfclient *client, char **nameservers, char *default_nameservers)
+int netcfg_get_nameservers (struct debconfclient *client, char **nameservers, char *default_nameservers,
+                            struct netcfg_interface *interface)
 {
     char *ptr;
-    int ret;
+    int ret, ok = 0;
 
     debconf_get(client,"netcfg/get_nameservers");
     if (*nameservers)
@@ -1448,14 +1452,24 @@ int netcfg_get_nameservers (struct debconfclient *client, char **nameservers, ch
         ptr = "";
     debconf_set(client, "netcfg/get_nameservers", ptr);
 
-    debconf_input(client, "critical", "netcfg/get_nameservers");
-    ret = debconf_go(client);
+    while (!ok) {
+        debconf_input(client, "critical", "netcfg/get_nameservers");
+        ret = debconf_go(client);
 
-    if (ret)
-        return ret;
+        if (ret)
+            return ret;
 
-    debconf_get(client, "netcfg/get_nameservers");
-    ptr = client->value;
+        debconf_get(client, "netcfg/get_nameservers");
+        ptr = client->value;
+        ok = netcfg_nameservers_to_array(ptr, interface);
+
+        if (!ok) {
+            debconf_capb(client);
+            debconf_input (client, "critical", "netcfg/bad_ipaddress");
+            debconf_go (client);
+            debconf_capb(client, "backup");
+        }
+    }
 
     if (*nameservers)
         free(*nameservers);

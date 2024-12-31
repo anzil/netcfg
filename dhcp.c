@@ -496,7 +496,7 @@ int netcfg_activate_dhcp (struct debconfclient *client, struct netcfg_interface 
             if (nameserver_count(interface) == 0) {
                 char *nameservers = NULL;
 
-                if (netcfg_get_nameservers (client, &nameservers, NULL) == GO_BACK) {
+                if (netcfg_get_nameservers (client, &nameservers, NULL, interface) == GO_BACK) {
                     state = ASK_OPTIONS;
                     break;
                 }
