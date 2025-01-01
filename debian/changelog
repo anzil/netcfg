@@ -1,3 +1,10 @@
+netcfg (1.193) UNRELEASED; urgency=medium
+
+  * Reject invalid input for static nameserver configuration.
+  * Update netcfg/get_netmask with masklen on static IP address.
+
+ -- Holger Wansing <hwansing@mailbox.org>  Wed, 01 Jan 2025 22:01:29 +0100
+
 netcfg (1.192) unstable; urgency=medium
 
   * Team upload
