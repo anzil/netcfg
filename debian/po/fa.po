@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: fa sublevel1\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2024-11-04 17:34+0000\n"
+"PO-Revision-Date: 2025-01-04 17:42+0000\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Debian-l10n-persian <debian-l10n-persian@lists.debian.org>\n"
 "Language: fa\n"
@@ -291,7 +291,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:12001
 msgid "WPA/WPA2 passphrase for wireless device ${iface}:"
-msgstr "کلمه عبور WPA/WPA2 برای درگاه بی‌سیم ${iface}:"
+msgstr "گذرواژهٔ WPA یاWPA2 برای افزارهٔ بی‌سیم ${iface}:"
 
 #. Type: string
 #. Description
@@ -301,8 +301,8 @@ msgid ""
 "Enter the passphrase for WPA/WPA2 PSK authentication. This should be the "
 "passphrase defined for the wireless network you are trying to use."
 msgstr ""
-"کلمه عبور را برای احراز هویت WPA/WPA2 PSK وارد نمایید. این کلمه عبور توسط "
-"شبکه بی‌سیمی که قصد دارید به آن متصل شوید تعریف شده است."
+"ورود گذرواژه برای احراز هویت WPA یا WPA2 PSK. باید عبارت عبوری باشد برای "
+"شبکهٔ بی‌سیمی که می‌خواهید از آن استفاده کنید تعریف شده."
 
 #. Type: error
 #. Description
