@@ -26,7 +26,7 @@ msgstr ""
 "Project-Id-Version: fa sublevel1\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2025-01-04 17:42+0000\n"
+"PO-Revision-Date: 2025-01-05 13:44+0000\n"
 "Last-Translator: Danial Behzadi <dani.behzi@ubuntu.com>\n"
 "Language-Team: Debian-l10n-persian <debian-l10n-persian@lists.debian.org>\n"
 "Language: fa\n"
@@ -763,7 +763,7 @@ msgstr "اکثر کاربران می‌توانند این جا را خالی ب
 #. :sl1:
 #: ../netcfg-dhcp.templates:2001
 msgid "Configuring the network with DHCP"
-msgstr "تنظیم شبکه با DHCP"
+msgstr "پیکربندی شبکه با DHCP"
 
 #. Type: text
 #. Description
@@ -938,7 +938,7 @@ msgstr "تلاش برای پیکربندی IPv6..."
 #. :sl2:
 #: ../netcfg-dhcp.templates:13001
 msgid "Waiting for link-local address..."
-msgstr "در حال انتظار برای پیوند محلی نشانی..."
+msgstr "منتظر نشانی‌های پیوند محلی…"
 
 #. Type: text
 #. Description
