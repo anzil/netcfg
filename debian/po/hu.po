@@ -29,8 +29,8 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2024-03-26 16:02+0000\n"
-"Last-Translator: SZERVÁC Attila <szoftvergazda@gmail.com>\n"
+"PO-Revision-Date: 2025-01-17 14:55+0000\n"
+"Last-Translator: Szia Tomi <sziatomi01@gmail.com>\n"
 "Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
 "org>\n"
 "Language: hu\n"
@@ -150,9 +150,10 @@ msgid ""
 "of the wireless network you would like ${iface} to use. If you would like to "
 "use any available network, leave this field blank."
 msgstr ""
-"${iface} egy drótnélküli hálózati csatoló. Kérem, adja meg a drótnélküli "
-"hálózat nevét (ESSID), melyet ${iface} csatoló által használna. Ha bármely "
-"elérhető hálózat megfelel, hagyja üresen."
+"${iface} egy vezeték nélküli hálózati csatoló. Kérlek, add meg annak a "
+"vezeték nélküli hálózatnak a nevét (ESSID), amelyhez ${iface} csatolóval "
+"kapcsolódni szeretnél. Ha valamelyik elérhető hálózatot szeretnéd használni, "
+"hagyd üresen ezt a mezőt."
 
 #. Type: string
 #. Description
@@ -170,16 +171,16 @@ msgid ""
 "of the wireless network you would like ${iface} to use. To connect to any "
 "available network, leave this field blank."
 msgstr ""
-"${iface} egy drótnélküli hálózati csatoló. Add meg a drótnélküli hálózat "
-"nevét (ESSID), melyet ${iface} csatoló által használnál. Ha bármely elérhető "
-"hálózat megfelel, hagyd üresen."
+"${iface} egy vezeték nélküli hálózati csatoló. Kérlek, add meg annak a "
+"vezeték nélküli hálózatnak a nevét (ESSID), amelyhez ${iface} csatolóval "
+"kapcsolódni szeretnél. Ha bármely elérhető hálózat megfelel, hagyd üresen."
 
 #. Type: select
 #. Choices
 #. :sl2:
 #: ../netcfg-common.templates:8001
 msgid "WEP/Open Network"
-msgstr "WEP/Nyílt hálózat"
+msgstr "WEP/Open Network"
 
 #. Type: select
 #. Choices
@@ -196,7 +197,9 @@ msgstr "WPA/WPA2 PSK"
 #. :sl2:
 #: ../netcfg-common.templates:8002
 msgid "Wireless network type for ${iface}:"
-msgstr "${iface} drótnélküli hálózat típusa:"
+msgstr ""
+"A vezeték nélküli hálózat típusa, amelyhez ${iface} hálózati csatolóval "
+"kapcsolódni szeretnél:"
 
 # Type: select
 # Description
@@ -209,9 +212,9 @@ msgid ""
 "Choose WEP/Open if the network is open or secured with WEP. Choose WPA/WPA2 "
 "if the network is protected with WPA/WPA2 PSK (Pre-Shared Key)."
 msgstr ""
-"Válassza a WEP/Open-t ha a hálózat nyitott vagy WEP által védett. Válassza a "
-"WPA/WPA2 lehetőséget, ha a hálózat WPA/WPA2 PSK (elő-megosztott kulcs) által "
-"védett."
+"Válaszd a WEP/Open Network lehetőséget, ha a hálózat nyílt vagy WEP által "
+"védett. Válaszd a WPA/WPA2 lehetőséget, ha a hálózat WPA/WPA2 PSK (előre "
+"megosztott kulcs) által védett."
 
 # Type: string
 # Description
@@ -221,7 +224,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:9001
 msgid "WEP key for wireless device ${iface}:"
-msgstr "${iface} drótnélküli eszköz WEP-kulcsa:"
+msgstr "${iface} vezeték nélküli eszköz WEP-kulcsa:"
 
 # Type: string
 # Description
@@ -234,8 +237,8 @@ msgid ""
 "If applicable, please enter the WEP security key for the wireless device "
 "${iface}. There are two ways to do this:"
 msgstr ""
-"Adja meg a ${iface} drótnélküli eszköz biztonsági WEP-kulcsát (ha van). Ezt "
-"kétféle módon teheti:"
+"Ha szükséges, add meg ${iface} vezeték nélküli eszköz biztonsági WEP-"
+"kulcsát. Ezt kétféleképpen teheted meg:"
 
 # Type: string
 # Description
@@ -249,7 +252,7 @@ msgid ""
 "or 'nnnnnnnn', where n is a number, just enter it as it is into this field."
 msgstr ""
 "Ha a WEP-kulcs 'nnnn-nnnn-nn', 'nn:nn:nn:nn:nn:nn:nn:nn' vagy 'nnnnnnnn' "
-"formátumú (az n-ek helyén számok állnak), akkor úgy kell beírni, ahogy van."
+"formátumú (az n-ek helyén számok állnak), akkor úgy írd be, ahogy van."
 
 # Type: string
 # Description
@@ -262,7 +265,8 @@ msgid ""
 "If your WEP key is in the format of a passphrase, prefix it with "
 "'s:' (without quotes)."
 msgstr ""
-"Ha a WEP-kulcs egy jelmondat, 's:' előtag kell elé (aposztrófok nélkül)."
+"Ha a WEP-kulcs jelmondat formátumú, akkor írd elé az „s:” előtagot "
+"(idézőjelek nélkül)."
 
 # Type: string
 # Description
@@ -275,8 +279,8 @@ msgid ""
 "Of course, if there is no WEP key for your wireless network, leave this "
 "field blank."
 msgstr ""
-"Ha a drótnélküli hálózatnak nincs WEP-kulcsa, akkor e mezőt üresen kell "
-"hagyni."
+"Ha a vezeték nélküli hálózatnak nincs WEP-kulcsa, akkor ezt a mezőt hagyd "
+"üresen."
 
 # Type: error
 # Description
@@ -299,8 +303,9 @@ msgid ""
 "The WEP key '${wepkey}' is invalid. Please refer to the instructions on the "
 "next screen carefully on how to enter your WEP key correctly, and try again."
 msgstr ""
-"A WEP-kulcs (${wepkey}) érvénytelen. A következő képernyőn mutatott "
-"szabályok szerint újból megadható."
+"'${wepkey}' WEP-kulcs érvénytelen. Kérlek, figyelmesen olvasd el a következő "
+"képernyőn található utasításokat a WEP-kulcs helyes megadásáról, és próbáld "
+"meg újra."
 
 # Type: error
 # Description
@@ -334,7 +339,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:12001
 msgid "WPA/WPA2 passphrase for wireless device ${iface}:"
-msgstr "${iface} drótnélküli eszköz WPA/WPA2 jelmondata:"
+msgstr "${iface} vezeték nélküli eszköz WPA/WPA2 jelmondata:"
 
 # Type: string
 # Description
@@ -347,8 +352,8 @@ msgid ""
 "Enter the passphrase for WPA/WPA2 PSK authentication. This should be the "
 "passphrase defined for the wireless network you are trying to use."
 msgstr ""
-"Adja meg a jelmondatot a WPA/WPA2 PSK hitelesítéshez. Ez a használni kívánt "
-"drótnélküli hálózathoz megadott jelmondat kell legyen."
+"Add meg a WPA/WPA2 PSK hitelesítéshez szükséges jelmondatot. Ez a használni "
+"kívánt vezeték nélküli hálózathoz beállított jelmondat legyen."
 
 # Type: error
 # Description
@@ -371,8 +376,8 @@ msgid ""
 "The ESSID \"${essid}\" is invalid. ESSIDs may only be up to ${max_essid_len} "
 "characters, but may contain all kinds of characters."
 msgstr ""
-"Az \"${essid}\" ESSID érvénytelen. Egy ESSID-k legfeljebb ${max_essid_len} "
-"karakterből állhat, bár tetszőleges karaktert tartalmazhat."
+"Érvénytelen ESSID: „${essid}”. Az ESSID legfeljebb ${max_essid_len} "
+"karakterből állhat, de tetszőleges karaktereket tartalmazhat."
 
 # Type: text
 # Description
@@ -382,7 +387,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:14001
 msgid "Attempting to exchange keys with the access point..."
-msgstr "Kulcscsere kísérlet az elérési ponttal..."
+msgstr "Kulcscsere kísérlet a hozzáférési ponttal..."
 
 #. Type: text
 #. Description
@@ -402,7 +407,7 @@ msgstr "Ez percekbe is beletelhet."
 #. :sl2:
 #: ../netcfg-common.templates:16001
 msgid "WPA/WPA2 connection succeeded"
-msgstr "A WPA/WPA2 kapcsolat sikerült"
+msgstr "A WPA/WPA2 csatlakozás sikerült"
 
 # Type: note
 # Description
@@ -425,8 +430,8 @@ msgid ""
 "The exchange of keys and association with the access point failed. Please "
 "check the WPA/WPA2 parameters you provided."
 msgstr ""
-"A kulcscsere és társítás az elérési ponthoz sikertelen. Kérem, ellenőrizze a "
-"megadott WPA/WPA2 paramétereket."
+"A kulcscsere és társítás a hozzáférési ponttal sikertelen. Kérlek, "
+"ellenőrizd a megadott WPA/WPA2 paramétereket."
 
 #. Type: string
 #. Description
@@ -474,7 +479,7 @@ msgstr "Érvénytelen gépnév"
 #. :sl2:
 #: ../netcfg-common.templates:20001
 msgid "The name \"${hostname}\" is invalid."
-msgstr "A \"${hostname}\" gépnév érvénytelen."
+msgstr "Érvénytelen gépnév: „${hostname}”."
 
 # Type: error
 # Description
@@ -489,8 +494,8 @@ msgid ""
 "${maxhostnamelen} characters long, and may not begin or end with a minus "
 "sign."
 msgstr ""
-"Egy érvényes gépnév csak számokból (0-9), nagy és kisbetűkből (A-Z és a-z) "
-"és mínuszjelből állhat. Legfeljebb ${maxhostnamelen} karakter hosszú, és nem "
+"Az érvényes gépnév csak számokból (0-9), nagy és kisbetűkből (A-Z és a-z) és "
+"mínuszjelből állhat. Legfeljebb ${maxhostnamelen} karakter hosszú, és nem "
 "kezdődhet, vagy végződhet mínuszjellel."
 
 # Type: error
@@ -514,8 +519,8 @@ msgid ""
 "An error occurred and the network configuration process has been aborted. "
 "You may retry it from the installation main menu."
 msgstr ""
-"Hiba történt és a hálózat konfigurálásának folyamata megszakadt. A telepítés "
-"főmenüjéből újra megkísérelhető."
+"Hiba történt, és a hálózat beállításának folyamata megszakadt. A telepítés "
+"főmenüjéből újra meg tudod próbálni."
 
 # Type: error
 # Description
@@ -525,7 +530,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:22001
 msgid "No network interfaces detected"
-msgstr "Nem találtam hálózati csatolót"
+msgstr "Nem észlelhető hálózati csatoló"
 
 # Type: error
 # Description
@@ -538,7 +543,8 @@ msgid ""
 "No network interfaces were found. The installation system was unable to find "
 "a network device."
 msgstr ""
-"Nem találtam hálózati csatolót. A telepítőrendszer hálózati eszköz híján van."
+"Nem észlelhető hálózati csatoló. A telepítőrendszer hálózati eszköz híján "
+"van."
 
 # Type: error
 # Description
@@ -551,8 +557,9 @@ msgid ""
 "You may need to load a specific module for your network card, if you have "
 "one. For this, go back to the network hardware detection step."
 msgstr ""
-"Lehetséges, hogy a hálózati kártyához külön meghajtó-modult kell betölteni, "
-"ha van. Ehhez most vissza kell lépni a hálózati hardver felderítő lépéshez."
+"Előfordulhat, hogy be kell töltened egy speciális modult a hálózati "
+"kártyájához (ha van ilyen). Ehez térj vissza a hálózati hardver felderítése "
+"lépéshez."
 
 # Type: note
 # Description
@@ -566,7 +573,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:23001
 msgid "Kill switch enabled on ${iface}"
-msgstr "\"kill switch\" engedélyezve ezen: ${iface}"
+msgstr "${iface} hálózati csatolón engedélyezve van a „kill switch”"
 
 # Type: note
 # Description
@@ -584,8 +591,8 @@ msgid ""
 "\". If you intend to use this interface, please switch it on before "
 "continuing."
 msgstr ""
-"Úgy tűnik, ${iface}-t letiltotta egy úgynevezett fizikai \"kill switch\" "
-"kapcsoló. Ha használni kívánja ezt a csatolót, kapcsolja be a folytatáshoz."
+"Úgy tűnik, ${iface} hálózati csatolót letiltotta egy fizikai kapcsoló („kill "
+"switch”). Ha használni kívánod ezt a csatolót, kapcsold be a folytatáshoz."
 
 # Type: select
 # Choices
@@ -605,7 +612,7 @@ msgstr ""
 #. You MUST NOT use commas inside choices
 #: ../netcfg-common.templates:24001
 msgid "Infrastructure (Managed) network"
-msgstr "Infrastruktúrált (Kiépített) hálózat"
+msgstr "Infrastruktúrált (irányított) hálózat"
 
 # Type: select
 # Choices
@@ -632,7 +639,7 @@ msgstr "Ad-hoc hálózat (p2p)"
 #. :sl2:
 #: ../netcfg-common.templates:24002
 msgid "Type of wireless network:"
-msgstr "Drótnélküli hálózat típusa:"
+msgstr "Vezeték nélküli hálózat típusa:"
 
 #. Type: select
 #. Description
@@ -643,9 +650,9 @@ msgid ""
 "point of some sort, your network is Managed. If another computer is your "
 "'access point', then your network may be Ad-hoc."
 msgstr ""
-"A drótnélküli hálózatok vagy kiépítettek, vagy ad-hoc jellegűek. Egy valódi "
-"elérési pont általi kapcsolódáskor a hálózat Kiépített. Ha az 'elérési pont' "
-"egy másik gép, akkor inkább Ad-hoc."
+"A vezeték nélküli hálózatok irányított vagy ad-hoc hálózatok. Ha egy valódi "
+"hozzáférési pontot használsz, akkor a hálózatod irányított. Ha egy másik "
+"számítógép a hozzáférési pontod, akkor a hálózatod ad-hoc."
 
 # Type: text
 # Description
@@ -655,7 +662,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:25001
 msgid "Wireless network configuration"
-msgstr "Drótnélküli hálózat konfigurálása"
+msgstr "Vezeték nélküli hálózat beállítása"
 
 # Type: text
 # Description
@@ -665,14 +672,14 @@ msgstr "Drótnélküli hálózat konfigurálása"
 #. :sl2:
 #: ../netcfg-common.templates:26001
 msgid "Searching for wireless access points..."
-msgstr "Drótnélküli elérési pontok felderítése..."
+msgstr "Vezeték nélküli hozzáférési pontok keresése..."
 
 #. Type: text
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:29001
 msgid "Detecting link on ${interface}; please wait..."
-msgstr "Kapcsolat érzékelése itt: ${interface}; kérem, várjon..."
+msgstr "Kapcsolat észlelése ${interface} csatolón; kérlek várj..."
 
 # Type: text
 # Description
@@ -692,7 +699,7 @@ msgstr "<semmi>"
 #. :sl2:
 #: ../netcfg-common.templates:31001
 msgid "Wireless ethernet (802.11x)"
-msgstr "Drótnélküli ethernet (802.11x)"
+msgstr "Vezeték nélküli ethernet (802.11x)"
 
 # Type: text
 # Description
@@ -702,7 +709,7 @@ msgstr "Drótnélküli ethernet (802.11x)"
 #. :sl2:
 #: ../netcfg-common.templates:32001
 msgid "wireless"
-msgstr "drótnélküli"
+msgstr "vezeték nélküli"
 
 # Type: text
 # Description
@@ -762,7 +769,7 @@ msgstr "Párhuzamos vonali IP (PLIP)"
 #. :sl2:
 #: ../netcfg-common.templates:39001
 msgid "Point-to-Point Protocol"
-msgstr "Pont-Pont Protokoll (PPP)"
+msgstr "Pont-Pont protokoll (PPP)"
 
 # Type: text
 # Description
@@ -782,7 +789,7 @@ msgstr "IPv4 feletti IPv6"
 #. :sl2:
 #: ../netcfg-common.templates:41001
 msgid "ISDN Point-to-Point Protocol"
-msgstr "ISDN Pont-Pont Protokoll"
+msgstr "ISDN pont-pont protokoll"
 
 # Type: text
 # Description
@@ -812,7 +819,7 @@ msgstr "Valós csatorna-csatorna"
 #. :sl2:
 #: ../netcfg-common.templates:45001
 msgid "Inter-user communication vehicle"
-msgstr "Felhasználók közti kommunikációs eszköz (IUCV)"
+msgstr "Felhasználók közötti kommunikációs eszköz (IUCV)"
 
 # Type: text
 # Description
@@ -946,7 +953,7 @@ msgstr "A hálózat automatikus beállítása sikerült"
 #. :sl2:
 #: ../netcfg-dhcp.templates:5001
 msgid "No DHCP client found"
-msgstr "Nincs DHCP ügyfél"
+msgstr "Nem található DHCP-ügyfél"
 
 #. Type: error
 #. Description
@@ -956,6 +963,8 @@ msgid ""
 "No DHCP client was found. Please make sure, that a DHCP installer component "
 "is installed."
 msgstr ""
+"Nem található DHCP-ügyfél. Kérlek, ellenőrizd, hogy a DHCP telepítési "
+"összetevő telepítve van-e."
 
 # Type: error
 # Description
@@ -965,7 +974,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-dhcp.templates:5001
 msgid "The DHCP configuration process has been aborted."
-msgstr "A DHCP-beállító folyamat megszakítva."
+msgstr "A DHCP beállítás folyamata megszakadt."
 
 #. Type: select
 #. Choices
@@ -1056,7 +1065,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-dhcp.templates:8001
 msgid "Continue without a default route?"
-msgstr "Továbblépés alap útvonal nélkül?"
+msgstr "Folytatod alapértelmezett útvonal nélkül?"
 
 # Type: boolean
 # Description
@@ -1065,7 +1074,6 @@ msgstr "Továbblépés alap útvonal nélkül?"
 #. Description
 #. :sl2:
 #: ../netcfg-dhcp.templates:8001
-#, fuzzy
 msgid ""
 "The network autoconfiguration was successful. However, no default route was "
 "set: the system does not know how to communicate with hosts on the Internet. "
@@ -1073,10 +1081,11 @@ msgid ""
 "have the first image from a set of installation media, a 'Netinst' image, or "
 "packages available on the local network."
 msgstr ""
-"A hálózat automatikus beállítása sikerült. Mivel azonban nem lett megadva "
-"alap útvonal, a rendszer nem tud kommunikálni az internet gépeivel. Így a "
-"telepítés folytatásához szükség lesz az 1. telepítő CD-ROM-ra, vagy egy "
-"'Netinst' CD-ROM-ra, vagy a helyi hálón elérhető csomagokra."
+"A hálózat automatikus beállítása sikerült. Alapértelmezett útvonalat azonban "
+"nem állítottál be: a rendszer nem tud kapcsolatot kiépíteni az interneten "
+"található gépekkel. Ez lehetetlenné teszi a telepítés folytatását, hacsak "
+"nem rendelkezel az első lemezképpel a telepítőkészletből vagy egy „Netinst” "
+"lemezképpel vagy a helyi hálózaton elérhető csomagokkal."
 
 # Type: boolean
 # Description
@@ -1089,8 +1098,9 @@ msgid ""
 "If you are unsure, you should not continue without a default route: contact "
 "your local network administrator about this problem."
 msgstr ""
-"Kétség esetén inkább ne lépjen tovább alapértelmezett útvonal nélkül: kérje "
-"a helyi hálózati rendszergazdája segítségét."
+"Ha nem vagy biztos benne, ne folytasd alapértelmezett útvonal nélkül: "
+"fordulj a helyi hálózat rendszergazdájához, hogy segítsen a problémád "
+"megoldásában."
 
 #. Type: text
 #. Description
@@ -1129,7 +1139,7 @@ msgstr "Megpróbálom az IPv6 automatikus beállítását..."
 #. :sl2:
 #: ../netcfg-dhcp.templates:13001
 msgid "Waiting for link-local address..."
-msgstr "Automatikus magánhálózati IP-címre várok..."
+msgstr "Alhálózati IP-címre várok..."
 
 # Type: text
 # Description
@@ -1139,7 +1149,7 @@ msgstr "Automatikus magánhálózati IP-címre várok..."
 #. :sl2:
 #: ../netcfg-dhcp.templates:16001
 msgid "Configuring the network with DHCPv6"
-msgstr "Hálózat konfigurálása DHCPv6-tal"
+msgstr "Hálózat beállítása DHCPv6 segítségével"
 
 #. Type: string
 #. Description
@@ -1208,6 +1218,8 @@ msgid ""
 "The value you provided is not a usable IPv4 or IPv6 address. Please consult "
 "your network administrator and try again."
 msgstr ""
+"A megadott érték nem használható IPv4- vagy IPv6-cím. Kérj segítséget a "
+"hálózat rendszergazdájától, és próbáld újra."
 
 # Type: string
 # Description
@@ -1232,9 +1244,10 @@ msgid ""
 "know the value.  The point-to-point address should be entered as four "
 "numbers separated by periods."
 msgstr ""
-"A pont-pont cím a pont-pont hálózat másik végpontját állapítja meg. Ha nem "
-"tudja az értékét, forduljon a hálózati rendszergazdájához segítségért. A "
-"pont-pont cím 4, pontokkal elválasztott számból áll."
+"A pont-pont cím a pont-pont hálózat másik végpontjának meghatározására "
+"szolgál.  Ha nem tudod az értékét, fordulj a hálózat rendszergazdájához "
+"segítségért.  A pont-pont címet négy, ponttal elválasztott számmal kell "
+"megadni."
 
 #. Type: string
 #. Description
