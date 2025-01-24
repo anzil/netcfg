@@ -29,7 +29,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2025-01-17 14:55+0000\n"
+"PO-Revision-Date: 2025-01-19 14:55+0000\n"
 "Last-Translator: Szia Tomi <sziatomi01@gmail.com>\n"
 "Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
 "org>\n"
@@ -974,7 +974,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-dhcp.templates:5001
 msgid "The DHCP configuration process has been aborted."
-msgstr "A DHCP beállítás folyamata megszakadt."
+msgstr "A DHCP beállításának folyamata megszakadt."
 
 #. Type: select
 #. Choices
@@ -1127,7 +1127,7 @@ msgstr "Drótnélküli hálózat újrakonfigurálása"
 #. :sl2:
 #: ../netcfg-dhcp.templates:12001 ../netcfg-dhcp.templates:14001
 msgid "Attempting IPv6 autoconfiguration..."
-msgstr "Megpróbálom az IPv6 automatikus beállítását..."
+msgstr "Az IPv6 automatikus beállításának megpróbálása..."
 
 # Type: text
 # Description
@@ -1139,7 +1139,7 @@ msgstr "Megpróbálom az IPv6 automatikus beállítását..."
 #. :sl2:
 #: ../netcfg-dhcp.templates:13001
 msgid "Waiting for link-local address..."
-msgstr "Alhálózati IP-címre várok..."
+msgstr "Várakozás alhálózati IP-címre..."
 
 # Type: text
 # Description
@@ -1324,8 +1324,8 @@ msgstr "A megadott átjárócím nem elérhető."
 msgid ""
 "You may have made an error entering your IP address, netmask and/or gateway."
 msgstr ""
-"Valószínűleg hibásan adta meg az IP-címét, a hálózati maszkot és/vagy az "
-"átjárócímet."
+"Valószínűleg hibásan adtad meg az IP-címedet, a hálózati maszkot és/vagy az "
+"átjáró címét."
 
 #. Type: error
 #. Description
