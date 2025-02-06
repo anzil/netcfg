@@ -1,3 +1,15 @@
+netcfg (1.194) unstable; urgency=medium
+
+  * Team upload
+
+  [ Updated translations ]
+  * Persian (fa.po) by Danial Behzadi
+  * Hungarian (hu.po) by Szia Tomi
+  * Italian (it.po) by Giuseppe Sacco
+  * Polish (pl.po) by Matthaiks
+
+ -- Holger Wansing <hwansing@mailbox.org>  Thu, 06 Feb 2025 21:59:09 +0100
+
 netcfg (1.193) unstable; urgency=medium
 
   * Team upload
