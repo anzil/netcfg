@@ -29,7 +29,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2025-01-19 14:55+0000\n"
+"PO-Revision-Date: 2025-02-19 21:37+0000\n"
 "Last-Translator: Szia Tomi <sziatomi01@gmail.com>\n"
 "Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
 "org>\n"
@@ -61,8 +61,8 @@ msgid ""
 msgstr ""
 "A hálózat konfigurálása történhet az összes szükséges adat beírásával, vagy "
 "automatikusan, DHCP-vel (vagy annak IPv6-specifikus módszereivel). Ha az "
-"automata módot választod, de a telepítő a DHCP-vel nem tudja beállítani a "
-"hálózatot, lehetőséged lesz a hálózat kézi beállítására."
+"automata módot választja, de a telepítő a DHCP-vel nem tudja beállítani a "
+"hálózatot, lehetősége lesz a hálózat kézi beállítására."
 
 #. Type: string
 #. Description
@@ -81,7 +81,7 @@ msgid ""
 "If you are setting up a home network, you can make something up, but make "
 "sure you use the same domain name on all your computers."
 msgstr ""
-"A tartomány név a gép Internet-címének gépnévtől jobbra eső része. Végződése "
+"A tartománynév a gép internet-címének gépnévtől jobbra eső része. Végződése "
 "sok esetben .com, .net, .edu, .org vagy .hu. Otthoni hálózatnál bármi "
 "megadható, de érdemes ugyanazt használni minden gépen."
 
@@ -105,8 +105,9 @@ msgid ""
 msgstr ""
 "A névkiszolgálók a hálózaton található gépek neveit oldják fel. Szóközökkel "
 "elválasztva meg kell adni legfeljebb 3 névkiszolgáló IP- címét. Vesszőt ne "
-"használj. A listában lévő első névkiszolgálót kérdezi majd le mindig először "
-"a rendszer. Ha nem akarsz névkiszolgálót használni, hagyd üresen ezt a mezőt."
+"használjon. A listában lévő első névkiszolgálót kérdezi majd le mindig "
+"először a rendszer. Ha nem akar névkiszolgálót használni, hagyja üresen ezt "
+"a mezőt."
 
 #. Type: select
 #. Description
@@ -124,7 +125,7 @@ msgid ""
 "primary network interface during the installation. If possible, the first "
 "connected network interface found has been selected."
 msgstr ""
-"E gépen több hálózati csatoló van. Válaszd ki a telepítéskor használandó "
+"E gépen több hálózati csatoló van. Válassza ki a telepítéskor használandó "
 "elsődleges hálózati csatolót. Az először megtalált csatlakoztatott hálózati "
 "csatolót már kiválasztottam (ha ez lehetséges volt)."
 
@@ -160,7 +161,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:7001
 msgid "Attempting to find an available wireless network failed."
-msgstr "Nem leltem drótnélküli hálózatot."
+msgstr "Nem találtam vezeték nélküli hálózatot."
 
 #. Type: string
 #. Description
@@ -171,9 +172,9 @@ msgid ""
 "of the wireless network you would like ${iface} to use. To connect to any "
 "available network, leave this field blank."
 msgstr ""
-"${iface} egy vezeték nélküli hálózati csatoló. Kérlek, add meg annak a "
+"${iface} egy vezeték nélküli hálózati csatoló. Kérem, adja meg annak a "
 "vezeték nélküli hálózatnak a nevét (ESSID), amelyhez ${iface} csatolóval "
-"kapcsolódni szeretnél. Ha bármely elérhető hálózat megfelel, hagyd üresen."
+"kapcsolódni szeretne. Ha bármely elérhető hálózat megfelel, hagyja üresen."
 
 #. Type: select
 #. Choices
@@ -265,8 +266,8 @@ msgid ""
 "If your WEP key is in the format of a passphrase, prefix it with "
 "'s:' (without quotes)."
 msgstr ""
-"Ha a WEP-kulcs jelmondat formátumú, akkor írd elé az „s:” előtagot "
-"(idézőjelek nélkül)."
+"Ha a WEP-kulcs jelszó formátumú, akkor írd elé az „s:” előtagot (idézőjelek "
+"nélkül)."
 
 # Type: string
 # Description
@@ -315,7 +316,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:11001
 msgid "Invalid passphrase"
-msgstr "Érvénytelen jelmondat"
+msgstr "Érvénytelen jelszó"
 
 # Type: error
 # Description
@@ -328,7 +329,7 @@ msgid ""
 "The WPA/WPA2 PSK passphrase was either too long (more than 64 characters) or "
 "too short (less than 8 characters)."
 msgstr ""
-"A WPA/WPA2 PSK jelmondat túl hosszú (több, mint 64 karakter) vagy túl rövid "
+"A WPA/WPA2 PSK jelszó túl hosszú (több, mint 64 karakter) vagy túl rövid "
 "(kevesebb, mint 8 karakter)."
 
 # Type: string
@@ -339,7 +340,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:12001
 msgid "WPA/WPA2 passphrase for wireless device ${iface}:"
-msgstr "${iface} vezeték nélküli eszköz WPA/WPA2 jelmondata:"
+msgstr "${iface} vezeték nélküli eszköz WPA/WPA2 jelszava:"
 
 # Type: string
 # Description
@@ -352,8 +353,8 @@ msgid ""
 "Enter the passphrase for WPA/WPA2 PSK authentication. This should be the "
 "passphrase defined for the wireless network you are trying to use."
 msgstr ""
-"Add meg a WPA/WPA2 PSK hitelesítéshez szükséges jelmondatot. Ez a használni "
-"kívánt vezeték nélküli hálózathoz beállított jelmondat legyen."
+"Add meg a WPA/WPA2 PSK hitelesítéshez szükséges jelszót. Ez a használni "
+"kívánt vezeték nélküli hálózathoz beállított jelszó kell legyen."
 
 # Type: error
 # Description
@@ -445,7 +446,7 @@ msgstr "Gépnév:"
 #. :sl1:
 #: ../netcfg-common.templates:18001
 msgid "Please enter the hostname for this system."
-msgstr "Add meg a rendszer gépnevét."
+msgstr "Adja meg a rendszer gépnevét."
 
 #. Type: string
 #. Description
@@ -904,7 +905,7 @@ msgstr "Vezeték nélküli hálózat:"
 #. :sl1:
 #: ../netcfg-common.templates:52002
 msgid "Select the wireless network to use during the installation process."
-msgstr "Válassz vezeték nélküli hálózatot a telepítéshez."
+msgstr "Válasszon vezeték nélküli hálózatot a telepítéshez."
 
 #. Type: string
 #. Description
@@ -921,7 +922,7 @@ msgid ""
 "You may need to supply a DHCP host name. If you are using a cable modem, you "
 "might need to specify an account number here."
 msgstr ""
-"Szükség lehet DHCP-gépnév megadására. Ha kábelmodemet használsz, lehetséges, "
+"Szükség lehet DHCP-gépnév megadására. Ha kábelmodemet használ, lehetséges, "
 "hogy az előfizetői azonosítóját (account number) kell megadnia."
 
 #. Type: string
