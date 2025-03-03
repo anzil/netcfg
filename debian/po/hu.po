@@ -29,7 +29,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2025-02-19 21:37+0000\n"
+"PO-Revision-Date: 2025-03-03 12:24+0000\n"
 "Last-Translator: Szia Tomi <sziatomi01@gmail.com>\n"
 "Language-Team: Debian L10n Hungarian <debian-l10n-hungarian@lists.debian."
 "org>\n"
@@ -59,17 +59,17 @@ msgid ""
 "the installer is unable to get a working configuration from the network, you "
 "will be given the opportunity to configure the network manually."
 msgstr ""
-"A hálózat konfigurálása történhet az összes szükséges adat beírásával, vagy "
-"automatikusan, DHCP-vel (vagy annak IPv6-specifikus módszereivel). Ha az "
-"automata módot választja, de a telepítő a DHCP-vel nem tudja beállítani a "
-"hálózatot, lehetősége lesz a hálózat kézi beállítására."
+"A hálózat beállítása történhet az összes szükséges adat beírásával, vagy "
+"automatikusan DHCP-vel (vagy annak IPv6-specifikus módszereivel). Ha az "
+"automatikus módot választod, de a telepítő nem tudja DHCP-vel beállítani a "
+"hálózatot, lehetőséged lesz a hálózat kézi beállítására."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../netcfg-common.templates:3001
 msgid "Domain name:"
-msgstr "Tartomány név:"
+msgstr "Tartománynév:"
 
 #. Type: string
 #. Description
@@ -81,8 +81,8 @@ msgid ""
 "If you are setting up a home network, you can make something up, but make "
 "sure you use the same domain name on all your computers."
 msgstr ""
-"A tartománynév a gép internet-címének gépnévtől jobbra eső része. Végződése "
-"sok esetben .com, .net, .edu, .org vagy .hu. Otthoni hálózatnál bármi "
+"A tartománynév a gép internet-címének gépnévtől jobbra eső része.  Végződése "
+"sok esetben .com, .net, .edu, .org vagy .hu.  Otthoni hálózatnál bármi "
 "megadható, de érdemes ugyanazt használni minden gépen."
 
 #. Type: string
@@ -104,10 +104,9 @@ msgid ""
 "this field blank."
 msgstr ""
 "A névkiszolgálók a hálózaton található gépek neveit oldják fel. Szóközökkel "
-"elválasztva meg kell adni legfeljebb 3 névkiszolgáló IP- címét. Vesszőt ne "
-"használjon. A listában lévő első névkiszolgálót kérdezi majd le mindig "
-"először a rendszer. Ha nem akar névkiszolgálót használni, hagyja üresen ezt "
-"a mezőt."
+"elválasztva meg kell adni legfeljebb 3 névkiszolgáló IP-címét. Vesszőt ne "
+"használj. A listában lévő első névkiszolgálót kérdezi majd le mindig először "
+"a rendszer. Ha nem akarsz névkiszolgálót használni, hagyd üresen ezt a mezőt."
 
 #. Type: select
 #. Description
@@ -125,7 +124,7 @@ msgid ""
 "primary network interface during the installation. If possible, the first "
 "connected network interface found has been selected."
 msgstr ""
-"E gépen több hálózati csatoló van. Válassza ki a telepítéskor használandó "
+"A gépeden több hálózati csatoló van. Válaszd ki a telepítéskor használandó "
 "elsődleges hálózati csatolót. Az először megtalált csatlakoztatott hálózati "
 "csatolót már kiválasztottam (ha ez lehetséges volt)."
 
@@ -137,7 +136,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-common.templates:6001 ../netcfg-common.templates:7001
 msgid "Wireless ESSID for ${iface}:"
-msgstr "${iface} drótnélküli ESSID azonosítója:"
+msgstr "${iface} vezeték nélküli ESSID azonosítója:"
 
 # Type: string
 # Description
@@ -172,9 +171,10 @@ msgid ""
 "of the wireless network you would like ${iface} to use. To connect to any "
 "available network, leave this field blank."
 msgstr ""
-"${iface} egy vezeték nélküli hálózati csatoló. Kérem, adja meg annak a "
+"${iface} egy vezeték nélküli hálózati csatoló. Kérlek, add meg annak a "
 "vezeték nélküli hálózatnak a nevét (ESSID), amelyhez ${iface} csatolóval "
-"kapcsolódni szeretne. Ha bármely elérhető hálózat megfelel, hagyja üresen."
+"kapcsolódni szeretnél. Ha bármelyik elérhető hálózat megfelel, akkor hagyd "
+"üresen ezt a mezőt."
 
 #. Type: select
 #. Choices
@@ -398,7 +398,7 @@ msgstr "Kulcscsere kísérlet a hozzáférési ponttal..."
 #. :sl1:
 #: ../netcfg-common.templates:15001 ../netcfg-dhcp.templates:3001
 msgid "This may take some time."
-msgstr "Ez percekbe is beletelhet."
+msgstr "Ez eltarthat egy ideig."
 
 # Type: text
 # Description
@@ -446,7 +446,7 @@ msgstr "Gépnév:"
 #. :sl1:
 #: ../netcfg-common.templates:18001
 msgid "Please enter the hostname for this system."
-msgstr "Adja meg a rendszer gépnevét."
+msgstr "Add meg a rendszered gépnevét."
 
 #. Type: string
 #. Description
@@ -458,9 +458,9 @@ msgid ""
 "administrator. If you are setting up your own home network, you can make "
 "something up here."
 msgstr ""
-"A gépnév egy szó, mely a hálózatban azonosítja a rendszerét. Ha nem tudja, "
-"mi legyen a gépnév, beszéljen a hálózati rendszergazdájával. Saját, otthoni "
-"hálózat esetén bármi lehet."
+"A gépnév egyetlen szó, mely a hálózaton azonosítja a rendszered. Ha nem "
+"tudod, hogy mi legyen a gépnév, fordulj a hálózat rendszergazdájához. Ha a "
+"saját otthoni hálózatod állítod be, akkor bármi lehet."
 
 # Type: error
 # Description
@@ -905,7 +905,7 @@ msgstr "Vezeték nélküli hálózat:"
 #. :sl1:
 #: ../netcfg-common.templates:52002
 msgid "Select the wireless network to use during the installation process."
-msgstr "Válasszon vezeték nélküli hálózatot a telepítéshez."
+msgstr "Válaszd ki a telepítéshez használni kívánt vezeték nélküli hálózatot."
 
 #. Type: string
 #. Description
@@ -922,22 +922,22 @@ msgid ""
 "You may need to supply a DHCP host name. If you are using a cable modem, you "
 "might need to specify an account number here."
 msgstr ""
-"Szükség lehet DHCP-gépnév megadására. Ha kábelmodemet használ, lehetséges, "
-"hogy az előfizetői azonosítóját (account number) kell megadnia."
+"Szükséged lehet a DHCP-gépnév megadására. Ha kábelmodemet használsz, "
+"lehetséges, hogy az előfizetői azonosítódat (account number) kell megadnod."
 
 #. Type: string
 #. Description
 #. :sl1:
 #: ../netcfg-dhcp.templates:1001
 msgid "Most other users can just leave this blank."
-msgstr "Más felhasználók nyugodtan hagyhatják üresen."
+msgstr "Más felhasználók nyugodtan üresen hagyhatják."
 
 #. Type: text
 #. Description
 #. :sl1:
 #: ../netcfg-dhcp.templates:2001
 msgid "Configuring the network with DHCP"
-msgstr "Hálózat beállítása DHCP-vel"
+msgstr "A hálózat beállítása DHCP-vel"
 
 #. Type: text
 #. Description
@@ -1035,10 +1035,10 @@ msgid ""
 "by the client, so you can also choose to retry DHCP network "
 "autoconfiguration with a hostname that you provide."
 msgstr ""
-"Ismét megkísérelhető a hálózati DHCP automatikus beállítása (ami sikerülhet, "
-"ha a DHCP kiszolgáló lassan válaszol) vagy a hálózat kézi beállítása. Pár "
-"DHCP kiszolgáló DHCP gépnevet igényel, így az automatikus hálózatbeállítás "
-"ennek megadásával is újrapróbálható."
+"Ismét megkísérelheted a hálózat automatikus beállítását DHCP-vel (ami "
+"sikerülhet, ha a DHCP kiszolgáló lassan válaszol) vagy a hálózat kézi "
+"beállítását. Néhány DHCP kiszolgáló DHCP gépnevet igényel, így az "
+"automatikus hálózatbeállítást ennek megadásával is újrapróbálhatod."
 
 #. Type: note
 #. Description
@@ -1055,8 +1055,9 @@ msgid ""
 "Your network is probably not using the DHCP protocol. Alternatively, the "
 "DHCP server may be slow or some network hardware is not working properly."
 msgstr ""
-"A hálózat valószínűleg nem DHCP-vel működik. Nem kizárható azonban a DHCP-"
-"kiszolgáló lassú volta, illetve a hálózati hardver hibája sem."
+"A hálózatod valószínűleg nem használja a DHCP protokollt. Az is lehet, hogy "
+"a DHCP-kiszolgáló lassú, vagy valamilyen hálózati hardver nem működik "
+"megfelelően."
 
 # Type: boolean
 # Description
@@ -1108,7 +1109,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-dhcp.templates:9001
 msgid "Reconfigure the wireless network"
-msgstr "Drótnélküli hálózat újrakonfigurálása"
+msgstr "Vezeték nélküli hálózat újrakonfigurálása"
 
 # Type: text
 # Description
@@ -1166,7 +1167,7 @@ msgstr "IP-cím:"
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "The IP address is unique to your computer and may be:"
-msgstr "Az IP cím a számítógépre jellemző egyedi azonosító, ami lehet:"
+msgstr "Az IP-cím a számítógépre jellemző egyedi azonosító, ami lehet:"
 
 #. Type: string
 #. Description
@@ -1186,7 +1187,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-static.templates:1001
 msgid "You can also optionally append a CIDR netmask (such as \"/24\")."
-msgstr "Megadhatsz egy CIDR hálózati maszkot is (mint pl. a \"/24\")."
+msgstr "Megadhatsz egy CIDR hálózati maszkot is (mint pl. /24)."
 
 #. Type: string
 #. Description
@@ -1195,8 +1196,8 @@ msgstr "Megadhatsz egy CIDR hálózati maszkot is (mint pl. a \"/24\")."
 #: ../netcfg-static.templates:1001
 msgid "If you don't know what to use here, consult your network administrator."
 msgstr ""
-"Ha nem tudod, hogy mit írj ide, kérdezd meg a rendszergazdát vagy az "
-"internet szolgáltatót."
+"Ha nem tudod, hogy mit írj ide, kérdezd meg a hálózatod rendszergazdáját "
+"vagy az internet szolgáltatód."
 
 # Type: error
 # Description
@@ -1266,9 +1267,9 @@ msgid ""
 "Consult your network administrator if you do not know the value.  The "
 "netmask should be entered as four numbers separated by periods."
 msgstr ""
-"A hálózati maszk a jelen géppel egy alhálózatba tartozó gépeket jelöli. "
-"Kétség esetén fordulj a hálózati rendszergazdájához. A hálózati maszkot "
-"négy, pontokkal elválasztott számként kell megadni."
+"A hálózati maszk a gépeddel egy alhálózatba tartozó gépeket jelöli.  Kétség "
+"esetén fordulj a hálózatod rendszergazdájához.  A hálózati maszkot négy, "
+"pontokkal elválasztott számként kell megadni."
 
 #. Type: string
 #. Description
@@ -1290,10 +1291,10 @@ msgid ""
 "question, consult your network administrator."
 msgstr ""
 "Az átjáró egy IP-cím (négy, pontokkal elválasztott szám), ami az átjáró-"
-"útválasztót (alapértelmezett útválasztót) jelöli ki. A helyi hálóból kifelé "
-"(például az Internetre) irányuló forgalmat ez az útválasztó kezeli. Egyes "
+"útválasztót (alapértelmezett útválasztót) jelöli ki.  A helyi hálóból kifelé "
+"(például az Internetre) irányuló forgalmat ez az útválasztó kezeli.  Egyes "
 "ritka esetekben (amikor nincs közbeeső útvonalválasztó) e mező üresen "
-"maradhat. Kétség esetén fordulj a hálózati rendszergazdájához."
+"maradhat.  Kétség esetén fordulj a hálózatod rendszergazdájához."
 
 # Type: error
 # Description
@@ -1380,7 +1381,7 @@ msgstr ""
 " hálózati maszk  = ${netmask}\n"
 " átjáró          = ${gateway}\n"
 " pont-pont       = ${pointopoint}\n"
-" névszolgáltatók = ${nameservers}"
+" névkiszolgálók  = ${nameservers}"
 
 #. Type: text
 #. Description
