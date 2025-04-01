@@ -1,3 +1,14 @@
+netcfg (1.195) unstable; urgency=medium
+
+  * Team upload
+
+  [ Updated translations ]
+  * Hungarian (hu.po) by Szia Tomi
+  * Dutch (nl.po) by Frans Spiesschaert
+  * Serbian (sr.po) by Мирослав Николић
+
+ -- Holger Wansing <hwansing@mailbox.org>  Tue, 01 Apr 2025 14:29:10 +0200
+
 netcfg (1.194) unstable; urgency=medium
 
   * Team upload
