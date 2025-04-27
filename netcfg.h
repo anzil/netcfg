@@ -252,6 +252,10 @@ extern int netcfg_dhcp(struct debconfclient *client, struct netcfg_interface *in
 extern void rtrim(char *);
 extern char *strtrim(char *s);
 
+/* temporary while nl80211 (Wi-Fi 7) is not supported */
+extern int is_wireless_iface_sysfs (const char *if_name);
+extern int is_unsupported_wireless_iface (const char *if_name);
+
 /* ipv6.c */
 extern void nc_v6_wait_for_complete_configuration(const struct netcfg_interface *interface);
 extern int nc_v6_interface_configured(const struct netcfg_interface *interface, const int link_local);

@@ -1,0 +1,15 @@
+#!/bin/sh
+set -e
+
+interface="$1"
+[ -n "$interface" ] || exit 1
+[ -d "/sys/class/net/${interface}" ] || exit 1
+# Look for wireless heuristics in sysfs
+if [ -d "/sys/class/net/${interface}/wireless" ] ||
+   [ "$(cat "/sys/class/net/${interface}/type")" = 801 ] || # 801 = IEEE802.11
+   grep -qF "DEVTYPE=wlan" "/sys/class/net/${interface}/uevent"; then
+	echo interface ${interface} is probably wireless
+	exit 0
+fi
+echo interface ${interface} is probably not wireless
+exit 1
