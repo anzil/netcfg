@@ -187,6 +187,33 @@ _Description: No network interfaces detected
  You may need to load a specific module for your network card, if you have
  one. For this, go back to the network hardware detection step.
 
+Template: netcfg/unsupported_interfaces
+Type: note
+# not translatable until trixie release
+Description: Unsupported wireless network interfaces detected
+ The following wireless interfaces (probably Wi-Fi 7) were found but are
+ not supported by this installation system yet (but might be supported
+ by the installed system):
+ .
+ ${iflist}
+
+Template: netcfg/only_unsupported_interfaces
+Type: error
+# not translatable until trixie release
+Description: Only unsupported wireless network interfaces detected
+ The following wireless interfaces (probably Wi-Fi 7) were found but are
+ not supported by this installation system yet (but might be supported
+ by the installed system):
+ .
+ ${iflist}
+ .
+ No supported network interfaces were found. The installation
+ system was unable to find a supported network device.
+ .
+ You may need to load a specific module for your network card, if you have
+ one. For this, go back to the network hardware detection step.
+ Else, a USB Ethernet adapter might be a workaround during installation.
+
 Template: netcfg/kill_switch_enabled
 Type: note
 # A "kill switch" is a physical switch found on some network cards that
