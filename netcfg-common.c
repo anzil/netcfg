@@ -412,6 +412,11 @@ int get_all_ifs (int all __attribute__ ((unused)), char*** ptr)
     return num;
 }
 #else
+/* Temporary until support for nl80211 and Wi-Fi 7 is added
+ * all = 0 -> get all supported active interfaces
+ * all = 1 -> get all supported interfaces
+ * all = 2 -> get all unsupported active interfaces
+ * all = 3 -> get all unsupported interfaces */
 int get_all_ifs (int all, char*** ptr)
 {
     struct ifaddrs *ifap, *ifa;
@@ -419,6 +424,7 @@ int get_all_ifs (int all, char*** ptr)
     char** list = NULL;
     size_t len = 0;
     ibuf[sizeof(ibuf)-1]='\0';
+    int unsupported;
 
     if (getifaddrs(&ifap) == -1)
         return 0;
@@ -442,8 +448,13 @@ int get_all_ifs (int all, char*** ptr)
 #if defined(WIRELESS)
         if (is_raw_80211(ibuf))
             continue;
+        /* try to detect Wi-Fi 7 interfaces not supported by wext */
+        unsupported = is_unsupported_wireless_iface(ibuf);
+#else
+        unsupported = 0;
 #endif
-        if (all || ifa->ifa_flags & IFF_UP) {
+        if ((all & 1 || ifa->ifa_flags & IFF_UP) &&
+            ((!(all & 2) && !unsupported) || (all & 2 && unsupported))) {
             int found = 0;
             size_t i;
 
@@ -803,13 +814,13 @@ void netcfg_die(struct debconfclient *client)
 int netcfg_get_interface(struct debconfclient *client, char **interface,
                          int *numif, const char *defif)
 {
-    char *inter = NULL, **ifs;
-    size_t len;
+    char *inter = NULL, **ifs, **unsupported_ifs;
+    size_t len, lenu;
     int ret, i, asked;
-    int num_interfaces = 0;
+    int num_interfaces = 0, num_unsupported_interfaces = 0;
     unsigned char *bootif_addr;
     char *bootif_iface = NULL;
-    char *ptr = NULL;
+    char *ptr = NULL, *ptru = NULL;
     char *ifdsc = NULL;
     char *old_selection = NULL;
 
@@ -825,6 +836,11 @@ int netcfg_get_interface(struct debconfclient *client, char **interface,
     *ptr = '\0';
 
     num_interfaces = get_all_ifs(1, &ifs);
+    /* try to detect Wi-Fi 7 interfaces not supported by wext */
+    num_unsupported_interfaces = get_all_ifs(3, &unsupported_ifs);
+    if (num_unsupported_interfaces > 0) {
+        di_warning("Unsupported wireless interface (Wi-Fi 7 ?) found!");
+    }
 
     /* Remember old interface selection, in case it's preseeded. */
     debconf_get(client, "netcfg/choose_interface");
@@ -897,10 +913,60 @@ int netcfg_get_interface(struct debconfclient *client, char **interface,
         free(ifdsc);
     }
 
-    if (num_interfaces == 0) {
+    if (!(ptru = malloc(128)))
+        goto error;
+
+    lenu = 128;
+    *ptru = '\0';
+
+    for (i = 0; i < num_unsupported_interfaces; i++) {
+        size_t newchars;
+        char *temp = NULL;
+
+        inter = unsupported_ifs[i];
+
+        interface_down(inter);
+        ifdsc = get_ifdsc(client, inter);
+        newchars = strlen(inter) + strlen(ifdsc) + 4; /* ": \n" + NUL */
+        if (lenu < (strlen(ptru) + newchars)) {
+            if (!(ptru = realloc(ptru, lenu + newchars + 128)))
+                goto error;
+            lenu += newchars + 128;
+        }
+
+        temp = malloc(newchars);
+        snprintf(temp, newchars, "%s: %s", inter, ifdsc);
+        di_snprintfcat(ptru, lenu, "%s\n", temp);
+        free(temp);
+        free(ifdsc);
+    }
+
+    if (num_interfaces > 0 && num_unsupported_interfaces > 0) {
+        debconf_subst(client, "netcfg/unsupported_interfaces", "iflist", ptru);
+        debconf_input(client, "high", "netcfg/unsupported_interfaces");
+        ret = debconf_go(client);
+        free(ptru);
+
+        if (ret) {
+            free(old_selection);
+            return ret;
+        }
+    }
+
+    if (num_interfaces == 0 && num_unsupported_interfaces == 0) {
         debconf_input(client, "high", "netcfg/no_interfaces");
         ret = debconf_go(client);
         free(ptr);
+        free(old_selection);
+        *numif = 0;
+
+        return ret;
+    }
+    else if (num_interfaces == 0 && num_unsupported_interfaces > 0) {
+        debconf_subst(client, "netcfg/only_unsupported_interfaces", "iflist", ptru);
+        debconf_input(client, "high", "netcfg/only_unsupported_interfaces");
+        ret = debconf_go(client);
+        free(ptru);
         free(old_selection);
         *numif = 0;
 
@@ -960,6 +1026,9 @@ int netcfg_get_interface(struct debconfclient *client, char **interface,
  error:
     if (ptr)
         free(ptr);
+
+    if (ptru)
+        free(ptru);
 
     netcfg_die(client);
     return RETURN_TO_MAIN; /* unreachable */
