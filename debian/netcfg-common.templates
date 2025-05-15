@@ -193,7 +193,8 @@ Type: note
 Description: Unsupported wireless network interfaces detected
  The following wireless interfaces (probably Wi-Fi 7) were found but are
  not supported by this installation system yet (but might be supported
- by the installed system):
+ by the installed system and the Calamares installer available in Debian
+ Live):
  .
  ${iflist}
 
@@ -203,7 +204,8 @@ Type: error
 Description: Only unsupported wireless network interfaces detected
  The following wireless interfaces (probably Wi-Fi 7) were found but are
  not supported by this installation system yet (but might be supported
- by the installed system):
+ by the installed system and the Calamares installer available in Debian
+ Live):
  .
  ${iflist}
  .
