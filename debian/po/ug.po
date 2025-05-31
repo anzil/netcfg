@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2025-05-27 17:52+0000\n"
+"PO-Revision-Date: 2025-05-30 13:03+0000\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
 "Language: ug\n"
@@ -184,7 +184,7 @@ msgstr "WPA/WPA2 PSK"
 #. :sl2:
 #: ../netcfg-common.templates:8002
 msgid "Wireless network type for ${iface}:"
-msgstr "${iface} نىڭ سىمسىز تور تىپى"
+msgstr "${iface} نىڭ سىمسىز تور تىپى:"
 
 #. Type: select
 #. Description
@@ -289,7 +289,7 @@ msgstr ""
 #. :sl2:
 #: ../netcfg-common.templates:12001
 msgid "WPA/WPA2 passphrase for wireless device ${iface}:"
-msgstr "سىمسىز ئۈسكىنە ${iface} نىڭ WPA/WPA2 ئىمى"
+msgstr "سىمسىز ئۈسكۈنە ${iface} نىڭ WPA/WPA2 ئىمى:"
 
 #. Type: string
 #. Description
@@ -349,7 +349,7 @@ msgstr "WPA/WPA2 باغلىنىشى مۇۋەپپەقىيەتلىك بولدى"
 #. :sl2:
 #: ../netcfg-common.templates:17001
 msgid "Failure of key exchange and association"
-msgstr "ئاچقۇچ ئالماشتۇرۇش ۋە  كېڭىشىش مەغلۇپ بولدى"
+msgstr "ئاچقۇچ ئالماشتۇرۇش ۋە كېڭىشىش مەغلۇپ بولدى"
 
 #. Type: note
 #. Description
@@ -784,6 +784,8 @@ msgid ""
 "No DHCP client was found. Please make sure, that a DHCP installer component "
 "is installed."
 msgstr ""
+"ھېچقانداق DHCP خېرىدارى تېپىلمىدى. DHCP ئورناتقۇچ بۆلىكىنىڭ "
+"ئورنىتىلغانلىقىغا كاپالەتلىك قىلىڭ."
 
 #. Type: error
 #. Description
@@ -888,7 +890,6 @@ msgstr "كۆڭۈلدىكى يول تاللىغۇچسىز داۋاملاشتۇر�
 #. Description
 #. :sl2:
 #: ../netcfg-dhcp.templates:8001
-#, fuzzy
 msgid ""
 "The network autoconfiguration was successful. However, no default route was "
 "set: the system does not know how to communicate with hosts on the Internet. "
@@ -898,7 +899,7 @@ msgid ""
 msgstr ""
 "تورنى ئۆزلۈكىدىن تەڭشەش مۇۋەپپەقىيەتلىك. ئەمما كۆڭۈلدىكى يول تاللاش "
 "سەپلەنمىگەچكە كومپيۇتېر ئىنتېرنېتتىكى ئاساسىي ئاپپاراتقا ئۇلىنالمايدۇ. "
-"بىرىنچى ئورنىتىش دىسكىسى 'Netinst' ياكى يەرلىك تارماق توردا لازىملىق يۇمشاق "
+"بىرىنچى ئورنىتىش ۋاسىتىسى «Netinst» ياكى يەرلىك تارماق توردا لازىملىق يۇمشاق "
 "دېتال بوغچىسى بولسا بۇ باشقا گەپ، بولمىسا ئورنىتىش داۋاملاشمايدۇ."
 
 #. Type: boolean
@@ -1010,6 +1011,8 @@ msgid ""
 "The value you provided is not a usable IPv4 or IPv6 address. Please consult "
 "your network administrator and try again."
 msgstr ""
+"سىز تەمىنلىگەن قىممەت ئىناۋەتلىك IPv4 ياكى IPv6 ئادرېس ئەمەس. تور "
+"باشقۇرغۇچىدىن سوراپ قايتا سىناڭ."
 
 #. Type: string
 #. Description
@@ -1090,7 +1093,7 @@ msgstr "يېتەلمەيدىغان تور ئۆتكىلى"
 #. :sl2:
 #: ../netcfg-static.templates:6001
 msgid "The gateway address you entered is unreachable."
-msgstr "كىرگۈزگەن ئادرېسىڭىزغا يەتكىلى بولمايدۇ"
+msgstr "كىرگۈزگەن ئادرېسىڭىزغا يەتكىلى بولمايدۇ."
 
 #. Type: error
 #. Description
