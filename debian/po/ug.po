@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: debian-installer\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2025-05-30 13:03+0000\n"
+"PO-Revision-Date: 2025-06-01 02:46+0000\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur Computer Science Association <UKIJ@yahoogroups.com>\n"
 "Language: ug\n"
@@ -408,6 +408,7 @@ msgstr "\"${hostname}\" ئاتى ئىناۋەتسىز."
 #. Description
 #. :sl2:
 #: ../netcfg-common.templates:20001
+#, fuzzy
 msgid ""
 "A valid hostname may contain only the numbers 0-9, upper and lowercase "
 "letters (A-Z and a-z), and the minus sign. It must be at most "
@@ -416,7 +417,8 @@ msgid ""
 msgstr ""
 "توغرا بولغان ئاساسىي ئاپپارات ئاتى پەقەت رەقەم 0-9، چوڭ، كىچىك ھەرپ (A-Z ۋە "
 "a-z) ۋە ئېلىش بەلگىسىدىن تەركىب تاپىدۇ. ئۇزۇنلۇقى چوقۇم 2-63 ھەرپ ئارىلىقىدا "
-"بولۇشى ھەمدە ئېلىش بەلگىسى بىلەن باشلانماسلىقى ياكى ئاخىرلاشماسلىقى لازىم."
+"بولۇشى ھەمدە ئېلىش بەلگىسى بىلەن باشلانماسلىقى ياكى ئاخىرلاشماسلىقى لازىم "
+"${maxhostnamelen}."
 
 #. Type: error
 #. Description
