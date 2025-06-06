@@ -27,8 +27,8 @@ msgstr ""
 "Project-Id-Version: pa\n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2024-11-19 09:29+0000\n"
-"Last-Translator: Aman Alam <aalam@users.noreply.hosted.weblate.org>\n"
+"PO-Revision-Date: 2025-06-05 01:50+0000\n"
+"Last-Translator: DuskyElf <91879372+DuskyElf@users.noreply.github.com>\n"
 "Language-Team: Punjabi <punjabi-users@lists.sf.net>\n"
 "Language: pa\n"
 "MIME-Version: 1.0\n"
@@ -926,7 +926,7 @@ msgstr "IPv6 ਆਟੋ-ਸੰਰਚਨਾ ਕਰਨ ਦੀ ਕੋਸ਼ਿਸ਼ ਜ�
 #. :sl2:
 #: ../netcfg-dhcp.templates:13001
 msgid "Waiting for link-local address..."
-msgstr "...ਲਿੰਕ-ਲੋਕਲ ਐਡਰੈਸ ਲਈ ਉਡੀਕ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ"
+msgstr "ਲਿੰਕ-ਲੋਕਲ ਐਡਰੈਸ ਲਈ ਉਡੀਕ ਕੀਤੀ ਜਾ ਰਹੀ ਹੈ..."
 
 #. Type: text
 #. Description
