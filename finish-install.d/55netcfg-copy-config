@@ -64,7 +64,7 @@ fi
 db_get netcfg/target_network_config
 
 case $RET in
-	$CONFIG_NETPLAN)
+    $CONFIG_NETPLAN)
 	# Copy Netplan configuration. First make sure the directory exists
 	mkdir -p /target/$FILE_PATH_NETPLAN_CONFIG
 	cp /$FILE_PATH_NETPLAN_CONFIG/* /target/$FILE_PATH_NETPLAN_CONFIG/
