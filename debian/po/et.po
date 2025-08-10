@@ -8,7 +8,7 @@
 # This translation is released under the same licence as the debian-installer.
 #
 # Siim Põder <siim@p6drad-teel.net>, 2007.
-# Kristjan Räts <kristjanrats@gmail.com>, 2017, 2018, 2020.
+# Kristjan Räts <kristjanrats@gmail.com>, 2017, 2018, 2020, 2021, 2022.
 #
 # Thanks to following Ubuntu Translators for review and fixes:
 #     Laur Mõtus
@@ -32,8 +32,8 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: netcfg@packages.debian.org\n"
 "POT-Creation-Date: 2020-01-13 23:11+0100\n"
-"PO-Revision-Date: 2020-04-12 08:11+0000\n"
-"Last-Translator: Kristjan Räts <kristjanrats@gmail.com>\n"
+"PO-Revision-Date: 2025-08-02 15:02+0000\n"
+"Last-Translator: Priit Jõerüüt <jrthwlate@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Estonian <>\n"
 "Language: et\n"
 "MIME-Version: 1.0\n"
@@ -357,7 +357,7 @@ msgstr "WPA/WPA2 ühendus õnnestus"
 #. :sl2:
 #: ../netcfg-common.templates:17001
 msgid "Failure of key exchange and association"
-msgstr "Võtme vahetus ja seostamine nurjus"
+msgstr "Võtme vahetus ja seostamine ei õnnestunud"
 
 #. Type: note
 #. Description
@@ -367,8 +367,8 @@ msgid ""
 "The exchange of keys and association with the access point failed. Please "
 "check the WPA/WPA2 parameters you provided."
 msgstr ""
-"Võtmete vahetus ja seostamine pääsupunktiga nurjus. Kontrolli sisestatud WPA/"
-"WPA2 parameetreid."
+"Võtmete vahetus ja seostamine pääsupunktiga ei õnnestunud. Kontrolli "
+"sisestatud WPA/WPA2 parameetreid."
 
 #. Type: string
 #. Description
@@ -872,7 +872,7 @@ msgstr ""
 #. :sl1:
 #: ../netcfg-dhcp.templates:7001
 msgid "Network autoconfiguration failed"
-msgstr "Võrgu iseseadistumine nurjus"
+msgstr "Võrgu iseseadistumine ei õnnestunud"
 
 #. Type: note
 #. Description
