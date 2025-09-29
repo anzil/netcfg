@@ -12,6 +12,9 @@
 #include <sys/types.h>
 #include <assert.h>
 
+/* temporary while nl80211 (Wi-Fi 7) is not supported */
+#include <debian-installer.h>
+
 #define ENTER_MANUALLY 10
 
 
@@ -311,7 +314,37 @@ int netcfg_wireless_set_wep (struct debconfclient * client, struct netcfg_interf
     return 0;
 }
 
+/* temporary while nl80211 (Wi-Fi 7) is not supported */
+int is_wireless_iface_sysfs (const char *if_name)
+{
+    char buf[256];
+
+    snprintf(buf, sizeof(buf), "/lib/netcfg/is_wireless %s", if_name);
+    di_info("executing: %s", buf);
+    return !di_exec_shell_log(buf);
+}
+
+/* temporary while nl80211 (Wi-Fi 7) is not supported */
+int is_unsupported_wireless_iface (const char *if_name)
+{
+    return !is_wireless_iface(if_name) && is_wireless_iface_sysfs(if_name);
+}
+
 #else
+
+/* temporary while nl80211 (Wi-Fi 7) is not supported */
+int is_wireless_iface_sysfs (const char *if_name)
+{
+    (void) if_name;
+    return 0;
+}
+
+/* temporary while nl80211 (Wi-Fi 7) is not supported */
+int is_unsupported_wireless_iface (const char *if_name)
+{
+    (void) if_name;
+    return 0;
+}
 
 int is_wireless_iface (const char *if_name)
 {
