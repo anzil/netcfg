@@ -1,6 +1,6 @@
-kill-all-dhcp bin
-print-dhcp6c-info lib/netcfg
-print-dhcpv6-info lib/netcfg
-netcfg bin
+kill-all-dhcp usr/bin
+print-dhcp6c-info usr/lib/netcfg
+print-dhcpv6-info usr/lib/netcfg
+netcfg usr/bin
 base-installer.d usr/lib
 finish-install.d usr/lib

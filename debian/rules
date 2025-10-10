@@ -12,7 +12,7 @@ endif
 
 override_dh_install:
 	dh_install
-	install -m755 netcfg-static debian/netcfg-static/bin/netcfg
+	install -m755 netcfg-static debian/netcfg-static/usr/bin/netcfg
 
 override_dh_installdebconf:
 	dh_installdebconf
