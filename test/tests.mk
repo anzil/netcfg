@@ -17,5 +17,10 @@ test: test/run
 	@echo
 	@echo
 	@test/run
+	@echo "----------------------------------------"
+	@echo
+	@echo
+	@echo Running 55netcfg-copy-config tests
+	@test/test_55netcfg-copy-config.sh
 
 .PHONY: test

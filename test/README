@@ -9,7 +9,7 @@ should not be run at package build time.  It is a development aid *only*.
 Running the tests
 -----------------
 
-Ensure you have the 'check' package installed, and run 'make test'. 
+Ensure you have the 'check' and 'shunit2' packages installed, and run 'make test'. 
 Everything should sort itself out from there automatically.
 
 
@@ -19,7 +19,9 @@ Adding tests
 See http://check.sourceforge.net/doc/check_html/index.html for documentation
 on how to use Check (the unit testing tool in use).
 
-Tests are grouped in files named after the function they test, prepended
+See https://github.com/kward/shunit2 for documentation on how to use shunit2
+
+Check tests are grouped in files named after the function they test, prepended
 with 'test_' and with the standard '.c' suffix.  So tests for the inet_mton
 function go in 'test_inet_mton.c'.
 
