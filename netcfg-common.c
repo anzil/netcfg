@@ -1166,7 +1166,7 @@ void netcfg_write_common(const char *ipaddress, const char *hostname, const char
     }
 
     if ((fp = file_open(HOSTS_FILE, "w"))) {
-        fprintf(fp, "127.0.0.1\tlocalhost");
+        fprintf(fp, "127.0.0.1\tlocalhost ip4-localhost");
 
         if (!empty_str(ipaddress)) {
             if (domain_nodot && !empty_str(domain_nodot))
