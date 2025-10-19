@@ -596,7 +596,8 @@ int netcfg_get_static(struct debconfclient *client, struct netcfg_interface *ifa
                     || strncmp(iface->name, "ctc", 3) == 0
                     || strncmp(iface->name, "escon", 5) == 0
                     || strncmp(iface->name, "iucv", 4) == 0
-                    || !empty_str(client->value))
+                    || !empty_str(client->value)
+                    || (iface->address_family == AF_INET && iface->masklen == 32))
                     state = GET_POINTOPOINT;
                 else if (iface->masklen == 0) {
                     state = GET_NETMASK;
@@ -622,8 +623,13 @@ int netcfg_get_static(struct debconfclient *client, struct netcfg_interface *ifa
             break;
 
         case GET_NETMASK:
-            state = netcfg_get_netmask(client, iface) ?
-                GET_IPADDRESS : GET_GATEWAY;
+            if (netcfg_get_netmask(client, iface)) {
+                state = GET_IPADDRESS;
+            } else if (iface->address_family == AF_INET && iface->masklen == 32) {
+                state = GET_POINTOPOINT;
+            } else {
+                state = GET_GATEWAY;
+            }
             break;
 
         case GET_GATEWAY:
