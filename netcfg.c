@@ -220,8 +220,10 @@ int main(int argc, char *argv[])
             else {
                 if (is_wireless_iface (interface.name))
                     state = WCONFIG;
-                else
+                else {
+                    netcfg_configure_bonding(client, &interface.name, &interface.bonding_mode, &interface.bonding_slaves);
                     state = GET_METHOD;
+                }
             }
             break;
         case GET_HOSTNAME_ONLY:

@@ -151,6 +151,10 @@ struct netcfg_interface {
 	/* WPA */
 	wpa_t wpa_supplicant_status;
 	char *passphrase;
+
+    /* Bonding */
+    char *bonding_slaves;
+    char *bonding_mode;
 };
 
 /* Somewhere we can store both in_addr and in6_addr; convenient for all those
@@ -248,6 +252,7 @@ extern int netcfg_gateway_reachable(const struct netcfg_interface *interface);
 extern void preseed_hostname_from_fqdn(struct debconfclient *client, char *fqdn);
 
 extern int netcfg_dhcp(struct debconfclient *client, struct netcfg_interface *interface);
+extern int netcfg_configure_bonding(struct debconfclient *client, char **interface, char **mode, char **slaves);
 
 extern void rtrim(char *);
 extern char *strtrim(char *s);

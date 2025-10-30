@@ -125,6 +125,10 @@ static int nc_wi_static_ipv4(const struct netcfg_interface *interface, FILE *fd)
 		        empty_str(interface->pointopoint) ? interface->gateway : interface->pointopoint);
 	if (!empty_str(interface->pointopoint))
 		fprintf(fd, "\tpointopoint %s\n", interface->pointopoint);
+    if (!empty_str(interface->bonding_mode))
+        fprintf(fd, "\tbond-mode %s\n", interface->bonding_mode);
+    if (!empty_str(interface->bonding_slaves))
+        fprintf(fd, "\tbond-slaves %s\n", interface->bonding_slaves);
 
 	return 1;
 }
@@ -142,6 +146,10 @@ static int nc_wi_static_ipv6(const struct netcfg_interface *interface, FILE *fd)
 	fprintf(fd, "\taddress %s/%i\n", interface->ipaddress, interface->masklen);
 	if (!empty_str(interface->gateway))
 		fprintf(fd, "\tgateway %s\n", interface->gateway);
+    if (!empty_str(interface->bonding_mode))
+        fprintf(fd, "\tbond-mode %s\n", interface->bonding_mode);
+    if (!empty_str(interface->bonding_slaves))
+        fprintf(fd, "\tbond-slaves %s\n", interface->bonding_slaves);
 
 	return 1;
 }
